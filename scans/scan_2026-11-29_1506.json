@@ -1,0 +1,313 @@
+{
+  "scan_time": "2026-11-29T15:06:50.712224+00:00",
+  "sources": {
+    "producthunt": [
+      {
+        "id": "overads-io",
+        "name": "overads.io",
+        "tagline": "Marketing and GTM that run while you sleep",
+        "description": "overads runs marketing and GTM for founders, end to end. Describe a job once and it becomes a workflow that runs every week. It writes, designs and schedules posts for Instagram, Facebook, LinkedIn, X and Pinterest. It watches your Meta and Google ads, and you can pause a campaign or move a budget right from chat. GTMgenie runs your outbound on email and LinkedIn. Nothing goes out without your yes. One plan, $59/month.",
+        "votes": 318,
+        "ph_url": "https://www.producthunt.com/posts/overads-io",
+        "website": "https://www.producthunt.com/r/RYHZG45LWOJYSW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Productivity",
+          "Marketing",
+          "Artificial Intelligence"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "retainiq-3",
+        "name": "RetainIQ",
+        "tagline": "Know which customers need attention, why & what to do next",
+        "description": "RetainIQ shows B2B SaaS teams which customers need attention, why, and what to do next, ranked by revenue at risk. Every recommendation comes with the evidence behind it, so your team can act with confidence. Recover prioritizes failed payments. Retain shows churn evidence and confidence. Reactivate finds dormant customers worth contacting. Start free for 15 days, no credit card.",
+        "votes": 314,
+        "ph_url": "https://www.producthunt.com/posts/retainiq-3",
+        "website": "https://www.producthunt.com/r/4EFEO3FCBSLOOW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Customer Success",
+          "SaaS",
+          "Artificial Intelligence"
+        ],
+        "source": "Product Hunt"
+      }
+    ],
+    "hackernews": [
+      {
+        "id": "50681616",
+        "name": "Show HN: I made a tiny live replica of SFO",
+        "url": "https://tinysfo.com/",
+        "points": 509,
+        "comments": 155,
+        "hn_url": "https://news.ycombinator.com/item?id=50681616"
+      },
+      {
+        "id": "50682132",
+        "name": "Show HN: Archive95, an independent archive of the early web",
+        "url": "https://archive95.net/",
+        "points": 131,
+        "comments": 17,
+        "hn_url": "https://news.ycombinator.com/item?id=50682132"
+      },
+      {
+        "id": "50682897",
+        "name": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+        "url": "https://github.com/Zabaca/peat",
+        "points": 85,
+        "comments": 14,
+        "hn_url": "https://news.ycombinator.com/item?id=50682897"
+      },
+      {
+        "id": "50682432",
+        "name": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+        "url": "https://trost.co/venndetta/",
+        "points": 57,
+        "comments": 21,
+        "hn_url": "https://news.ycombinator.com/item?id=50682432"
+      },
+      {
+        "id": "50685105",
+        "name": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+        "url": "https://github.com/petabyt/clanker-rkqemu",
+        "points": 48,
+        "comments": 18,
+        "hn_url": "https://news.ycombinator.com/item?id=50685105"
+      },
+      {
+        "id": "50680411",
+        "name": "Show HN: Pippin – Message your agents from any device",
+        "url": "https://pippin.chat",
+        "points": 45,
+        "comments": 29,
+        "hn_url": "https://news.ycombinator.com/item?id=50680411"
+      },
+      {
+        "id": "50681407",
+        "name": "Show HN: I spent $715 on Fable 5.2 tokens to make this painting from code",
+        "url": "https://elliotbonneville.com/a-715-painting/",
+        "points": 31,
+        "comments": 30,
+        "hn_url": "https://news.ycombinator.com/item?id=50681407"
+      },
+      {
+        "id": "50684551",
+        "name": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+        "url": "https://github.com/webbrain-one/webbrain",
+        "points": 28,
+        "comments": 13,
+        "hn_url": "https://news.ycombinator.com/item?id=50684551"
+      },
+      {
+        "id": "50686131",
+        "name": "Show HN: Videotex-UI – a React UI kit inspired by the French Minitel",
+        "url": "https://github.com/Gleaming0427/videotex-ui",
+        "points": 8,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50686131"
+      },
+      {
+        "id": "50678938",
+        "name": "Show HN: Understanding FAT16 – an interactive filesystem explainer",
+        "url": "https://fat16.asciitweezers.com/",
+        "points": 7,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50678938"
+      },
+      {
+        "id": "50684808",
+        "name": "Show HN: Wwwet – web based webauthn and SSH and et client",
+        "url": "https://github.com/blmarket/wwwet",
+        "points": 7,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50684808"
+      },
+      {
+        "id": "50684905",
+        "name": "Show HN: Interactive model benchmarks from routing real development work",
+        "url": "https://oreshkin-model-atlas.cybertest.workers.dev/",
+        "points": 6,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50684905"
+      },
+      {
+        "id": "50680096",
+        "name": "Show HN: A Blender-style 3D editor that runs in the browser",
+        "url": "https://www.3d-editor.com",
+        "points": 6,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50680096"
+      },
+      {
+        "id": "50684302",
+        "name": "Show HN: Lean for Engineering",
+        "url": "https://www.physicsbase.ai/",
+        "points": 5,
+        "comments": 9,
+        "hn_url": "https://news.ycombinator.com/item?id=50684302"
+      },
+      {
+        "id": "50683627",
+        "name": "Show HN: I made Horizontal News, a column-based Hacker News reader",
+        "url": "https://hzn.jero.zone",
+        "points": 5,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50683627"
+      }
+    ],
+    "betalist": [
+      {
+        "id": "/startups/profitmuse",
+        "name": "ProfitMuse",
+        "description": "Shows print-on-demand sellers their real profit on every Etsy order",
+        "url": "https://betalist.com/startups/profitmuse"
+      },
+      {
+        "id": "/startups/intellibrief",
+        "name": "Intellibrief",
+        "description": "Get a quick, personalized news briefing without the noise",
+        "url": "https://betalist.com/startups/intellibrief"
+      },
+      {
+        "id": "/startups/globesim",
+        "name": "globeSIM",
+        "description": "Travel eSIMs for 169 countries, installed before you fly",
+        "url": "https://betalist.com/startups/globesim"
+      },
+      {
+        "id": "/startups/cozy",
+        "name": "Cozy",
+        "description": "A private journal that stays yours",
+        "url": "https://betalist.com/startups/cozy"
+      },
+      {
+        "id": "/startups/notalone",
+        "name": "NotAlone",
+        "description": "Talk one-to-one with a real, verified person who listens any time",
+        "url": "https://betalist.com/startups/notalone"
+      },
+      {
+        "id": "/startups/qr-tiger",
+        "name": "QR TIGER",
+        "description": "Customize, track, and manage QR codes from a single dashboard",
+        "url": "https://betalist.com/startups/qr-tiger"
+      },
+      {
+        "id": "/startups/odin-security-intelligence",
+        "name": "Odin Security Intelligence",
+        "description": "Run AI-driven threat detection entirely inside your environment",
+        "url": "https://betalist.com/startups/odin-security-intelligence"
+      },
+      {
+        "id": "/startups/gahmbit",
+        "name": "Gahmbit",
+        "description": "Company OKRs everyone can read, with missing coverage left open",
+        "url": "https://betalist.com/startups/gahmbit"
+      },
+      {
+        "id": "/startups/twitee",
+        "name": "Twitee",
+        "description": "Free Twitter viewer to see public X profiles, tweets, and trends",
+        "url": "https://betalist.com/startups/twitee"
+      },
+      {
+        "id": "/startups/closura",
+        "name": "Closura",
+        "description": "TestFlight",
+        "url": "https://betalist.com/startups/closura"
+      },
+      {
+        "id": "/startups/soliton-id",
+        "name": "Soliton ID",
+        "description": "Browser liveness checks that take seconds",
+        "url": "https://betalist.com/startups/soliton-id"
+      },
+      {
+        "id": "/startups/what-are-we",
+        "name": "What Are We?",
+        "description": "Upload a chat to get a written report on the relationship",
+        "url": "https://betalist.com/startups/what-are-we"
+      },
+      {
+        "id": "/startups/finderorg",
+        "name": "Finderorg",
+        "description": "Browse curated picks to quickly find reliable work tools",
+        "url": "https://betalist.com/startups/finderorg"
+      },
+      {
+        "id": "/startups/hexby",
+        "name": "Hexby",
+        "description": "Your codebase as a design canvas powered by AI agents",
+        "url": "https://betalist.com/startups/hexby"
+      }
+    ],
+    "indiehackers": [
+      {
+        "id": "https://www.indiehackers.com/post/i-submitted-one-product-to-24-free-directories-in-one-evening-heres-what-actually-happened-7CUDU7xZHs2TLT1m3Lfz",
+        "title": "I submitted one product to 24 free directories in one evening. Here's what actually happened.",
+        "url": "https://www.indiehackers.com/post/i-submitted-one-product-to-24-free-directories-in-one-evening-heres-what-actually-happened-7CUDU7xZHs2TLT1m3Lfz",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/0-in-revenue-38-users-the-app-i-built-for-laid-off-people-after-being-made-redundant-DzekBHFQHY8gqNdaDPFy",
+        "title": "$0 in revenue, 38 users. The app I built for laid-off people after being made redundant",
+        "url": "https://www.indiehackers.com/post/0-in-revenue-38-users-the-app-i-built-for-laid-off-people-after-being-made-redundant-DzekBHFQHY8gqNdaDPFy",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/i-missed-my-own-seo-checkpoint-still-2-clicks-c5GayAp4YV1PCg9fhz7q",
+        "title": "I missed my own SEO checkpoint: still 2 clicks.",
+        "url": "https://www.indiehackers.com/post/i-missed-my-own-seo-checkpoint-still-2-clicks-c5GayAp4YV1PCg9fhz7q",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/picking-a-domain-for-a-side-project-look-at-the-3-year-cost-not-the-first-year-price-HbPlOWbyChRUSbRncHCO",
+        "title": "Picking a domain for a side project? Look at the 3-year cost, not the first-year price",
+        "url": "https://www.indiehackers.com/post/picking-a-domain-for-a-side-project-look-at-the-3-year-cost-not-the-first-year-price-HbPlOWbyChRUSbRncHCO",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/i-built-a-pet-health-app-alone-with-ai-that-reads-vet-booklets-launching-it-on-kickstarter-on-dec-1st-ms1cohoBxvRoCHqHtC9G",
+        "title": "I built a pet health app alone, with AI that reads vet booklets. Launching it on Kickstarter on Dec 1st",
+        "url": "https://www.indiehackers.com/post/i-built-a-pet-health-app-alone-with-ai-that-reads-vet-booklets-launching-it-on-kickstarter-on-dec-1st-ms1cohoBxvRoCHqHtC9G",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/news/a-founder-says-github-keeps-suspending-the-account-their-ai-agents-use-uovw1FN5sakzLEqBzdhJ",
+        "title": "A founder says GitHub keeps suspending the account their AI agents use",
+        "url": "https://www.indiehackers.com/post/news/a-founder-says-github-keeps-suspending-the-account-their-ai-agents-use-uovw1FN5sakzLEqBzdhJ",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/a-solo-founders-pixel-display-has-passed-22k-in-sales-4sSQJQiKb7nDb4GuzhnM",
+        "title": "A solo founder's pixel display has passed $22K in sales",
+        "url": "https://www.indiehackers.com/post/numbers/a-solo-founders-pixel-display-has-passed-22k-in-sales-4sSQJQiKb7nDb4GuzhnM",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/the-money-sheet-a-reddit-tools-mrr-rises-with-signups-closed-and-more-Gp7QQlKEC85SqwsK9G4F",
+        "title": "The Money Sheet: A Reddit tool's MRR rises with signups closed, and more",
+        "url": "https://www.indiehackers.com/post/numbers/the-money-sheet-a-reddit-tools-mrr-rises-with-signups-closed-and-more-Gp7QQlKEC85SqwsK9G4F",
+        "votes": "—"
+      }
+    ]
+  },
+  "stats": {
+    "producthunt": {
+      "raw": 10,
+      "new": 2
+    },
+    "hackernews": {
+      "raw": 15,
+      "new": 15
+    },
+    "betalist": {
+      "raw": 15,
+      "new": 14
+    },
+    "indiehackers": {
+      "raw": 15,
+      "new": 8
+    }
+  }
+}
