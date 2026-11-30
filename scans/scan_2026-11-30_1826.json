@@ -1,0 +1,352 @@
+{
+  "scan_time": "2026-11-30T18:26:46.615657+00:00",
+  "sources": {
+    "producthunt": [
+      {
+        "id": "voice-cursor",
+        "name": "Voice Cursor",
+        "tagline": "Speak to your computer. It handles the rest",
+        "description": "Voice Cursor is a voice interface for your computer. It turns speech into clean, formatted text, lets you edit by voice, fills in saved details, and learns from your spelling corrections. With Action Mode, say what you want done, and Voice Cursor will work out the steps, carry them out across your connected apps, and show you the result.",
+        "votes": 347,
+        "ph_url": "https://www.producthunt.com/posts/voice-cursor",
+        "website": "https://www.producthunt.com/r/LSZGQIHIANAIL3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Productivity",
+          "Writing",
+          "Artificial Intelligence"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "granular-build",
+        "name": "Granular.Build",
+        "tagline": "Put your AI agents to work in a visual workspace",
+        "description": "Big ideas shouldn't require a dozen AI tools or a programming background. Granular brings your models, agents, files, and project context into one visual workspace. Give a boss agent your goal, let it coordinate specialists in parallel, and watch apps, designs, or videos take shape with live previews. Bring your own AI, use built-in terminals and plugins when you need them, and keep each project's memory and files in one place. Go from first plan to published result.",
+        "votes": 247,
+        "ph_url": "https://www.producthunt.com/posts/granular-build",
+        "website": "https://www.producthunt.com/r/WWPJRVRNRSEYXS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Productivity",
+          "Developer Tools",
+          "Artificial Intelligence"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "depost-ai-2",
+        "name": "Depost AI",
+        "tagline": "The LinkedIn AI agent that learns what works for your brand",
+        "description": "Depost AI scores every LinkedIn post you've published against your own average, finds what's winning in your niche, then plans the month, writes in your voice, and designs the graphics. You approve every post, and it publishes through LinkedIn's official API. It also drafts replies to the conversations worth joining, so posts turn into leads—works in the app, or inside Claude and ChatGPT over MCP.",
+        "votes": 234,
+        "ph_url": "https://www.producthunt.com/posts/depost-ai-2",
+        "website": "https://www.producthunt.com/r/32DE54NLUY7ZZ4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Artificial Intelligence",
+          "LinkedIn",
+          "Social media marketing"
+        ],
+        "source": "Product Hunt"
+      }
+    ],
+    "hackernews": [
+      {
+        "id": "50693390",
+        "name": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
+        "url": "https://github.com/oxydizer/rediwm",
+        "points": 65,
+        "comments": 29,
+        "hn_url": "https://news.ycombinator.com/item?id=50693390"
+      },
+      {
+        "id": "50699367",
+        "name": "Show HN: Symphony – sandboxed coding agents you manage like tickets",
+        "url": "https://symphony.stavros.io",
+        "points": 33,
+        "comments": 8,
+        "hn_url": "https://news.ycombinator.com/item?id=50699367"
+      },
+      {
+        "id": "50690687",
+        "name": "Show HN: Flat fee inference limited by speed, not tokens",
+        "url": "https://wideband.dev/app?promo=HACKERNEWS",
+        "points": 29,
+        "comments": 36,
+        "hn_url": "https://news.ycombinator.com/item?id=50690687"
+      },
+      {
+        "id": "50699285",
+        "name": "Show HN: gh-stats – one self-hostable SVG card for a GitHub profile README",
+        "url": "https://gh-stats.com/",
+        "points": 24,
+        "comments": 8,
+        "hn_url": "https://news.ycombinator.com/item?id=50699285"
+      },
+      {
+        "id": "50701055",
+        "name": "Show HN: Local Bakery: Local AI video generator for open and cloud AI models",
+        "url": "https://localbakery.co",
+        "points": 17,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50701055"
+      },
+      {
+        "id": "50699579",
+        "name": "Show HN: Infino – BM25, vector and SQL search where the index is a Parquet file",
+        "url": "https://github.com/infino-ai/infino",
+        "points": 14,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50699579"
+      },
+      {
+        "id": "50691042",
+        "name": "Show HN: Kokoro-82M distilled to 3.27M params (13 MB, no espeak-ng, 31× faster)",
+        "url": "https://huggingface.co/drmhse/nano-edge-tts-standalone",
+        "points": 10,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50691042"
+      },
+      {
+        "id": "50690950",
+        "name": "Show HN: Greatcountry.org – 180 countries, ranked by 51 uncorrelated indicators",
+        "url": "https://greatcountry.org",
+        "points": 7,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50690950"
+      },
+      {
+        "id": "50699337",
+        "name": "Show HN: Snibl – Save highlighted text from any app, then ask AI about it",
+        "url": "https://snibl.app/",
+        "points": 6,
+        "comments": 6,
+        "hn_url": "https://news.ycombinator.com/item?id=50699337"
+      },
+      {
+        "id": "50695186",
+        "name": "Show HN: An early-warning system for when RSA kicks the bucket",
+        "url": "https://fucked.natey.sh",
+        "points": 6,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50695186"
+      },
+      {
+        "id": "50701582",
+        "name": "Show HN: Dictate, an iPhone dictation keyboard that cleans up text on-device",
+        "url": "https://github.com/satviksinha/dictate",
+        "points": 6,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50701582"
+      },
+      {
+        "id": "50700818",
+        "name": "Show HN: AI-filtered Hacker News feed for the anxious-minded",
+        "url": "https://non-ai-hacker-news.maxharrison.me",
+        "points": 6,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50700818"
+      },
+      {
+        "id": "50698716",
+        "name": "Show HN: Bunshin – A custom MicroVM engine giving AI agents desktops in ~100ms",
+        "url": "https://github.com/JustVugg/bunshin",
+        "points": 6,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50698716"
+      },
+      {
+        "id": "50697116",
+        "name": "Show HN: Ventium: A Verilog Pentium Implementation That Runs Win95 and Quake",
+        "url": "https://github.com/AL-255/ventium",
+        "points": 6,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50697116"
+      },
+      {
+        "id": "50694178",
+        "name": "Show HN: Brokenbox-a local environment to practice troubleshooting",
+        "url": "https://brokenbox.org",
+        "points": 5,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50694178"
+      }
+    ],
+    "betalist": [
+      {
+        "id": "/startups/solor-stream",
+        "name": "Solor Stream",
+        "description": "Log business decisions and learn later whether they worked",
+        "url": "https://betalist.com/startups/solor-stream"
+      },
+      {
+        "id": "/startups/yardstick",
+        "name": "Yardstick",
+        "description": "Your whole financial life in one clear, dynamic view",
+        "url": "https://betalist.com/startups/yardstick"
+      },
+      {
+        "id": "/startups/trackingtime",
+        "name": "TrackingTime",
+        "description": "Run time-based operations with tracking, approvals, billing",
+        "url": "https://betalist.com/startups/trackingtime"
+      },
+      {
+        "id": "/startups/rankedsoft",
+        "name": "RankedSoft",
+        "description": "Small-business software ranked by real monthly cost with sourced prices",
+        "url": "https://betalist.com/startups/rankedsoft"
+      },
+      {
+        "id": "/startups/louvain",
+        "name": "Louvain",
+        "description": "Answers and to-dos from your team's mail, chat, and meetings with sources",
+        "url": "https://betalist.com/startups/louvain"
+      },
+      {
+        "id": "/startups/convo-3",
+        "name": "Convo",
+        "description": "Meet real people for one-on-one conversations about topics you love",
+        "url": "https://betalist.com/startups/convo-3"
+      },
+      {
+        "id": "/startups/shrugnote",
+        "name": "Shrugnote",
+        "description": "Messages for hard things where you never know if they were read",
+        "url": "https://betalist.com/startups/shrugnote"
+      },
+      {
+        "id": "/startups/neuportal",
+        "name": "NeuPortal",
+        "description": "AI agents trade live with every trade shown on screen",
+        "url": "https://betalist.com/startups/neuportal"
+      },
+      {
+        "id": "/startups/aries",
+        "name": "Aries",
+        "description": "Trade stocks, ETFs, options, and index options from one account",
+        "url": "https://betalist.com/startups/aries"
+      },
+      {
+        "id": "/startups/lean-race-plan",
+        "name": "Lean Race Plan",
+        "description": "Cycling training plans you can manage through MCP or built-in AI",
+        "url": "https://betalist.com/startups/lean-race-plan"
+      },
+      {
+        "id": "/startups/investelligence",
+        "name": "Investelligence",
+        "description": "See your portfolio's true risks, overlaps, and resilience",
+        "url": "https://betalist.com/startups/investelligence"
+      },
+      {
+        "id": "/startups/submerse",
+        "name": "Submerse",
+        "description": "TestFlight",
+        "url": "https://betalist.com/startups/submerse"
+      },
+      {
+        "id": "/startups/grove",
+        "name": "Grove",
+        "description": "Product management on rails, anyone can create a build-ready spec",
+        "url": "https://betalist.com/startups/grove"
+      },
+      {
+        "id": "/startups/signthis",
+        "name": "SignThis",
+        "description": "Send PDFs for e-signature and get sealed, timestamped copies",
+        "url": "https://betalist.com/startups/signthis"
+      }
+    ],
+    "indiehackers": [
+      {
+        "id": "https://www.indiehackers.com/post/i-bill-my-video-api-by-compute-seconds-125-devs-signed-up-in-30-days-this-week-revenue-hit-0-rOrPeE0MFz2q62YJkIQo",
+        "title": "I bill my video API by compute-seconds. 125 devs signed up in 30 days. This week, revenue hit $0.",
+        "url": "https://www.indiehackers.com/post/i-bill-my-video-api-by-compute-seconds-125-devs-signed-up-in-30-days-this-week-revenue-hit-0-rOrPeE0MFz2q62YJkIQo",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/68-people-joined-my-waitlist-0-became-customers-heres-what-i-changed-6cok1oT8veRST1zj8fIo",
+        "title": "68 people joined my waitlist. 0 became customers. Here's what I changed.",
+        "url": "https://www.indiehackers.com/post/68-people-joined-my-waitlist-0-became-customers-heres-what-i-changed-6cok1oT8veRST1zj8fIo",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/67-of-our-sign-ups-came-from-chatgpt-answers-here-is-what-it-cited-0IpsuZfoAPHxYimlkeqR",
+        "title": "67% of our sign-ups came from ChatGPT answers. Here is what it cited",
+        "url": "https://www.indiehackers.com/post/67-of-our-sign-ups-came-from-chatgpt-answers-here-is-what-it-cited-0IpsuZfoAPHxYimlkeqR",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/how-did-you-find-your-first-paying-customer-EUr3OWHrIXpCJCriTTxN",
+        "title": "How did you find your first paying customer?",
+        "url": "https://www.indiehackers.com/post/how-did-you-find-your-first-paying-customer-EUr3OWHrIXpCJCriTTxN",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/my-ai-tool-impressed-everyone-in-live-demos-but-almost-nobody-used-it-on-their-own-heres-what-i-changed-aGFZRRgPbJwnagM2uols",
+        "title": "SWOT-AI: My AI tool impressed everyone in live demos, but almost nobody used it on their own. Here's what I changed.",
+        "url": "https://www.indiehackers.com/post/my-ai-tool-impressed-everyone-in-live-demos-but-almost-nobody-used-it-on-their-own-heres-what-i-changed-aGFZRRgPbJwnagM2uols",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/we-broke-our-own-ai-code-reviewer-three-times-testing-the-update-here-is-what-it-fixed-0Cd9wdR8qOxlSqRz7FtV",
+        "title": "We broke our own AI code reviewer three times testing the update. Here is what it fixed.",
+        "url": "https://www.indiehackers.com/post/we-broke-our-own-ai-code-reviewer-three-times-testing-the-update-here-is-what-it-fixed-0Cd9wdR8qOxlSqRz7FtV",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/news/an-argentine-developer-says-apple-suspended-them-as-being-in-russia-or-belarus-FbfaxKQ6Wevny2yATUtE",
+        "title": "An Argentine developer says Apple suspended them as being in Russia or Belarus",
+        "url": "https://www.indiehackers.com/post/news/an-argentine-developer-says-apple-suspended-them-as-being-in-russia-or-belarus-FbfaxKQ6Wevny2yATUtE",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/a-social-media-scheduler-says-its-mrr-went-from-17k-to-about-500k-in-2026-EDsJvYke2SgdbnIPDzdR",
+        "title": "A social media scheduler says its MRR went from $17K to about $500K in 2026",
+        "url": "https://www.indiehackers.com/post/numbers/a-social-media-scheduler-says-its-mrr-went-from-17k-to-about-500k-in-2026-EDsJvYke2SgdbnIPDzdR",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/case-studies/bootstrapping-mailbluster-to-700k-by-fixing-our-own-email-bill-LlbO4UB4PuPMBC50OARy",
+        "title": "Bootstrapping MailBluster to $700K by fixing our own email bill",
+        "url": "https://www.indiehackers.com/post/case-studies/bootstrapping-mailbluster-to-700k-by-fixing-our-own-email-bill-LlbO4UB4PuPMBC50OARy",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/the-lead-in-marc-lous-hackathon-shrank-from-about-10k-to-about-6k-AOdeRbBMKHybQ33cJnYC",
+        "title": "The lead in Marc Lou's hackathon shrank from about $10K to about $6K",
+        "url": "https://www.indiehackers.com/post/numbers/the-lead-in-marc-lous-hackathon-shrank-from-about-10k-to-about-6k-AOdeRbBMKHybQ33cJnYC",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/a-newsletter-platform-says-it-is-adding-a-record-6m-arr-this-quarter-R3gzinTpJr3WxNpLxuWG",
+        "title": "A newsletter platform says it is adding a record $6M ARR this quarter",
+        "url": "https://www.indiehackers.com/post/numbers/a-newsletter-platform-says-it-is-adding-a-record-6m-arr-this-quarter-R3gzinTpJr3WxNpLxuWG",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/exits/substack-and-a-newsletter-rival-both-reportedly-explored-a-sale-a1aqXjjZzHuqP9Nj95Dl",
+        "title": "Substack and a newsletter rival both reportedly explored a sale",
+        "url": "https://www.indiehackers.com/post/exits/substack-and-a-newsletter-rival-both-reportedly-explored-a-sale-a1aqXjjZzHuqP9Nj95Dl",
+        "votes": "—"
+      }
+    ]
+  },
+  "stats": {
+    "producthunt": {
+      "raw": 10,
+      "new": 3
+    },
+    "hackernews": {
+      "raw": 15,
+      "new": 15
+    },
+    "betalist": {
+      "raw": 15,
+      "new": 14
+    },
+    "indiehackers": {
+      "raw": 15,
+      "new": 12
+    }
+  }
+}
