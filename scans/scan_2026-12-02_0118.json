@@ -1,0 +1,274 @@
+{
+  "scan_time": "2026-12-02T01:18:08.509662+00:00",
+  "sources": {
+    "producthunt": [
+      {
+        "id": "fere-ai-2-0",
+        "name": "Fere AI 2.0",
+        "tagline": "Pick an AI agent, fund it, and it trades for you 24/7",
+        "description": "Fere AI is an autonomous trading platform where AI agents invest for you and show their work at every step. Pick a ready made agent for US stocks, ETFs or major crypto. Each one explains its strategy in plain words and comes with its full backtested track record. Fund it with USDC and it trades 24/7. Standout features include automatic take profit and stop loss, a Coinbase secured wallet only you can withdraw from, and custom agents Fere builds, tests and runs from a strategy you describe.",
+        "votes": 346,
+        "ph_url": "https://www.producthunt.com/posts/fere-ai-2-0",
+        "website": "https://www.producthunt.com/r/ZRUDWYTDD7V4GK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Fintech",
+          "Investing",
+          "Artificial Intelligence"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "obvious",
+        "name": "Obvious",
+        "tagline": "Build your dream software factory",
+        "description": "Obvious is rethinking software engineering from the ground up. Builders and teams set up their own software factories, set the standards, approve plans and shape prototypes together. Agents relentlessly QA every change. Every change to code comes with proof, from recordings and test results to a risk matrix, so you can review agent work with confidence. Every piece of feedback trains your factory in a self-improving loop.",
+        "votes": 300,
+        "ph_url": "https://www.producthunt.com/posts/obvious",
+        "website": "https://www.producthunt.com/r/LUDF45ZWJFLHX6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Productivity",
+          "Developer Tools",
+          "Artificial Intelligence"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "episode-2",
+        "name": "Episode",
+        "tagline": "Import Claude or Figma pages and A/B test them live",
+        "description": "Episode is the AI web platform for marketers. Turn a URL, Figma file, Claude Design export or prompt into on-brand landing pages and matching ads, as live, editable pages, not screenshots. Edit visually instead of re-prompting, personalize for each audience and A/B/C test with real visitors to see what converts. A winner is called only at 95% confidence. Track sign-ups without tracking code, connect HubSpot, Salesforce, GA4 or Zapier, and host on your own domain. Free plan available.",
+        "votes": 290,
+        "ph_url": "https://www.producthunt.com/posts/episode-2",
+        "website": "https://www.producthunt.com/r/GQMHQ5E2HRGRVA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "A/B Testing",
+          "Website Builder",
+          "Marketing automation"
+        ],
+        "source": "Product Hunt"
+      }
+    ],
+    "hackernews": [
+      {
+        "id": "50713581",
+        "name": "Show HN: A GUI for polishing the text your coding agent writes",
+        "url": "https://draftmux.raine.dev/",
+        "points": 198,
+        "comments": 92,
+        "hn_url": "https://news.ycombinator.com/item?id=50713581"
+      },
+      {
+        "id": "50715415",
+        "name": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+        "url": "https://gomodel.enterpilot.io/",
+        "points": 57,
+        "comments": 32,
+        "hn_url": "https://news.ycombinator.com/item?id=50715415"
+      },
+      {
+        "id": "50709791",
+        "name": "Show HN: Comentr – community+forum based discussions and deeply nested comments",
+        "url": "https://www.comentr.com/",
+        "points": 14,
+        "comments": 7,
+        "hn_url": "https://news.ycombinator.com/item?id=50709791"
+      },
+      {
+        "id": "50713008",
+        "name": "Show HN: Age of Empires II HD decompiled to C++, playable in the browser",
+        "url": "https://shellbear.me/aoe2/",
+        "points": 12,
+        "comments": 13,
+        "hn_url": "https://news.ycombinator.com/item?id=50713008"
+      },
+      {
+        "id": "50718669",
+        "name": "Show HN: Type anything, knit a real sweater",
+        "url": "https://artspark.ai/knit",
+        "points": 11,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50718669"
+      },
+      {
+        "id": "50719147",
+        "name": "Show HN: Sandprobe – what can a hijacked AI agent reach from its sandbox?",
+        "url": "https://github.com/summationai/sandprobe",
+        "points": 8,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50719147"
+      },
+      {
+        "id": "50711442",
+        "name": "Show HN: TinyFloor – Virtual office for remote teams",
+        "url": "https://app.tinyfloor.com/lobby",
+        "points": 7,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50711442"
+      },
+      {
+        "id": "50713875",
+        "name": "Show HN: OpenTodo – free, open-source, self-hosted task manager",
+        "url": "https://open-todo.app/",
+        "points": 7,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50713875"
+      },
+      {
+        "id": "50710984",
+        "name": "Show HN: Cloider – Pay for Kubernetes workloads, not nodes",
+        "url": "https://cloider.com",
+        "points": 6,
+        "comments": 11,
+        "hn_url": "https://news.ycombinator.com/item?id=50710984"
+      },
+      {
+        "id": "50714564",
+        "name": "Show HN: We built a causal engine from zero that learns in constant memory",
+        "url": "https://aitia.causisresearch.com/",
+        "points": 6,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50714564"
+      },
+      {
+        "id": "50718280",
+        "name": "Show HN: P2P Café",
+        "url": "https://p2p.convex.io/",
+        "points": 5,
+        "comments": 6,
+        "hn_url": "https://news.ycombinator.com/item?id=50718280"
+      },
+      {
+        "id": "50722290",
+        "name": "Show HN: async-anywhere, a Python library for crossing between async/sync code",
+        "url": "",
+        "points": 5,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50722290"
+      },
+      {
+        "id": "50718880",
+        "name": "Show HN: TabPFN-4, a subquadratic tabular foundation model with sota perfs",
+        "url": "https://priorlabs.ai/blog-posts/tabpfn-4",
+        "points": 5,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50718880"
+      },
+      {
+        "id": "50718842",
+        "name": "Show HN: Fretlark – Turn Guitar Pro files into playable links",
+        "url": "https://fretlark.com/",
+        "points": 5,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50718842"
+      },
+      {
+        "id": "50713782",
+        "name": "Show HN: Fast and Fable – Drifting racing game in half a megabyte",
+        "url": "https://compo.tv/w/fast-fable",
+        "points": 4,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50713782"
+      }
+    ],
+    "betalist": [
+      {
+        "id": "/startups/human-forward",
+        "name": "Human Forward",
+        "description": "Your brand's community app built for the agentic age",
+        "url": "https://betalist.com/startups/human-forward"
+      },
+      {
+        "id": "/startups/wzrd",
+        "name": "WZRD",
+        "description": "Turn plain ideas into interactive docs, forms, and decks that converse",
+        "url": "https://betalist.com/startups/wzrd"
+      }
+    ],
+    "indiehackers": [
+      {
+        "id": "https://www.indiehackers.com/post/i-stopped-selling-people-a-longer-prompt-list-and-started-selling-the-review-step-eIGxX5dnie1lZUb1kC8K",
+        "title": "I stopped selling people a longer prompt list and started selling the review step",
+        "url": "https://www.indiehackers.com/post/i-stopped-selling-people-a-longer-prompt-list-and-started-selling-the-review-step-eIGxX5dnie1lZUb1kC8K",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/1-118-impressions-0-clicks-three-weeks-after-launch-fMr4NuUkkN7Ct2TFXENK",
+        "title": "Ovatly: 1,118 impressions, 0 clicks: three weeks after launch",
+        "url": "https://www.indiehackers.com/post/1-118-impressions-0-clicks-three-weeks-after-launch-fMr4NuUkkN7Ct2TFXENK",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/my-first-data-tool-made-632-in-its-best-month-then-a-dead-api-key-cut-it-in-half-TiBBC1syCKbtvRzkotdY",
+        "title": "My first data tool made $632 in its best month. Then a dead API key cut it in half.",
+        "url": "https://www.indiehackers.com/post/my-first-data-tool-made-632-in-its-best-month-then-a-dead-api-key-cut-it-in-half-TiBBC1syCKbtvRzkotdY",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/first-week-with-real-users-nobody-got-stuck-on-the-ai-they-got-stuck-on-setup-JFhjs9V9Wtww9o84A0OZ",
+        "title": "First week with real users: nobody got stuck on the AI, they got stuck on setup",
+        "url": "https://www.indiehackers.com/post/first-week-with-real-users-nobody-got-stuck-on-the-ai-they-got-stuck-on-setup-JFhjs9V9Wtww9o84A0OZ",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/a-third-of-my-search-impressions-are-already-inside-ai-answers-cqTj1iS74aCuKPGRp8Cq",
+        "title": "A third of my search impressions are already inside AI answers",
+        "url": "https://www.indiehackers.com/post/a-third-of-my-search-impressions-are-already-inside-ai-answers-cqTj1iS74aCuKPGRp8Cq",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/how-do-you-balance-building-and-marketing-as-a-solo-founder-OELIKU2vLqIAUzZSEKgj",
+        "title": "How do you balance building and marketing as a solo founder?",
+        "url": "https://www.indiehackers.com/post/how-do-you-balance-building-and-marketing-as-a-solo-founder-OELIKU2vLqIAUzZSEKgj",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/an-ai-chat-apps-maker-says-coding-agents-cut-one-of-his-infrastructure-costs-by-about-90-zRGZUOAJcfsPhQ5RtgYS",
+        "title": "An AI chat app's maker says coding agents cut one of his infrastructure costs by about 90%",
+        "url": "https://www.indiehackers.com/post/numbers/an-ai-chat-apps-maker-says-coding-agents-cut-one-of-his-infrastructure-costs-by-about-90-zRGZUOAJcfsPhQ5RtgYS",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/a-social-media-schedulers-arr-shrank-for-four-years-now-it-s-growing-by-1m-a-month-5M7DQxD2tuAdioqhEjR8",
+        "title": "A social media scheduler's ARR shrank for four years. Now it's growing by $1M a month.",
+        "url": "https://www.indiehackers.com/post/numbers/a-social-media-schedulers-arr-shrank-for-four-years-now-it-s-growing-by-1m-a-month-5M7DQxD2tuAdioqhEjR8",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/exits/marc-lou-says-a-record-10-startups-sold-on-his-marketplace-in-one-week-LwxUD2iEyX6LLikVAQTM",
+        "title": "Marc Lou says a record 10 startups sold on his marketplace in one week",
+        "url": "https://www.indiehackers.com/post/exits/marc-lou-says-a-record-10-startups-sold-on-his-marketplace-in-one-week-LwxUD2iEyX6LLikVAQTM",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/case-studies/from-a-two-week-qr-art-experiment-to-hundreds-of-thousands-of-signups-DPPDbyFoiphg5wFifoH0",
+        "title": "From a two-week QR art experiment to hundreds of thousands of signups",
+        "url": "https://www.indiehackers.com/post/case-studies/from-a-two-week-qr-art-experiment-to-hundreds-of-thousands-of-signups-DPPDbyFoiphg5wFifoH0",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/an-ai-video-apps-ceo-says-it-took-in-about-18-8m-in-one-day-y1P8tfG0xRcQQqdzjLAY",
+        "title": "An AI video app's CEO says it took in about $18.8M in one day",
+        "url": "https://www.indiehackers.com/post/numbers/an-ai-video-apps-ceo-says-it-took-in-about-18-8m-in-one-day-y1P8tfG0xRcQQqdzjLAY",
+        "votes": "—"
+      }
+    ]
+  },
+  "stats": {
+    "producthunt": {
+      "raw": 10,
+      "new": 3
+    },
+    "hackernews": {
+      "raw": 15,
+      "new": 15
+    },
+    "betalist": {
+      "raw": 15,
+      "new": 2
+    },
+    "indiehackers": {
+      "raw": 15,
+      "new": 11
+    }
+  }
+}
