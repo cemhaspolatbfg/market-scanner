@@ -1,0 +1,308 @@
+{
+  "scan_time": "2026-12-03T06:19:00.545070+00:00",
+  "sources": {
+    "producthunt": [
+      {
+        "id": "wellows-2-0",
+        "name": "Wellows 2.0",
+        "tagline": "Get cited in ChatGPT and Google AI, and stay cited",
+        "description": "In ChatGPT, 85% of cited URLs change every week (SISTRIX). Wellows shows which citations stick and what to fix. What's new: - Outreach + Stickiness Score: target only pages AI keeps citing - Content Optimization: exact edits per page with evidence, cannibalization and internal link fixes - Content creation: live SERP and LLM analysis in your brand guidelines - GamePlan: 30 days, ranked - Pitches: white-label agency reports - Technical Audit: 27 tests, a score out of 100, exact fixes",
+        "votes": 350,
+        "ph_url": "https://www.producthunt.com/posts/wellows-2-0",
+        "website": "https://www.producthunt.com/r/243GL5ZFTVGP75?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Marketing",
+          "SEO",
+          "Artificial Intelligence"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "one-11",
+        "name": "One",
+        "tagline": "The trust layer for AI agents",
+        "description": "One gives AI agents a secure, reliable way to connect with your apps. Give your AI agents verified knowledge of 160,000+ tools across 1,100+ platforms, trigger them from live events, and control exactly what they can touch, with every action logged. Use One to automate internal work or to power agentic features in your own product.",
+        "votes": 297,
+        "ph_url": "https://www.producthunt.com/posts/one-11",
+        "website": "https://www.producthunt.com/r/SAE7U722MVUH3Y?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Productivity",
+          "Developer Tools",
+          "Artificial Intelligence",
+          "GitHub"
+        ],
+        "source": "Product Hunt"
+      }
+    ],
+    "hackernews": [
+      {
+        "id": "50730306",
+        "name": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU",
+        "url": "https://pryzmera.com/",
+        "points": 139,
+        "comments": 57,
+        "hn_url": "https://news.ycombinator.com/item?id=50730306"
+      },
+      {
+        "id": "50735795",
+        "name": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+        "url": "https://guitarist.tools",
+        "points": 111,
+        "comments": 35,
+        "hn_url": "https://news.ycombinator.com/item?id=50735795"
+      },
+      {
+        "id": "50730725",
+        "name": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
+        "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+        "points": 92,
+        "comments": 19,
+        "hn_url": "https://news.ycombinator.com/item?id=50730725"
+      },
+      {
+        "id": "50727375",
+        "name": "Show HN: Code like a Viking (Hávamál programming language)",
+        "url": "https://joisig.com/code-like-a-viking",
+        "points": 56,
+        "comments": 15,
+        "hn_url": "https://news.ycombinator.com/item?id=50727375"
+      },
+      {
+        "id": "50734761",
+        "name": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",
+        "url": "https://scene.p10node.org/en",
+        "points": 29,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50734761"
+      },
+      {
+        "id": "50733032",
+        "name": "Show HN: Pump Up – Build agentic workflows to grow your startup",
+        "url": "https://pumpup.com",
+        "points": 18,
+        "comments": 16,
+        "hn_url": "https://news.ycombinator.com/item?id=50733032"
+      },
+      {
+        "id": "50729419",
+        "name": "Show HN: Sovrain, single sign on where each company is one file",
+        "url": "https://www.sovrain.app",
+        "points": 14,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50729419"
+      },
+      {
+        "id": "50731291",
+        "name": "Show HN: Regentis – A self-learning process mining model",
+        "url": "https://regentis.ai/",
+        "points": 8,
+        "comments": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=50731291"
+      },
+      {
+        "id": "50732629",
+        "name": "Show HN: Try Windows Apps in the Browser",
+        "url": "https://developer.puter.com/labs/wine-web/",
+        "points": 8,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50732629"
+      },
+      {
+        "id": "50730767",
+        "name": "Show HN: Interlock, an open shell command safety classifier",
+        "url": "https://gauss.motor.dev/motor/interlock",
+        "points": 7,
+        "comments": 5,
+        "hn_url": "https://news.ycombinator.com/item?id=50730767"
+      },
+      {
+        "id": "50740889",
+        "name": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
+        "url": "https://github.com/dellarb/registreasy",
+        "points": 7,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50740889"
+      },
+      {
+        "id": "50731263",
+        "name": "Show HN: WriteRoom – Dec Terminal, Markdown, Fast (macOS)",
+        "url": "https://www.hogbaysoftware.com/writeroom/",
+        "points": 7,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50731263"
+      },
+      {
+        "id": "50735725",
+        "name": "Show HN: Rowel – An on-device secrets manager with no account and no server",
+        "url": "https://github.com/fwdai/rowel",
+        "points": 7,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50735725"
+      },
+      {
+        "id": "50733633",
+        "name": "Show HN: PiPiTi. Pi coding agent in your PowerPoint task-pane",
+        "url": "https://codefloe.com/yeikoff/pipiti",
+        "points": 6,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50733633"
+      },
+      {
+        "id": "50730064",
+        "name": "Show HN: Kuriko – AI-built internal tools in your cloud with SSO, RBAC and RLS",
+        "url": "https://github.com/UseKuriko/kuriko",
+        "points": 6,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50730064"
+      }
+    ],
+    "betalist": [
+      {
+        "id": "/startups/mind-reel",
+        "name": "Mind Reel",
+        "description": "Build a daily visualization movie from your photos, voice, and music",
+        "url": "https://betalist.com/startups/mind-reel"
+      },
+      {
+        "id": "/startups/corpusiq",
+        "name": "CorpusIQ",
+        "description": "Plug your AI into live business data and get source-cited answers",
+        "url": "https://betalist.com/startups/corpusiq"
+      },
+      {
+        "id": "/startups/tredono",
+        "name": "TREDONO",
+        "description": "Get AI-built trade plans with clear entries, stops, and targets",
+        "url": "https://betalist.com/startups/tredono"
+      },
+      {
+        "id": "/startups/kar-energy-software",
+        "name": "KAR Energy Software",
+        "description": "Cut your PC’s power use while boosting speed and battery life",
+        "url": "https://betalist.com/startups/kar-energy-software"
+      },
+      {
+        "id": "/startups/artificial-mind-engine",
+        "name": "Artificial Mind Engine",
+        "description": "Stateful memory and affect kernel for stateless LLMs via OpenAPI 3.1",
+        "url": "https://betalist.com/startups/artificial-mind-engine"
+      },
+      {
+        "id": "/startups/axam",
+        "name": "Axam",
+        "description": "AI-generated practice exams with explanations for every answer",
+        "url": "https://betalist.com/startups/axam"
+      },
+      {
+        "id": "/startups/what-s-on-by-freeguides",
+        "name": "What's On by FreeGuides",
+        "description": "Plan trips, track bookings, and find local events worldwide",
+        "url": "https://betalist.com/startups/what-s-on-by-freeguides"
+      },
+      {
+        "id": "/startups/traithub",
+        "name": "TraitHub",
+        "description": "A platform for trait-based connections, collaborations, and growth",
+        "url": "https://betalist.com/startups/traithub"
+      }
+    ],
+    "indiehackers": [
+      {
+        "id": "https://www.indiehackers.com/post/i-launched-pricerules-today-a-pricing-api-for-b2b-stores-jPWN5Kt4RoH5IxOo6zGe",
+        "title": "I launched PriceRules today: a pricing API for B2B stores",
+        "url": "https://www.indiehackers.com/post/i-launched-pricerules-today-a-pricing-api-for-b2b-stores-jPWN5Kt4RoH5IxOo6zGe",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/we-checked-2-598-sites-from-startup-backlink-lists-only-130-had-a-free-form-we-could-use-without-a-login-FRRucRqFFvsvbNd2TtvS",
+        "title": "We checked 2,598 sites from startup backlink lists. Only 130 had a free form we could use without a login.",
+        "url": "https://www.indiehackers.com/post/we-checked-2-598-sites-from-startup-backlink-lists-only-130-had-a-free-form-we-could-use-without-a-login-FRRucRqFFvsvbNd2TtvS",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/i-spent-55-on-reddit-ads-282-clicks-34-visits-0-people-tried-my-tool-heres-what-i-changed-A9kOjLkDshRZvgR5HHqD",
+        "title": "clobsow: I spent £55 on Reddit ads. 282 clicks, 34 visits, 0 people tried my tool. Here's what I changed.",
+        "url": "https://www.indiehackers.com/post/i-spent-55-on-reddit-ads-282-clicks-34-visits-0-people-tried-my-tool-heres-what-i-changed-A9kOjLkDshRZvgR5HHqD",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/i-built-a-flat-rate-crm-for-small-teams-my-product-hunt-launch-got-1-upvote-heres-what-i-m-trying-next-yEhRSS8AQ91tV9VOj9z4",
+        "title": "One-Pochi: I built a flat-rate CRM for small teams. My Product Hunt launch got 1 upvote. Here's what I'm trying next.",
+        "url": "https://www.indiehackers.com/post/i-built-a-flat-rate-crm-for-small-teams-my-product-hunt-launch-got-1-upvote-heres-what-i-m-trying-next-yEhRSS8AQ91tV9VOj9z4",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/28-years-as-an-engineer-day-1-as-an-indie-hacker-i6EoRIMkEeAkh1LcbP87",
+        "title": "28 years as an engineer. Day 1 as an indie hacker.",
+        "url": "https://www.indiehackers.com/post/28-years-as-an-engineer-day-1-as-an-indie-hacker-i6EoRIMkEeAkh1LcbP87",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/our-roadmap-is-ranked-by-fear-not-by-demand-customers-keep-asking-for-the-one-thing-we-keep-ignoring-Qkg4azB5FDfi8MWobmkk",
+        "title": "Our roadmap is ranked by fear, not by demand. Customers keep asking for the one thing we keep ignoring.",
+        "url": "https://www.indiehackers.com/post/our-roadmap-is-ranked-by-fear-not-by-demand-customers-keep-asking-for-the-one-thing-we-keep-ignoring-Qkg4azB5FDfi8MWobmkk",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/i-built-an-app-that-turns-your-trip-photos-into-an-animated-map-video-of-your-route-c8d779258d",
+        "title": "I built an app that turns your trip photos into an animated map video of your route",
+        "url": "https://www.indiehackers.com/post/i-built-an-app-that-turns-your-trip-photos-into-an-animated-map-video-of-your-route-c8d779258d",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/i-built-a-hand-reviewed-directory-of-99-ai-agents-what-would-actually-make-you-bookmark-it-SOeluMoVmNau7Zl1Rub7",
+        "title": "I built a hand-reviewed directory of 99 AI agents. What would actually make you bookmark it?",
+        "url": "https://www.indiehackers.com/post/i-built-a-hand-reviewed-directory-of-99-ai-agents-what-would-actually-make-you-bookmark-it-SOeluMoVmNau7Zl1Rub7",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/a-founder-says-his-free-site-netted-him-over-twice-what-his-saas-did-h7URZ0SJ2aIh2UZ5AZ47",
+        "title": "A founder says his free site netted him over twice what his SaaS did",
+        "url": "https://www.indiehackers.com/post/numbers/a-founder-says-his-free-site-netted-him-over-twice-what-his-saas-did-h7URZ0SJ2aIh2UZ5AZ47",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/launches/google-says-its-new-voice-model-starts-answering-over-3x-faster-than-the-old-one-dILlpYOpi1lYjAGPWkNy",
+        "title": "Google says its new voice model starts answering over 3x faster than the old one",
+        "url": "https://www.indiehackers.com/post/launches/google-says-its-new-voice-model-starts-answering-over-3x-faster-than-the-old-one-dILlpYOpi1lYjAGPWkNy",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/a-founder-is-third-on-marc-lous-hackathon-board-a-day-after-his-launch-c52mxziwQqKWRmVPgTlt",
+        "title": "A founder is third on Marc Lou's hackathon board a day after his launch",
+        "url": "https://www.indiehackers.com/post/numbers/a-founder-is-third-on-marc-lous-hackathon-board-a-day-after-his-launch-c52mxziwQqKWRmVPgTlt",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/news/a-founders-ai-agents-decided-to-drop-vercel-and-three-other-tools-19weXylE4FmsXgy0LbTm",
+        "title": "A founder's AI agents decided to drop Vercel and three other tools",
+        "url": "https://www.indiehackers.com/post/news/a-founders-ai-agents-decided-to-drop-vercel-and-three-other-tools-19weXylE4FmsXgy0LbTm",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/marc-lou-says-a-rival-starter-kit-made-5x-what-his-did-in-november-Y1EKaUT2M306rJwEYWvu",
+        "title": "Marc Lou says a rival starter kit made 5x what his did in November",
+        "url": "https://www.indiehackers.com/post/numbers/marc-lou-says-a-rival-starter-kit-made-5x-what-his-did-in-november-Y1EKaUT2M306rJwEYWvu",
+        "votes": "—"
+      }
+    ]
+  },
+  "stats": {
+    "producthunt": {
+      "raw": 10,
+      "new": 2
+    },
+    "hackernews": {
+      "raw": 15,
+      "new": 15
+    },
+    "betalist": {
+      "raw": 15,
+      "new": 8
+    },
+    "indiehackers": {
+      "raw": 15,
+      "new": 13
+    }
+  }
+}
