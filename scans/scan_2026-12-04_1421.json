@@ -1,0 +1,317 @@
+{
+  "scan_time": "2026-12-04T14:21:39.326321+00:00",
+  "sources": {
+    "producthunt": [
+      {
+        "id": "hicreator",
+        "name": "hiCreator",
+        "tagline": "Turn a product link into a signed influencer campaign",
+        "description": "hiCreator is an AI agent that runs influencer campaigns for founders, brand teams and agencies. Unlike creator databases that leave you filtering lists and chasing replies, it takes a product link, finds creators whose content and audience fit across Instagram, TikTok, YouTube and X, then reaches out, follows up and negotiates within your budget. Contracts and payouts run in one place, with no payout fees. Use it on the web, Chrome extension, or as a Skill in Claude Code, Codex and Cursor.",
+        "votes": 503,
+        "ph_url": "https://www.producthunt.com/posts/hicreator",
+        "website": "https://www.producthunt.com/r/FHFSWDXZV7XNBF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Artificial Intelligence",
+          "Marketing automation",
+          "Influencer marketing"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "rook-for-agent-assurance",
+        "name": "Rook for Agent Assurance",
+        "tagline": "Test your AI agents across workflows, tools and actions",
+        "description": "Agent Assurance is for teams whose AI agents take real actions, like creating tickets or updating records. It reads your agent's code or spec, writes the scenarios, including attacks mapped to OWASP and MITRE ATLAS, and runs your real agent against them. Each result is checked against the records and files the agent touched, and anything it couldn't verify stays out of the pass rate. Setup takes one command: `npm install -g @testmuai/rook@latest` Free for 7 days with 10,000 credits.",
+        "votes": 418,
+        "ph_url": "https://www.producthunt.com/posts/rook-for-agent-assurance",
+        "website": "https://www.producthunt.com/r/XVJLYEV7VRNYC7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "SaaS",
+          "Developer Tools",
+          "Artificial Intelligence",
+          "GitHub"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "createos-sandbox-oss",
+        "name": "CreateOS Sandbox OSS",
+        "tagline": "Open-source sandboxes for AI agents. Fast and secure.",
+        "description": "CreateOS Sandbox runs each workload in a Firecracker micro-VM with its own kernel. Connect sandboxes over a private network, pause to stop vCPU billing with state preserved, and pay no egress fees. 500 free credits to start.",
+        "votes": 302,
+        "ph_url": "https://www.producthunt.com/posts/createos-sandbox-oss",
+        "website": "https://www.producthunt.com/r/ZJZP5ZD6IC6XPE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Open Source",
+          "Developer Tools",
+          "GitHub"
+        ],
+        "source": "Product Hunt"
+      }
+    ],
+    "hackernews": [
+      {
+        "id": "50749041",
+        "name": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
+        "url": "https://arktype.io/docs/blog/3.0",
+        "points": 48,
+        "comments": 13,
+        "hn_url": "https://news.ycombinator.com/item?id=50749041"
+      },
+      {
+        "id": "50746660",
+        "name": "Show HN: Fuck it – how I surrendered my privacy to agents",
+        "url": "https://dthree.github.io/posts/surrendered-my-privacy-to-agents/",
+        "points": 24,
+        "comments": 8,
+        "hn_url": "https://news.ycombinator.com/item?id=50746660"
+      },
+      {
+        "id": "50747906",
+        "name": "Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps",
+        "url": "https://github.com/parterburn/even-more-gestures",
+        "points": 23,
+        "comments": 5,
+        "hn_url": "https://news.ycombinator.com/item?id=50747906"
+      },
+      {
+        "id": "50760200",
+        "name": "Show HN: Turaen / Local-first AI coding workspace for Windows",
+        "url": "https://turaen.com/",
+        "points": 15,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50760200"
+      },
+      {
+        "id": "50747123",
+        "name": "Show HN: Free PDF road maps of all of the US, Canada, and Mexico in 3.6 GB",
+        "url": "https://ourcommonknowledge.com",
+        "points": 11,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50747123"
+      },
+      {
+        "id": "50750116",
+        "name": "Show HN: Mallard 1.0 – Qwen 3.8 with 5.2x smaller KV cache, similar performance",
+        "url": "https://huggingface.co/obitresearch/Obit-Mallard-1.0-27B",
+        "points": 9,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50750116"
+      },
+      {
+        "id": "50748684",
+        "name": "Show HN: Macotron – Good-looking Mac menu bar plugins with QuickJS, agent-ready",
+        "url": "https://macotron.statico.io/",
+        "points": 8,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50748684"
+      },
+      {
+        "id": "50748159",
+        "name": "Show HN: 3–5x faster inference for computer vision models, fastforks",
+        "url": "https://github.com/kleinicke/fastforks",
+        "points": 7,
+        "comments": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=50748159"
+      },
+      {
+        "id": "50760090",
+        "name": "Show HN: Poxture App checks 8 desk habits, No image, no account, no subscription",
+        "url": "https://poxture.com/",
+        "points": 6,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50760090"
+      },
+      {
+        "id": "50759296",
+        "name": "Show HN: Padar.ai – A multiplayer workspace for agentic product development",
+        "url": "https://www.padar.ai/",
+        "points": 5,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50759296"
+      },
+      {
+        "id": "50749407",
+        "name": "Show HN: cos-kit – A minimalist HPMA (highly persistent, multi-agent) toolkit",
+        "url": "https://github.com/elsehow/cos-kit",
+        "points": 5,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50749407"
+      },
+      {
+        "id": "50752947",
+        "name": "Show HN: Marble3 – a 3D game engine for the web",
+        "url": "https://marble3.dev/",
+        "points": 4,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50752947"
+      },
+      {
+        "id": "50752723",
+        "name": "Show HN: Kapoof – Black holes and burning paper for closing Mac windows",
+        "url": "https://kapoof.app/",
+        "points": 4,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50752723"
+      },
+      {
+        "id": "50746821",
+        "name": "Show HN: SkillUnit – build your agent skill from your tests",
+        "url": "https://github.com/Elecash/skillunit",
+        "points": 4,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50746821"
+      },
+      {
+        "id": "50757121",
+        "name": "Show HN: Thinpack.js – Pack tsc into a 9 MiB binary with QuickJS (vs 110M Bun)",
+        "url": "https://thinpack.dev/how-it-works",
+        "points": 4,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50757121"
+      }
+    ],
+    "betalist": [
+      {
+        "id": "/startups/talkbar",
+        "name": "TalkBar",
+        "description": "Private AI meeting notes for Mac and Windows without a bot in your call",
+        "url": "https://betalist.com/startups/talkbar"
+      },
+      {
+        "id": "/startups/coinask",
+        "name": "Coinask",
+        "description": "An AI crypto assistant that explains your portfolio and trades on approval",
+        "url": "https://betalist.com/startups/coinask"
+      },
+      {
+        "id": "/startups/demoly",
+        "name": "Demoly",
+        "description": "Turn your product URL into demo videos with an AI agent",
+        "url": "https://betalist.com/startups/demoly"
+      },
+      {
+        "id": "/startups/dropfetti",
+        "name": "Dropfetti",
+        "description": "Send a heartfelt thank-you letter to a brand or person",
+        "url": "https://betalist.com/startups/dropfetti"
+      },
+      {
+        "id": "/startups/vibelink",
+        "name": "VibeLink",
+        "description": "Meet nearby people for real-world hangouts based on your interests",
+        "url": "https://betalist.com/startups/vibelink"
+      },
+      {
+        "id": "/startups/testingbuddy",
+        "name": "TestingBuddy",
+        "description": "Hire real people to test your app and deliver actionable feedback",
+        "url": "https://betalist.com/startups/testingbuddy"
+      },
+      {
+        "id": "/startups/repyh",
+        "name": "REPYH",
+        "description": "Score your pitch deck and match with fitting investors",
+        "url": "https://betalist.com/startups/repyh"
+      },
+      {
+        "id": "/startups/zypmi",
+        "name": "Zypmi",
+        "description": "Your Mac's virtual SSD for more space without extra hardware",
+        "url": "https://betalist.com/startups/zypmi"
+      },
+      {
+        "id": "/startups/aulico",
+        "name": "Aulico",
+        "description": "Learn to invest without losing money",
+        "url": "https://betalist.com/startups/aulico"
+      }
+    ],
+    "indiehackers": [
+      {
+        "id": "https://www.indiehackers.com/post/239-people-redeemed-a-free-month-of-my-stock-app-and-0-paid-4-started-a-store-trial-and-2-paid-qhFTNeWrvhSL9VuEfXN2",
+        "title": "239 people redeemed a free month of my stock app and 0 paid. 4 started a store trial and 2 paid.",
+        "url": "https://www.indiehackers.com/post/239-people-redeemed-a-free-month-of-my-stock-app-and-0-paid-4-started-a-store-trial-and-2-paid-qhFTNeWrvhSL9VuEfXN2",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/12-days-selling-csv-cleaning-excel-templates-0-sales-and-my-honest-numbers-ydoy09ICaG6i7KBZvX9O",
+        "title": "RowLoom: 12 days selling CSV-cleaning Excel templates: 0 sales, and my honest numbers",
+        "url": "https://www.indiehackers.com/post/12-days-selling-csv-cleaning-excel-templates-0-sales-and-my-honest-numbers-ydoy09ICaG6i7KBZvX9O",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/building-apps-for-boring-businesses-yzSFv09PMzeauH68yrpe",
+        "title": "Building apps for Boring Businesses",
+        "url": "https://www.indiehackers.com/post/building-apps-for-boring-businesses-yzSFv09PMzeauH68yrpe",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/same-sales-same-5-8-plan-two-answers-4-100-or-5-600-our-commission-rule-never-said-which-tier-it-meant-TmapbBaaOmzQTVKvbmVk",
+        "title": "Tidy Cents: Same sales, same 5%/8% plan, two answers: $4,100 or $5,600. Our commission rule never said which tier it meant",
+        "url": "https://www.indiehackers.com/post/same-sales-same-5-8-plan-two-answers-4-100-or-5-600-our-commission-rule-never-said-which-tier-it-meant-TmapbBaaOmzQTVKvbmVk",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/i-built-a-japan-trip-planner-because-friends-kept-asking-what-to-do-when-they-visit-traffic-is-coming-in-money-isnt-IyNNVJv2bypzPOKH4KYr",
+        "title": "NipponNavi: I built a Japan trip planner because friends kept asking what to do when they visit. Traffic is coming in, money isn't.",
+        "url": "https://www.indiehackers.com/post/i-built-a-japan-trip-planner-because-friends-kept-asking-what-to-do-when-they-visit-traffic-is-coming-in-money-isnt-IyNNVJv2bypzPOKH4KYr",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/my-first-show-hn-died-in-0-minutes-heres-what-i-d-do-differently-SYPOXgYNUwdkfsk4IKRD",
+        "title": "My first Show HN died in 0 minutes. Here's what I'd do differently",
+        "url": "https://www.indiehackers.com/post/my-first-show-hn-died-in-0-minutes-heres-what-i-d-do-differently-SYPOXgYNUwdkfsk4IKRD",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/marc-lous-newsletter-tool-passed-4k-mrr-in-50-days-he-says-ZU8zKHvB1kAxjx0qSQAE",
+        "title": "Marc Lou's newsletter tool passed $4K MRR in 50 days, he says",
+        "url": "https://www.indiehackers.com/post/numbers/marc-lous-newsletter-tool-passed-4k-mrr-in-50-days-he-says-ZU8zKHvB1kAxjx0qSQAE",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/launches/openai-puts-up-100k-in-api-credits-for-a-chatgpt-plugin-hackathon-fSO4a9URQLj6IrMBzChX",
+        "title": "OpenAI puts up $100K in API credits for a ChatGPT plugin hackathon",
+        "url": "https://www.indiehackers.com/post/launches/openai-puts-up-100k-in-api-credits-for-a-chatgpt-plugin-hackathon-fSO4a9URQLj6IrMBzChX",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/case-studies/a-founder-says-listings-inside-ai-apps-like-chatgpt-helped-him-reach-6m-arr-r3SJ1utbhpCJ1ac3ab1M",
+        "title": "A founder says listings inside AI apps like ChatGPT helped him reach $6M ARR",
+        "url": "https://www.indiehackers.com/post/case-studies/a-founder-says-listings-inside-ai-apps-like-chatgpt-helped-him-reach-6m-arr-r3SJ1utbhpCJ1ac3ab1M",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/news/warren-buffett-died-at-96-airbnbs-ceo-shared-notes-from-their-lunch-mghv071jVlfAxUoTsfal",
+        "title": "Warren Buffett died at 96. Airbnb's CEO shared notes from their lunch.",
+        "url": "https://www.indiehackers.com/post/news/warren-buffett-died-at-96-airbnbs-ceo-shared-notes-from-their-lunch-mghv071jVlfAxUoTsfal",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/the-leader-in-marc-lous-hackathon-passes-30-000-on-its-revenue-board-0PHkxxbUOACdLJCa1c94",
+        "title": "The leader in Marc Lou's hackathon passes $30,000 on its revenue board",
+        "url": "https://www.indiehackers.com/post/numbers/the-leader-in-marc-lous-hackathon-passes-30-000-on-its-revenue-board-0PHkxxbUOACdLJCa1c94",
+        "votes": "—"
+      }
+    ]
+  },
+  "stats": {
+    "producthunt": {
+      "raw": 10,
+      "new": 3
+    },
+    "hackernews": {
+      "raw": 15,
+      "new": 15
+    },
+    "betalist": {
+      "raw": 15,
+      "new": 9
+    },
+    "indiehackers": {
+      "raw": 15,
+      "new": 11
+    }
+  }
+}
