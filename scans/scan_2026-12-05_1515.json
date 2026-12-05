@@ -1,0 +1,225 @@
+{
+  "scan_time": "2026-12-05T15:14:51.940392+00:00",
+  "sources": {
+    "producthunt": [
+      {
+        "id": "soduwork",
+        "name": "SoduWork",
+        "tagline": "AI that works for every role",
+        "description": "SoduWork is an open-source workspace where people set the standard and AI agents do the work. Assign tasks to AI like a teammate: write the goal and acceptance criteria, AI plans, executes, and shows its work. You approve at human checkpoints, and every deliverable is signed off against evidence. Toggle 37+ work skills into any chat, plug in the AI agents you already use, and keep every action on the record. Free and open source (MIT). Now in public beta.",
+        "votes": 396,
+        "ph_url": "https://www.producthunt.com/posts/soduwork",
+        "website": "https://www.producthunt.com/r/ZY3GAZ4OGNA62R?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Productivity",
+          "Open Source",
+          "Artificial Intelligence",
+          "GitHub"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "finerd-split-2",
+        "name": "finerd split",
+        "tagline": "An AI agent for splitting expenses in your group chat",
+        "description": "Add finerd split to your existing WhatsApp, Telegram or iMessage group. Just type “I paid $300 for Airbnb” and the AI agent records the expense and calculates who owes whom. Get paid back without chasing anyone. No Splitwise, Tricount, or extra apps for friends. Free, in any currency.",
+        "votes": 373,
+        "ph_url": "https://www.producthunt.com/posts/finerd-split-2",
+        "website": "https://www.producthunt.com/r/DMAT7WFZN3SVSM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Productivity",
+          "Personal Finance"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "otari-by-mozilla-ai",
+        "name": "Otari by Mozilla AI",
+        "tagline": "Every model and tool your agents need",
+        "description": "Otari is an open-source AI gateway built by Mozilla AI. Put your agents behind one API for every model, open-weight and frontier, with built-in web search, code execution and MCP. Set which models and tools each agent can use, run guardrails on every request, and log every call without storing prompts or responses. Fallbacks keep agents running when a provider fails. Get started for free at otari.ai",
+        "votes": 317,
+        "ph_url": "https://www.producthunt.com/posts/otari-by-mozilla-ai",
+        "website": "https://www.producthunt.com/r/SLPSJ2ER5R52BR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Open Source",
+          "Developer Tools",
+          "Artificial Intelligence"
+        ],
+        "source": "Product Hunt"
+      }
+    ],
+    "hackernews": [
+      {
+        "id": "50762625",
+        "name": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+        "url": "https://github.com/weavon/weavon",
+        "points": 331,
+        "comments": 146,
+        "hn_url": "https://news.ycombinator.com/item?id=50762625"
+      },
+      {
+        "id": "50766754",
+        "name": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+        "url": "https://offlaneai.com/",
+        "points": 34,
+        "comments": 18,
+        "hn_url": "https://news.ycombinator.com/item?id=50766754"
+      },
+      {
+        "id": "50765469",
+        "name": "Show HN: Plastic disk force chain simulator",
+        "url": "https://forcechains.jkool.dev/",
+        "points": 28,
+        "comments": 9,
+        "hn_url": "https://news.ycombinator.com/item?id=50765469"
+      },
+      {
+        "id": "50763534",
+        "name": "Show HN: My little VHS digitization project that turned into a family archive",
+        "url": "https://tapesplit.org",
+        "points": 25,
+        "comments": 11,
+        "hn_url": "https://news.ycombinator.com/item?id=50763534"
+      },
+      {
+        "id": "50772972",
+        "name": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+        "url": "https://github.com/microtun/microtun-boot",
+        "points": 19,
+        "comments": 5,
+        "hn_url": "https://news.ycombinator.com/item?id=50772972"
+      },
+      {
+        "id": "50767278",
+        "name": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
+        "url": "https://superdurable.io/",
+        "points": 13,
+        "comments": 10,
+        "hn_url": "https://news.ycombinator.com/item?id=50767278"
+      },
+      {
+        "id": "50762807",
+        "name": "Show HN: Tacit, silent speech headphones that work without calibration",
+        "url": "",
+        "points": 12,
+        "comments": 13,
+        "hn_url": "https://news.ycombinator.com/item?id=50762807"
+      },
+      {
+        "id": "50764740",
+        "name": "Show HN: Pushq – MIT-licensed, self-hostable alternative to BullMQ, GCP Task",
+        "url": "https://pushqueue.dev/",
+        "points": 11,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50764740"
+      },
+      {
+        "id": "50763478",
+        "name": "Show HN: Are we post-quantum? Check your site's TLS",
+        "url": "https://arewepostquantum.com/",
+        "points": 9,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50763478"
+      },
+      {
+        "id": "50770044",
+        "name": "Show HN: Rust Commander",
+        "url": "https://github.com/hbbio/rc",
+        "points": 7,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50770044"
+      },
+      {
+        "id": "50771276",
+        "name": "Show HN: ChainYourMac – a scrolling window manager for macOS",
+        "url": "https://chainyourmac.com/",
+        "points": 6,
+        "comments": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=50771276"
+      },
+      {
+        "id": "50770664",
+        "name": "Show HN: Uikits.tech – 84 open-source UI Skill Packs for AI coding agents",
+        "url": "https://uikits.tech",
+        "points": 6,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50770664"
+      },
+      {
+        "id": "50765872",
+        "name": "Show HN: Can AI agents secretly play chess?",
+        "url": "https://infotheorylab.github.io/Covert_Chess/",
+        "points": 6,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50765872"
+      },
+      {
+        "id": "50771404",
+        "name": "Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements",
+        "url": "https://gitvolt.com/",
+        "points": 6,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50771404"
+      },
+      {
+        "id": "50771191",
+        "name": "Show HN: SDF World – Exploring and editing a soft 3D world in Rust and WebGPU",
+        "url": "https://www.tomhutman.nl/sdf-world/",
+        "points": 6,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50771191"
+      }
+    ],
+    "betalist": [],
+    "indiehackers": [
+      {
+        "id": "https://www.indiehackers.com/post/six-months-ten-apps-zero-revenue-what-i-got-wrong-ZD1AgPvc1xmiuZWRLXhw",
+        "title": "Six months, ten apps, zero revenue: what I got wrong",
+        "url": "https://www.indiehackers.com/post/six-months-ten-apps-zero-revenue-what-i-got-wrong-ZD1AgPvc1xmiuZWRLXhw",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/i-paused-all-ads-signups-went-from-106-a-week-to-7-VfV3L9VSL8PJCY5iRWxF",
+        "title": "I paused all ads. Signups went from 106 a week to 7",
+        "url": "https://www.indiehackers.com/post/i-paused-all-ads-signups-went-from-106-a-week-to-7-VfV3L9VSL8PJCY5iRWxF",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/my-aso-rewrite-moved-nothing-in-4-months-Uka3nN85AMtdsghVdsRE",
+        "title": "Wean Nicotine: My ASO rewrite moved nothing in 4 months",
+        "url": "https://www.indiehackers.com/post/my-aso-rewrite-moved-nothing-in-4-months-Uka3nN85AMtdsghVdsRE",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/the-money-sheet-a-social-media-scheduler-passes-6m-arr-and-more-UemAXa3stY4tPCaSFGsK",
+        "title": "The Money Sheet: A social media scheduler passes $6M ARR, and more",
+        "url": "https://www.indiehackers.com/post/numbers/the-money-sheet-a-social-media-scheduler-passes-6m-arr-and-more-UemAXa3stY4tPCaSFGsK",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/marc-lous-hackathon-leader-grew-a-9-550-revenue-lead-to-about-16-000-88AL6sGwwNgvYzntoefL",
+        "title": "Marc Lou's hackathon leader grew a $9,550 revenue lead to about $16,000",
+        "url": "https://www.indiehackers.com/post/numbers/marc-lous-hackathon-leader-grew-a-9-550-revenue-lead-to-about-16-000-88AL6sGwwNgvYzntoefL",
+        "votes": "—"
+      }
+    ]
+  },
+  "stats": {
+    "producthunt": {
+      "raw": 10,
+      "new": 3
+    },
+    "hackernews": {
+      "raw": 15,
+      "new": 15
+    },
+    "betalist": {
+      "raw": 15,
+      "new": 0
+    },
+    "indiehackers": {
+      "raw": 15,
+      "new": 5
+    }
+  }
+}
