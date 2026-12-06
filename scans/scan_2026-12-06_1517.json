@@ -1,0 +1,203 @@
+{
+  "scan_time": "2026-12-06T15:17:27.870134+00:00",
+  "sources": {
+    "producthunt": [],
+    "hackernews": [
+      {
+        "id": "50778122",
+        "name": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+        "url": "https://d20bench.com",
+        "points": 28,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50778122"
+      },
+      {
+        "id": "50776426",
+        "name": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+        "url": "https://ibexlang.org/polars.html",
+        "points": 27,
+        "comments": 8,
+        "hn_url": "https://news.ycombinator.com/item?id=50776426"
+      },
+      {
+        "id": "50781207",
+        "name": "Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
+        "url": "https://github.com/csa7mdm/a2a-gateway",
+        "points": 12,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50781207"
+      },
+      {
+        "id": "50780266",
+        "name": "Show HN: Bebox – back end in a box, inside a single process",
+        "url": "https://bebox.run",
+        "points": 9,
+        "comments": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=50780266"
+      },
+      {
+        "id": "50778562",
+        "name": "Show HN: Study with a pen and paper, using AI as a tutor and grader",
+        "url": "https://github.com/nichochar/ari",
+        "points": 8,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50778562"
+      },
+      {
+        "id": "50783719",
+        "name": "Show HN: TinyDVD shrinks DVDs by 75% while preserving menus and special features",
+        "url": "https://github.com/boutell/tinydvd",
+        "points": 6,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50783719"
+      },
+      {
+        "id": "50776334",
+        "name": "Show HN: I built Yapped, a WhatsApp Wrapped that runs in the browser",
+        "url": "https://yapped.devwithcoffee.com/",
+        "points": 6,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50776334"
+      },
+      {
+        "id": "50784084",
+        "name": "Show HN: Browser PPTX viewer and PDF export beat many office suites in fidelity",
+        "url": "https://structurify.io/en/pptx-fidelity/",
+        "points": 6,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50784084"
+      },
+      {
+        "id": "50776387",
+        "name": "Show HN: 3,700 AI UGC reactions for TikTok and Instagram to promote your app",
+        "url": "https://www.ugcreactionvideos.com/",
+        "points": 6,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50776387"
+      },
+      {
+        "id": "50778093",
+        "name": "Show HN: Kapelle – Terminal chat room for your agents",
+        "url": "https://github.com/EdwardLiuyc/kapelle",
+        "points": 5,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50778093"
+      },
+      {
+        "id": "50782857",
+        "name": "Show HN: Rili – Practice speaking English by calling an AI tutor",
+        "url": "https://yofluent.com",
+        "points": 5,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50782857"
+      },
+      {
+        "id": "50782041",
+        "name": "Show HN: I have $200 Claude API credits",
+        "url": "https://www.5year.art/wall/",
+        "points": 4,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50782041"
+      },
+      {
+        "id": "50781239",
+        "name": "Show HN: Image to Excel – Layout-aware table photos and scanned PDFs to .xlsx",
+        "url": "https://imagetoexcel.io/",
+        "points": 4,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50781239"
+      },
+      {
+        "id": "50776821",
+        "name": "Show HN: Keep the AI polish. Show your human thinking for social media posts",
+        "url": "https://original-thinking.github.io/",
+        "points": 4,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50776821"
+      },
+      {
+        "id": "50776665",
+        "name": "Show HN: A lightweight, no-fuss Hacker News client for your terminal",
+        "url": "https://github.com/jsattler/hn",
+        "points": 4,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50776665"
+      }
+    ],
+    "betalist": [],
+    "indiehackers": [
+      {
+        "id": "https://www.indiehackers.com/post/how-do-you-decide-a-new-tool-is-worth-a-second-visit-CXANSg5u5jU4SoNjpY7w",
+        "title": "How do you decide a new tool is worth a second visit?",
+        "url": "https://www.indiehackers.com/post/how-do-you-decide-a-new-tool-is-worth-a-second-visit-CXANSg5u5jU4SoNjpY7w",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/quitpayingfor-week-2-152-pages-indexed-80-google-clicks-0-and-the-homepage-nobody-clicks-dKp7AKxEsuJD0IdwB3SS",
+        "title": "QuitPayingFor, week 2: 152 pages indexed, 80 Google clicks, $0, and the homepage nobody clicks",
+        "url": "https://www.indiehackers.com/post/quitpayingfor-week-2-152-pages-indexed-80-google-clicks-0-and-the-homepage-nobody-clicks-dKp7AKxEsuJD0IdwB3SS",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/2-800-cold-emails-to-small-associations-36-replies-zero-sign-ups-and-the-bug-that-explained-it-J2IUbsT5lCnzeetDDzK7",
+        "title": "2,800 cold emails to small associations: 36 replies, zero sign-ups, and the bug that explained it",
+        "url": "https://www.indiehackers.com/post/2-800-cold-emails-to-small-associations-36-replies-zero-sign-ups-and-the-bug-that-explained-it-J2IUbsT5lCnzeetDDzK7",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/chatgpt-linked-google-maps-in-88-of-the-local-answers-we-saved-for-nationwide-businesses-it-was-16-JwuBdEpHqkDeXI4QCYhS",
+        "title": "ChatGPT linked Google Maps in 88% of the local answers we saved. For nationwide businesses it was 16%.",
+        "url": "https://www.indiehackers.com/post/chatgpt-linked-google-maps-in-88-of-the-local-answers-we-saved-for-nationwide-businesses-it-was-16-JwuBdEpHqkDeXI4QCYhS",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/should-everyone-on-a-4-person-team-bring-in-at-least-one-user-who-stays-my-team-says-no-GzkPqTZZa7MWRF9GvzdT",
+        "title": "AimLive: Should everyone on a 4-person team bring in at least one user who stays? My team says no.",
+        "url": "https://www.indiehackers.com/post/should-everyone-on-a-4-person-team-bring-in-at-least-one-user-who-stays-my-team-says-no-GzkPqTZZa7MWRF9GvzdT",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/an-x-growth-tool-co-founder-says-tweeting-paid-him-almost-30k-in-a-year-w2mKEDDRoegKcpS2zC0p",
+        "title": "An X growth tool co-founder says tweeting paid him almost $30K in a year",
+        "url": "https://www.indiehackers.com/post/numbers/an-x-growth-tool-co-founder-says-tweeting-paid-him-almost-30k-in-a-year-w2mKEDDRoegKcpS2zC0p",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/first-place-on-marc-lous-hackathon-board-shows-more-revenue-than-the-next-two-combined-U24IjixINiWgo3aclxLV",
+        "title": "First place on Marc Lou's hackathon board shows more revenue than the next two combined",
+        "url": "https://www.indiehackers.com/post/numbers/first-place-on-marc-lous-hackathon-board-shows-more-revenue-than-the-next-two-combined-U24IjixINiWgo3aclxLV",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/a-developer-says-his-pay-once-community-is-nearing-400k-in-revenue-uHLysSbNEC9OSwQurDnc",
+        "title": "A developer says his pay-once community is nearing $400K in revenue",
+        "url": "https://www.indiehackers.com/post/numbers/a-developer-says-his-pay-once-community-is-nearing-400k-in-revenue-uHLysSbNEC9OSwQurDnc",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/a-solo-habit-app-turned-a-slump-into-39-growth-SkdSN0xRRMJmYPQxk2pe",
+        "title": "A solo habit app turned a slump into 39% growth",
+        "url": "https://www.indiehackers.com/post/numbers/a-solo-habit-app-turned-a-slump-into-39-growth-SkdSN0xRRMJmYPQxk2pe",
+        "votes": "—"
+      }
+    ]
+  },
+  "stats": {
+    "producthunt": {
+      "raw": 10,
+      "new": 0
+    },
+    "hackernews": {
+      "raw": 15,
+      "new": 15
+    },
+    "betalist": {
+      "raw": 15,
+      "new": 0
+    },
+    "indiehackers": {
+      "raw": 15,
+      "new": 9
+    }
+  }
+}
