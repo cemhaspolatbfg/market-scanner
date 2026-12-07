@@ -1,0 +1,331 @@
+{
+  "scan_time": "2026-12-07T18:32:37.831819+00:00",
+  "sources": {
+    "producthunt": [
+      {
+        "id": "mira-e27a9fa4-e041-4713-ad55-440a168d0857",
+        "name": "Mira",
+        "tagline": "The agent workspace for builders who can't stop shipping",
+        "description": "IDEs gave you autocomplete. ADEs gave you solo coding windows. Mira is the next-gen AI workspace where you direct unlimited agents with AI triage and cross-session @-handoffs. Run all frontier models on one plan (up to 90% off from $10, or BYOK free). Go beyond code with all-in-one Agent Tools (35 platforms, 128 APIs, 60+ MCP; save $1,000+/mo). Work multiplayer with always-on cloud & mobile approval, plain files on your disk, and 1-click Cursor, Orca T3 Code import.",
+        "votes": 345,
+        "ph_url": "https://www.producthunt.com/posts/mira-e27a9fa4-e041-4713-ad55-440a168d0857",
+        "website": "https://www.producthunt.com/r/WXDVTHVEA6RQ4N?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Productivity",
+          "Developer Tools",
+          "Artificial Intelligence"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "ultramock-2",
+        "name": "Ultramock",
+        "tagline": "The design tool for creating premium product visuals",
+        "description": "Turn app, website and SaaS screens into polished images and motion for launches, marketing, websites and portfolios.",
+        "votes": 310,
+        "ph_url": "https://www.producthunt.com/posts/ultramock-2",
+        "website": "https://www.producthunt.com/r/5OV4Y4F32VLT3Y?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Design Tools",
+          "Productivity",
+          "Marketing"
+        ],
+        "source": "Product Hunt"
+      }
+    ],
+    "hackernews": [
+      {
+        "id": "50788058",
+        "name": "Show HN: German Enigma Machine Walkthrough",
+        "url": "https://raemond.com/enigma/",
+        "points": 163,
+        "comments": 16,
+        "hn_url": "https://news.ycombinator.com/item?id=50788058"
+      },
+      {
+        "id": "50792969",
+        "name": "Show HN: Low-Poly Version of Helsinki",
+        "url": "https://helsinki.catjam.fi/",
+        "points": 111,
+        "comments": 34,
+        "hn_url": "https://news.ycombinator.com/item?id=50792969"
+      },
+      {
+        "id": "50795469",
+        "name": "Show HN: Free Bank Money – how I earned $8300 opening US bank accounts",
+        "url": "https://freebankmoney.com/",
+        "points": 22,
+        "comments": 5,
+        "hn_url": "https://news.ycombinator.com/item?id=50795469"
+      },
+      {
+        "id": "50788153",
+        "name": "Show HN: Plays – a video player for macOS and Linux that gets HDR right",
+        "url": "https://github.com/velocityzen/Plays",
+        "points": 16,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50788153"
+      },
+      {
+        "id": "50791136",
+        "name": "Show HN: Musql, a JITed SQLite, now with a self-hosted turso cloud alternative",
+        "url": "https://github.com/samyfodil/musql",
+        "points": 12,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50791136"
+      },
+      {
+        "id": "50789458",
+        "name": "Show HN: WhatUpSF – A web radio app that plays artists performing in SF tonight",
+        "url": "https://www.whatupsf.com/",
+        "points": 12,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50789458"
+      },
+      {
+        "id": "50788836",
+        "name": "Show HN: We built a supersonic rocket from scratch",
+        "url": "https://www.henryspeiser.com/projects/custom-rocket",
+        "points": 11,
+        "comments": 5,
+        "hn_url": "https://news.ycombinator.com/item?id=50788836"
+      },
+      {
+        "id": "50786926",
+        "name": "Show HN: 1,073,741,824 live checkboxes in one 128 MiB MMAP file (bots welcome)",
+        "url": "https://obc.wtz.nz/",
+        "points": 8,
+        "comments": 5,
+        "hn_url": "https://news.ycombinator.com/item?id=50786926"
+      },
+      {
+        "id": "50792846",
+        "name": "Show HN: Reduce agent cost without affecting perfermance using typesafe's Jev",
+        "url": "https://contextwaise.com",
+        "points": 8,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50792846"
+      },
+      {
+        "id": "50789370",
+        "name": "Show HN: MaaC – Text Music Language and AI-Native Rust DAW with VST3/Clap",
+        "url": "https://github.com/tksuns12/maac",
+        "points": 7,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50789370"
+      },
+      {
+        "id": "50795896",
+        "name": "Show HN: Replace ads with words you want to learn",
+        "url": "https://palimpscape.com",
+        "points": 6,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50795896"
+      },
+      {
+        "id": "50792301",
+        "name": "Show HN: I'm 16 and built Spotify Wrapped for X/Twitter",
+        "url": "https://x.heedeo.com/",
+        "points": 6,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50792301"
+      },
+      {
+        "id": "50795969",
+        "name": "Show HN: Revey – Mission based alarm clock for heavy sleepers",
+        "url": "https://revey.app/en",
+        "points": 6,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50795969"
+      },
+      {
+        "id": "50795151",
+        "name": "Show HN: Wsr – an agent edits model weights, and a judge decides if it ships",
+        "url": "https://github.com/ayushh0110/Weight-Space-Repair",
+        "points": 6,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50795151"
+      },
+      {
+        "id": "50787218",
+        "name": "Show HN: Brood Agent – A code-mode RLM harness built on Elixir",
+        "url": "https://broodagent.com/",
+        "points": 6,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50787218"
+      }
+    ],
+    "betalist": [
+      {
+        "id": "/startups/wisenest",
+        "name": "WiseNest",
+        "description": "Bilingual retirement planning for families with individual logins",
+        "url": "https://betalist.com/startups/wisenest"
+      },
+      {
+        "id": "/startups/coet",
+        "name": "Coet",
+        "description": "Get licensed professionals to review your AI agent’s regulated work",
+        "url": "https://betalist.com/startups/coet"
+      },
+      {
+        "id": "/startups/fortwatch-ai",
+        "name": "FortWatch.ai",
+        "description": "Attack surface monitoring warns about weak spots before breaches",
+        "url": "https://betalist.com/startups/fortwatch-ai"
+      },
+      {
+        "id": "/startups/image-to-image-tool",
+        "name": "Image to Image Tool",
+        "description": "Transform a photo into a new version with simple instructions",
+        "url": "https://betalist.com/startups/image-to-image-tool"
+      },
+      {
+        "id": "/startups/selva",
+        "name": "Selva",
+        "description": "Discover mindful brands and small ideas for a simpler, calmer life",
+        "url": "https://betalist.com/startups/selva"
+      },
+      {
+        "id": "/startups/playaily",
+        "name": "Playaily",
+        "description": "Play daily word and trivia games with a unique reversed trivia mode",
+        "url": "https://betalist.com/startups/playaily"
+      },
+      {
+        "id": "/startups/erpclimb",
+        "name": "ERPClimb",
+        "description": "Learn SAP hands-on and prepare for interviews with AI support",
+        "url": "https://betalist.com/startups/erpclimb"
+      },
+      {
+        "id": "/startups/statpur",
+        "name": "Statpur",
+        "description": "Track visitors, traffic sources, and revenue without cookies",
+        "url": "https://betalist.com/startups/statpur"
+      },
+      {
+        "id": "/startups/ascripto",
+        "name": "Ascripto",
+        "description": "Standardize email signatures and run banner campaigns company-wide",
+        "url": "https://betalist.com/startups/ascripto"
+      },
+      {
+        "id": "/startups/parentily",
+        "name": "Parentily",
+        "description": "One homework list per kid from school emails, photos, and voice",
+        "url": "https://betalist.com/startups/parentily"
+      },
+      {
+        "id": "/startups/serviceflow-pro",
+        "name": "ServiceFlow Pro",
+        "description": "Field service software for scheduling, dispatch, and invoicing",
+        "url": "https://betalist.com/startups/serviceflow-pro"
+      },
+      {
+        "id": "/startups/donemail",
+        "name": "DoneMail",
+        "description": "Triage email fast with four actions and focused follow-ups",
+        "url": "https://betalist.com/startups/donemail"
+      },
+      {
+        "id": "/startups/sportto",
+        "name": "Sportto",
+        "description": "Analyze your sports prediction skills for free with no money involved",
+        "url": "https://betalist.com/startups/sportto"
+      },
+      {
+        "id": "/startups/vibemellow",
+        "name": "VibeMellow",
+        "description": "Drag photos, edit frames, create agency-quality videos in minutes",
+        "url": "https://betalist.com/startups/vibemellow"
+      }
+    ],
+    "indiehackers": [
+      {
+        "id": "https://www.indiehackers.com/post/android-has-100k-downloads-ios-is-live-and-almost-has-no-reviews-im-a-bit-stuck-DRP61pf2p5pSY21tQCat",
+        "title": "Android has 100K+ downloads. iOS is live and almost has no reviews. I'm a bit stuck.",
+        "url": "https://www.indiehackers.com/post/android-has-100k-downloads-ios-is-live-and-almost-has-no-reviews-im-a-bit-stuck-DRP61pf2p5pSY21tQCat",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/90-of-my-traffic-comes-from-one-product-it-produces-14-of-my-signups-6j7DMqJdjISq89ige7W1",
+        "title": "90% of my traffic comes from one product. It produces 14% of my signups.",
+        "url": "https://www.indiehackers.com/post/90-of-my-traffic-comes-from-one-product-it-produces-14-of-my-signups-6j7DMqJdjISq89ige7W1",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/octia-a-slow-one-idea-at-a-time-piano-guitar-and-ukulele-learning-app-a-week-after-launch-12-signups-nobody-finished-lesson-1-CWRCOkaQ1VlLiqqQIllO",
+        "title": "Octia: a slow, one-idea-at-a-time piano, guitar and ukulele learning app. A week after launch: 12 signups, nobody finished Lesson 1",
+        "url": "https://www.indiehackers.com/post/octia-a-slow-one-idea-at-a-time-piano-guitar-and-ukulele-learning-app-a-week-after-launch-12-signups-nobody-finished-lesson-1-CWRCOkaQ1VlLiqqQIllO",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/i-emailed-about-550-app-owners-about-real-security-problems-in-their-repos-7-replied-nobody-bought-OpAJE3jCDc0WJwKDYhfI",
+        "title": "I emailed about 550 app owners about real security problems in their repos. 7 replied, nobody bought.",
+        "url": "https://www.indiehackers.com/post/i-emailed-about-550-app-owners-about-real-security-problems-in-their-repos-7-replied-nobody-bought-OpAJE3jCDc0WJwKDYhfI",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/they-didnt-churn-they-blamed-themselves-HLkRNANU7prP5c5VGLiK",
+        "title": "They didn't churn. They blamed themselves.",
+        "url": "https://www.indiehackers.com/post/they-didnt-churn-they-blamed-themselves-HLkRNANU7prP5c5VGLiK",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/case-studies/reaching-12k-in-monthly-sales-by-building-with-ai-and-launching-on-appsumo-sdl6mYQYa7uPWk1CC8xn",
+        "title": "Reaching $12k in monthly sales by building with AI and launching on AppSumo",
+        "url": "https://www.indiehackers.com/post/case-studies/reaching-12k-in-monthly-sales-by-building-with-ai-and-launching-on-appsumo-sdl6mYQYa7uPWk1CC8xn",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/a-medell-n-wellness-clubs-month-3-revenue-hit-28k-a-co-founder-says-AoMieLg07FzE5bKKXluv",
+        "title": "A Medellín wellness club's month 3 revenue hit $28K, a co-founder says",
+        "url": "https://www.indiehackers.com/post/numbers/a-medell-n-wellness-clubs-month-3-revenue-hit-28k-a-co-founder-says-AoMieLg07FzE5bKKXluv",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/pricing/openais-always-on-chatgpt-agent-no-longer-requires-a-100-pro-plan-rr46tlmTjHOfsIoTGN6k",
+        "title": "OpenAI's always-on ChatGPT agent no longer requires a $100 Pro plan",
+        "url": "https://www.indiehackers.com/post/pricing/openais-always-on-chatgpt-agent-no-longer-requires-a-100-pro-plan-rr46tlmTjHOfsIoTGN6k",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/a-founder-building-a-3d-app-says-ai-api-billing-runs-10-to-20-a-part-zYbJroGjSeoBhycudQk4",
+        "title": "A founder building a 3D app says AI API billing runs $10 to $20 a part",
+        "url": "https://www.indiehackers.com/post/numbers/a-founder-building-a-3d-app-says-ai-api-billing-runs-10-to-20-a-part-zYbJroGjSeoBhycudQk4",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/trends/some-builders-are-stacking-up-to-11-claude-ultra-plans-at-once-4IVyYr8iwAtE2yIcRjqE",
+        "title": "Some builders are stacking up to 11 Claude Ultra plans at once",
+        "url": "https://www.indiehackers.com/post/trends/some-builders-are-stacking-up-to-11-claude-ultra-plans-at-once-4IVyYr8iwAtE2yIcRjqE",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/news/active-attacks-hit-a-wordpress-caching-plugin-updating-isnt-enough-rT4MgYxMtFvZjNBGv8sp",
+        "title": "Active attacks hit a WordPress caching plugin. Updating isn't enough.",
+        "url": "https://www.indiehackers.com/post/news/active-attacks-hit-a-wordpress-caching-plugin-updating-isnt-enough-rT4MgYxMtFvZjNBGv8sp",
+        "votes": "—"
+      }
+    ]
+  },
+  "stats": {
+    "producthunt": {
+      "raw": 10,
+      "new": 2
+    },
+    "hackernews": {
+      "raw": 15,
+      "new": 15
+    },
+    "betalist": {
+      "raw": 15,
+      "new": 14
+    },
+    "indiehackers": {
+      "raw": 15,
+      "new": 11
+    }
+  }
+}
