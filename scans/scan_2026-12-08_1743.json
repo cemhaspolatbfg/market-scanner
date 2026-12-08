@@ -1,0 +1,243 @@
+{
+  "scan_time": "2026-12-08T17:43:25.264016+00:00",
+  "sources": {
+    "producthunt": [
+      {
+        "id": "2026-year-in-code",
+        "name": "2026 Year in Code",
+        "tagline": "Your coding year summarized with GitHub Wrapped",
+        "description": "GitHub Wrapped is back for 2026. Type your GitHub username and get your year in code as a short story: commits, longest streak, best month and day, stars, top languages, your rank and your power level. Then download a share card in 4 styles and 5 colours. No sign-in and no permissions: it only reads what is already public on your profile. Free and unofficial.",
+        "votes": 297,
+        "ph_url": "https://www.producthunt.com/posts/2026-year-in-code",
+        "website": "https://www.producthunt.com/r/QABHUA3D6DGNCC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Developer Tools",
+          "GitHub"
+        ],
+        "source": "Product Hunt"
+      }
+    ],
+    "hackernews": [
+      {
+        "id": "50799160",
+        "name": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+        "url": "https://defyallchallenges.com/",
+        "points": 497,
+        "comments": 102,
+        "hn_url": "https://news.ycombinator.com/item?id=50799160"
+      },
+      {
+        "id": "50798894",
+        "name": "Show HN: A map of where your savings would last a lifetime",
+        "url": "https://wheretoretire.app",
+        "points": 114,
+        "comments": 92,
+        "hn_url": "https://news.ycombinator.com/item?id=50798894"
+      },
+      {
+        "id": "50807506",
+        "name": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+        "url": "https://superspl.at/scene/5a0f9818",
+        "points": 113,
+        "comments": 19,
+        "hn_url": "https://news.ycombinator.com/item?id=50807506"
+      },
+      {
+        "id": "50803342",
+        "name": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+        "url": "https://postbirdapp.com/",
+        "points": 74,
+        "comments": 19,
+        "hn_url": "https://news.ycombinator.com/item?id=50803342"
+      },
+      {
+        "id": "50802246",
+        "name": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+        "url": "https://getfrostbyte.dev/?via=hn",
+        "points": 51,
+        "comments": 35,
+        "hn_url": "https://news.ycombinator.com/item?id=50802246"
+      },
+      {
+        "id": "50807427",
+        "name": "Show HN: Ladybird browser engine ported to Android",
+        "url": "https://tenlux.tech/ladybird/en/",
+        "points": 12,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50807427"
+      },
+      {
+        "id": "50800174",
+        "name": "Show HN: How to Master Sales in the Shortest Time?",
+        "url": "https://www.therawlogs.com/how-to-master-sales-in-the-shortest-time/",
+        "points": 9,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50800174"
+      },
+      {
+        "id": "50801595",
+        "name": "Show HN: Verre, a 14MB Rust UI for Claude Code, Codex, and ACP CLIs",
+        "url": "https://github.com/EveningStudy/verre",
+        "points": 7,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50801595"
+      },
+      {
+        "id": "50807487",
+        "name": "Show HN: I'm improving my game every day",
+        "url": "https://tiberava.online/",
+        "points": 7,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50807487"
+      },
+      {
+        "id": "50809643",
+        "name": "Show HN: Let Codex or Claude Code help protect your Mac",
+        "url": "https://github.com/jin-su-choi/activity-observer",
+        "points": 6,
+        "comments": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=50809643"
+      },
+      {
+        "id": "50798431",
+        "name": "Show HN: Multiplayer AI: Agents that sits in channels and get operated by team",
+        "url": "https://theoma.ai",
+        "points": 6,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50798431"
+      },
+      {
+        "id": "50807727",
+        "name": "Show HN: Callhome – Open-source, zero-auth MCP callback server in Go",
+        "url": "https://github.com/casco-hq/callhome",
+        "points": 6,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50807727"
+      },
+      {
+        "id": "50800511",
+        "name": "Show HN: The missing search feature for Messages that Apple refuses to build",
+        "url": "https://testflight.apple.com/join/aTs659p3",
+        "points": 6,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50800511"
+      },
+      {
+        "id": "50800855",
+        "name": "Show HN: Pelican on a bike, but every point is a graph node",
+        "url": "https://pelican-graph.pelican-graph-pages.workers.dev/",
+        "points": 5,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50800855"
+      },
+      {
+        "id": "50804490",
+        "name": "Show HN: Quantized.uk – LLM VRAM calculator calibrated on real runs",
+        "url": "https://quantized.uk/tools/vram-calc/",
+        "points": 5,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50804490"
+      }
+    ],
+    "betalist": [
+      {
+        "id": "/startups/happywanai",
+        "name": "HappyWanAI",
+        "description": "Generate short AI videos with sound from text or a photo",
+        "url": "https://betalist.com/startups/happywanai"
+      },
+      {
+        "id": "/startups/boomer",
+        "name": "Boomer",
+        "description": "Immigration paperwork without endless email threads",
+        "url": "https://betalist.com/startups/boomer"
+      }
+    ],
+    "indiehackers": [
+      {
+        "id": "https://www.indiehackers.com/post/launch-day-is-a-spike-whats-your-plan-for-day-30-sQJQGdj9RUk7wrQSqW62",
+        "title": "Launch day is a spike. What's your plan for day 30?",
+        "url": "https://www.indiehackers.com/post/launch-day-is-a-spike-whats-your-plan-for-day-30-sQJQGdj9RUk7wrQSqW62",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/i-have-4-080-indexed-pages-and-0-paying-customers-what-am-i-missing-5MEkHzwSn86QHBOhD35X",
+        "title": "I have 4,080 indexed pages and 0 paying customers. What am I missing?",
+        "url": "https://www.indiehackers.com/post/i-have-4-080-indexed-pages-and-0-paying-customers-what-am-i-missing-5MEkHzwSn86QHBOhD35X",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/need-your-advice-0-9-99-49-99-199-99-for-an-ai-that-adapts-to-64-attention-types-too-steep-GjUlZspZU8o84erCUDuE",
+        "title": "AimLive: Need your advice: $0 → $9.99 → $49.99 → $199.99 for an AI that adapts to 64 attention types. Too steep?",
+        "url": "https://www.indiehackers.com/post/need-your-advice-0-9-99-49-99-199-99-for-an-ai-that-adapts-to-64-attention-types-too-steep-GjUlZspZU8o84erCUDuE",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/a-part-timer-booked-a-week-off-our-tracker-charged-40-hours-she-works-24-euJmcAVmBzU3Zo5CLQ9S",
+        "title": "Tidy Cents: A part-timer booked a week off. Our tracker charged 40 hours. She works 24.",
+        "url": "https://www.indiehackers.com/post/a-part-timer-booked-a-week-off-our-tracker-charged-40-hours-she-works-24-euJmcAVmBzU3Zo5CLQ9S",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/i-said-seo-was-our-priority-three-finished-page-fixes-were-still-waiting-to-go-live-TCrqq8fwHeYxY2C5qvoU",
+        "title": "I said SEO was our priority. Three finished page fixes were still waiting to go live",
+        "url": "https://www.indiehackers.com/post/i-said-seo-was-our-priority-three-finished-page-fixes-were-still-waiting-to-go-live-TCrqq8fwHeYxY2C5qvoU",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/launches/google-releases-nano-banana-3-an-image-model-that-edits-in-layers-DY0t9O6qwcgBc9Y7Fffc",
+        "title": "Google releases Nano Banana 3, an image model that edits in layers",
+        "url": "https://www.indiehackers.com/post/launches/google-releases-nano-banana-3-an-image-model-that-edits-in-layers-DY0t9O6qwcgBc9Y7Fffc",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/case-studies/reaching-200k-arr-by-turning-a-personal-analytics-tool-into-a-saas-loUYJMJXvsmjApzsRNtM",
+        "title": "Reaching $200k ARR by turning a personal analytics tool into a SaaS",
+        "url": "https://www.indiehackers.com/post/case-studies/reaching-200k-arr-by-turning-a-personal-analytics-tool-into-a-saas-loUYJMJXvsmjApzsRNtM",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/launches/payments-service-polar-lets-founders-set-their-prices-in-code-8DkTId8QrFs4A2Splko0",
+        "title": "Payments service Polar lets founders set their prices in code",
+        "url": "https://www.indiehackers.com/post/launches/payments-service-polar-lets-founders-set-their-prices-in-code-8DkTId8QrFs4A2Splko0",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/launches/claude-can-now-make-changes-in-your-quickbooks-ledger-GjH4xdWC3IBNgS1GUOo2",
+        "title": "Claude can now make changes in your QuickBooks ledger",
+        "url": "https://www.indiehackers.com/post/launches/claude-can-now-make-changes-in-your-quickbooks-ledger-GjH4xdWC3IBNgS1GUOo2",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/chatgpts-3b-ad-run-rate-rests-on-a-single-cyber-monday-QjH8O3TJKTDb5SO1UjJV",
+        "title": "ChatGPT's $3B ad run rate rests on a single Cyber Monday",
+        "url": "https://www.indiehackers.com/post/numbers/chatgpts-3b-ad-run-rate-rests-on-a-single-cyber-monday-QjH8O3TJKTDb5SO1UjJV",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/exits/tiny-valued-letterboxd-at-60m-in-2023-the-new-york-times-is-paying-330m-lmOxOjR2gBMsLC371wAe",
+        "title": "Tiny valued Letterboxd at $60M in 2023. The New York Times is paying $330M.",
+        "url": "https://www.indiehackers.com/post/exits/tiny-valued-letterboxd-at-60m-in-2023-the-new-york-times-is-paying-330m-lmOxOjR2gBMsLC371wAe",
+        "votes": "—"
+      }
+    ]
+  },
+  "stats": {
+    "producthunt": {
+      "raw": 10,
+      "new": 1
+    },
+    "hackernews": {
+      "raw": 15,
+      "new": 15
+    },
+    "betalist": {
+      "raw": 15,
+      "new": 2
+    },
+    "indiehackers": {
+      "raw": 15,
+      "new": 11
+    }
+  }
+}
