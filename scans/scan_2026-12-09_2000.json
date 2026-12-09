@@ -1,0 +1,262 @@
+{
+  "scan_time": "2026-12-09T20:00:08.259940+00:00",
+  "sources": {
+    "producthunt": [
+      {
+        "id": "buffy-by-freebuff",
+        "name": "Buffy by Freebuff",
+        "tagline": "Your 100% free, unlimited personal AI assistant",
+        "description": "Buffy is the most powerful, but completely free, personal AI assistant. Buffy can connect to all your tools, shop on your behalf, schedule tasks, and proactively help you get more work done. Buffy is also built directly into Freebuff, allowing it to delegate and manage your complex coding tasks, chats, and more. Buffy is available on iOS/Android, web, and desktop. Check out Buffy at freebuff.com",
+        "votes": 466,
+        "ph_url": "https://www.producthunt.com/posts/buffy-by-freebuff",
+        "website": "https://www.producthunt.com/r/RD6EF55BQSF572?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Productivity",
+          "Artificial Intelligence",
+          "Vibe coding"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "evals-by-agnost-ai",
+        "name": "Evals by Agnost AI",
+        "tagline": "Self-maintaining evals for your AI agents",
+        "description": "Fully managed evals, built straight from your production traces. Agnost turns real conversations into golden datasets, writes LLM judges and Python checks from where your agent actually failed, calibrates them with human review, and simulates tools and world state to test your real agent. Compare prompts, models and harnesses from MCP, CLI, SDK or CI. Judges, sandboxes and infra all included, and as your traffic changes, your evals update themselves.",
+        "votes": 373,
+        "ph_url": "https://www.producthunt.com/posts/evals-by-agnost-ai",
+        "website": "https://www.producthunt.com/r/NIMBDT3YEHCQK3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Analytics",
+          "Developer Tools",
+          "Artificial Intelligence"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "concourse-3",
+        "name": "Concourse",
+        "tagline": "Build proactive finance AI agents on your data",
+        "description": "Build finance agents that improve and replace the software you used to buy. Concourse agents monitor your finance data, flag what needs attention, and do the work, from bank recs to collections, writing back within your approvals. Every number traces to its source.",
+        "votes": 323,
+        "ph_url": "https://www.producthunt.com/posts/concourse-3",
+        "website": "https://www.producthunt.com/r/SJKP25JOXI4LYU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Artificial Intelligence",
+          "Finance",
+          "Accounting"
+        ],
+        "source": "Product Hunt"
+      }
+    ],
+    "hackernews": [
+      {
+        "id": "50820622",
+        "name": "Show HN: Qwen4-35B running at 20tps a on phone NPU with a from-scratch C engine",
+        "url": "https://twitter.com/redp314/status/2130027338125721705",
+        "points": 20,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50820622"
+      },
+      {
+        "id": "50822726",
+        "name": "Show HN: Entity MCP for AI agents – schema, UI, and RLS/FLS, not raw SQL",
+        "url": "https://github.com/yourappspace/yourappspace-mcp",
+        "points": 15,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50822726"
+      },
+      {
+        "id": "50816693",
+        "name": "Show HN: Hemmingway Cloud – 1,500 tok/s Qwen4 35B API and open-source TTFT bench",
+        "url": "https://cloud.hemmingway.io/",
+        "points": 14,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50816693"
+      },
+      {
+        "id": "50823127",
+        "name": "Show HN: Trunk Dynamic CI – Only run the jobs you need",
+        "url": "https://trunk.io/dynamic-ci",
+        "points": 11,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50823127"
+      },
+      {
+        "id": "50824736",
+        "name": "Show HN: Celesketch – Have your agent draw your app's architecture in 3D",
+        "url": "https://www.celesketch.com/",
+        "points": 9,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50824736"
+      },
+      {
+        "id": "50819538",
+        "name": "Show HN: Git Graph Plus – A Replacement for the Unmaintained Git Graph",
+        "url": "https://github.com/the0807/git-graph-plus",
+        "points": 7,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50819538"
+      },
+      {
+        "id": "50818928",
+        "name": "Show HN: Explore your adopted pixel from NASA's new Nancy Grace Roman Telescope",
+        "url": "https://myromanpixel.com/",
+        "points": 6,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50818928"
+      },
+      {
+        "id": "50821690",
+        "name": "Show HN: Swiftplot – canvas charts that stay fast at a million points",
+        "url": "https://swiftplot.dev/",
+        "points": 6,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50821690"
+      },
+      {
+        "id": "50822345",
+        "name": "Show HN: A LinkedIn MCP server that puts 190 actions behind three tools",
+        "url": "https://github.com/gtm-api/linkedin-mcp",
+        "points": 5,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50822345"
+      },
+      {
+        "id": "50820436",
+        "name": "Show HN: Nightly Updated Azure IP Ranges for OpenTofu",
+        "url": "https://github.com/aeimer/terraform-azure-ip-ranges",
+        "points": 5,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50820436"
+      },
+      {
+        "id": "50814852",
+        "name": "Show HN: MiroTalk LK – Self-hosted video meetings built on LiveKit",
+        "url": "https://github.com/miroslavpejic85/mirotalk-lk",
+        "points": 5,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50814852"
+      },
+      {
+        "id": "50825231",
+        "name": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
+        "url": "https://techgenerous.com",
+        "points": 4,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50825231"
+      },
+      {
+        "id": "50818566",
+        "name": "Show HN: CoMemor- Stop coding agents from re-debugging the same repo errors",
+        "url": "https://comemor.tech/",
+        "points": 4,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50818566"
+      },
+      {
+        "id": "50826505",
+        "name": "Show HN: Shmem – open-source memory for coding agents, shareable with your team",
+        "url": "https://github.com/second-moment-ai/shmem",
+        "points": 4,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50826505"
+      },
+      {
+        "id": "50814458",
+        "name": "Show HN: Full Kubernetes in Browser",
+        "url": "https://k8s.now",
+        "points": 4,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50814458"
+      }
+    ],
+    "betalist": [
+      {
+        "id": "/startups/texthyper",
+        "name": "Texthyper",
+        "description": "Read and organize saved articles on a clean, distraction-free page",
+        "url": "https://betalist.com/startups/texthyper"
+      }
+    ],
+    "indiehackers": [
+      {
+        "id": "https://www.indiehackers.com/post/i-built-a-chrome-extension-to-cut-repetitive-job-applications-what-would-make-you-trust-it-2kn3fjGIW13Z0yJrHHka",
+        "title": "I built a Chrome extension to cut repetitive job applications. What would make you trust it?",
+        "url": "https://www.indiehackers.com/post/i-built-a-chrome-extension-to-cut-repetitive-job-applications-what-would-make-you-trust-it-2kn3fjGIW13Z0yJrHHka",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/free-tools-took-our-organic-traffic-from-200-to-3-600-visits-in-a-month-here-is-what-we-built-8OjJ3CB89lk1uMWo8HuP",
+        "title": "Free tools took our organic traffic from 200 to 3,600 visits in a month. Here is what we built",
+        "url": "https://www.indiehackers.com/post/free-tools-took-our-organic-traffic-from-200-to-3-600-visits-in-a-month-here-is-what-we-built-8OjJ3CB89lk1uMWo8HuP",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/how-did-you-get-your-first-users-before-your-product-was-out-hg5IYEE4cycHLk0GiHtG",
+        "title": "Trackio: How did you get your first users before your product was out?",
+        "url": "https://www.indiehackers.com/post/how-did-you-get-your-first-users-before-your-product-was-out-hg5IYEE4cycHLk0GiHtG",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/627-clicks-3-registrations-and-24-93-in-affiliate-revenue-WAx62Ddv3FJq5pkEep0E",
+        "title": "627 clicks, 3 registrations and $24.93 in affiliate revenue",
+        "url": "https://www.indiehackers.com/post/627-clicks-3-registrations-and-24-93-in-affiliate-revenue-WAx62Ddv3FJq5pkEep0E",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/case-studies/a-rival-entrant-says-the-100k-hackathon-leader-sells-ai-christmas-movies-KTU8EXa7jXx2EVCTXUHu",
+        "title": "A rival entrant says the $100K Hackathon leader sells AI Christmas movies",
+        "url": "https://www.indiehackers.com/post/case-studies/a-rival-entrant-says-the-100k-hackathon-leader-sells-ai-christmas-movies-KTU8EXa7jXx2EVCTXUHu",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/the-paid-side-of-open-source-bullmq-had-a-record-65-755-month-WHgfYB1qewMApTi2eXMs",
+        "title": "The paid side of open-source BullMQ had a record $65,755 month",
+        "url": "https://www.indiehackers.com/post/numbers/the-paid-side-of-open-source-bullmq-had-a-record-65-755-month-WHgfYB1qewMApTi2eXMs",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/zenframes-side-experiment-became-a-wall-screen-and-a-64-497-november-jn16Zk6SC01agkICmlgh",
+        "title": "Zenframe's side experiment became a wall screen, and a $64,497 November",
+        "url": "https://www.indiehackers.com/post/numbers/zenframes-side-experiment-became-a-wall-screen-and-a-64-497-november-jn16Zk6SC01agkICmlgh",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/launches/claude-code-got-about-40-lighter-without-a-rewrite-YbHUHeAtIDg2bs40QYGB",
+        "title": "Claude Code got about 40% lighter without a rewrite",
+        "url": "https://www.indiehackers.com/post/launches/claude-code-got-about-40-lighter-without-a-rewrite-YbHUHeAtIDg2bs40QYGB",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/bazzlys-founder-says-closed-signups-cost-him-about-20k-in-mrr-FdTNwFhqdduUset7yXex",
+        "title": "Bazzly's founder says closed signups cost him about $20K in MRR",
+        "url": "https://www.indiehackers.com/post/numbers/bazzlys-founder-says-closed-signups-cost-him-about-20k-in-mrr-FdTNwFhqdduUset7yXex",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/pricing/cloudflare-is-raising-r2s-storage-price-by-23-in-2027-6dnB6FwYgOsljVflMSUi",
+        "title": "Cloudflare is raising R2's storage price by 23% in 2027",
+        "url": "https://www.indiehackers.com/post/pricing/cloudflare-is-raising-r2s-storage-price-by-23-in-2027-6dnB6FwYgOsljVflMSUi",
+        "votes": "—"
+      }
+    ]
+  },
+  "stats": {
+    "producthunt": {
+      "raw": 10,
+      "new": 3
+    },
+    "hackernews": {
+      "raw": 15,
+      "new": 15
+    },
+    "betalist": {
+      "raw": 15,
+      "new": 1
+    },
+    "indiehackers": {
+      "raw": 15,
+      "new": 10
+    }
+  }
+}
