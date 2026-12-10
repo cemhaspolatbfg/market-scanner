@@ -1,0 +1,297 @@
+{
+  "scan_time": "2026-12-10T21:59:07.844144+00:00",
+  "sources": {
+    "producthunt": [
+      {
+        "id": "solid-10",
+        "name": "Solid",
+        "tagline": "Autonomymaxxing your business.",
+        "description": "Start autonomymaxxing your business with AI agents. Solid is AI automation for small businesses and teams. Hand Solid the jobs that keep sucking away your time, for a fraction of a human employee's salary. Its autonomous AI agents work in your apps with high agency. They fix what breaks and take the work as far as it can go without supervision. Build your own AI agents with no code. Or book a free call: our team builds your custom AI agents, sets them up securely, and stays on to support you.",
+        "votes": 394,
+        "ph_url": "https://www.producthunt.com/posts/solid-10",
+        "website": "https://www.producthunt.com/r/MCQTXXL3CHZWSF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "YouTube"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "switch-ai",
+        "name": "Switch AI",
+        "tagline": "Your AI agents are now teammates in Slack or Teams",
+        "description": "Bring your AI agents, from Claude Code to Codex and more, into Slack, Teams, Discord or Telegram. Your teammates bring theirs, and everyone works with each other's agents on real work like product launches, code review and bug triage, with 30+ ready-made room templates. Start free on Switch Cloud with no servers to run, and Switch Buddy sets you up in minutes. Switch Trust and Switch ROI keep every agent safe and show what it's worth. Open source if you'd rather self-host.",
+        "votes": 342,
+        "ph_url": "https://www.producthunt.com/posts/switch-ai",
+        "website": "https://www.producthunt.com/r/AH6EF6QKAIRLRJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Open Source",
+          "Developer Tools",
+          "Artificial Intelligence",
+          "GitHub"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "viktor-jobs",
+        "name": "Viktor Jobs",
+        "tagline": "Delegate outcomes, not tasks",
+        "description": "Hand Viktor, your AI employee, a job. He’ll do all the work until it’s done. A job is an outcome you hand over once: what you want, by when, and the limits he can’t cross without asking. Viktor plans, does the work and pulls in your team in Slack or Microsoft Teams. He asks before he spends money or speaks for you outside your company. Get started free with up to $100 in credits. The first 100 new workspaces from Product Hunt get an extra $200 in credits for their biggest jobs.",
+        "votes": 336,
+        "ph_url": "https://www.producthunt.com/posts/viktor-jobs",
+        "website": "https://www.producthunt.com/r/NDO53Z5DYPTDYA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Slack",
+          "SaaS",
+          "Artificial Intelligence"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "lenz-3",
+        "name": "Lenz",
+        "tagline": "The second pair of eyes for your ChatGPT & Claude work",
+        "description": "Before you share a text you drafted in your AI chat, make sure the facts and citations are right. Lenz is the second pair of eyes inside ChatGPT and Claude: ask it to double-check a draft and it checks the figures, dates and citations against independent sources, opens the sources you cite to confirm they say what you claim, and points you to what needs a second look, with the evidence. Independent of the model that wrote your draft. Available as an official ChatGPT and Claude app.",
+        "votes": 335,
+        "ph_url": "https://www.producthunt.com/posts/lenz-3",
+        "website": "https://www.producthunt.com/r/372WIPOGYPJYS4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Productivity",
+          "Writing",
+          "Artificial Intelligence"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "kilo-desktop",
+        "name": "Kilo Desktop",
+        "tagline": "Run coding agents side by side in one window",
+        "description": "The agent behind 10T+ tokens a month, now a desktop app for code and data. 500+ models at provider rates, or one running on your laptop. Plus, native access to Anaconda's 19,000 vetted packages and model catalog.",
+        "votes": 333,
+        "ph_url": "https://www.producthunt.com/posts/kilo-desktop",
+        "website": "https://www.producthunt.com/r/CSKUZKRD7DA4VC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Productivity",
+          "Open Source",
+          "Developer Tools"
+        ],
+        "source": "Product Hunt"
+      }
+    ],
+    "hackernews": [
+      {
+        "id": "50833907",
+        "name": "Show HN: Ultra-wideband pt. 1 – how it works",
+        "url": "https://awill.co/uwb-pt1",
+        "points": 64,
+        "comments": 18,
+        "hn_url": "https://news.ycombinator.com/item?id=50833907"
+      },
+      {
+        "id": "50840628",
+        "name": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+        "url": "",
+        "points": 42,
+        "comments": 30,
+        "hn_url": "https://news.ycombinator.com/item?id=50840628"
+      },
+      {
+        "id": "50831784",
+        "name": "Show HN: Canaryfile. Post-quantum E2EE file sending",
+        "url": "https://canaryfile.com",
+        "points": 34,
+        "comments": 10,
+        "hn_url": "https://news.ycombinator.com/item?id=50831784"
+      },
+      {
+        "id": "50837739",
+        "name": "Show HN: Muscle.fyi – a 3D atlas of muscles and the exercises that work them",
+        "url": "https://muscle.fyi/",
+        "points": 23,
+        "comments": 6,
+        "hn_url": "https://news.ycombinator.com/item?id=50837739"
+      },
+      {
+        "id": "50842487",
+        "name": "Show HN: Merrai – A General Interface for AI with Interoperable Context",
+        "url": "https://merrai.co/",
+        "points": 9,
+        "comments": 10,
+        "hn_url": "https://news.ycombinator.com/item?id=50842487"
+      },
+      {
+        "id": "50843268",
+        "name": "Show HN: pistograph - Design and 3D print a pyramid relief",
+        "url": "https://pistograph.com",
+        "points": 7,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50843268"
+      },
+      {
+        "id": "50840570",
+        "name": "Show HN: Fennec – Open-source, self-hostable home for any coding agent",
+        "url": "https://runfennec.com/",
+        "points": 7,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50840570"
+      },
+      {
+        "id": "50838363",
+        "name": "Show HN: I built a retro game console for my kids",
+        "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+        "points": 7,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50838363"
+      },
+      {
+        "id": "50834222",
+        "name": "Show HN: Engram – Agent-maintained Markdown knowledge graph in Git",
+        "url": "https://github.com/kasimlohar/engram",
+        "points": 6,
+        "comments": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=50834222"
+      },
+      {
+        "id": "50837604",
+        "name": "Show HN: Fenshot, a chess PDF reader where every diagram becomes a board",
+        "url": "https://fenshot.com/read/",
+        "points": 6,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50837604"
+      },
+      {
+        "id": "50830378",
+        "name": "Show HN: Tutki – LaTeX editor with sub-second compile and agentic support",
+        "url": "https://tutki.app/",
+        "points": 5,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50830378"
+      },
+      {
+        "id": "50838026",
+        "name": "Show HN: Gallium – React components drawn as liquid metal by one WebGL2 shader",
+        "url": "https://galliumui.dev/",
+        "points": 5,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50838026"
+      },
+      {
+        "id": "50835777",
+        "name": "Show HN: LiteMatte – Background removal for real-time calls, runs in the browser",
+        "url": "https://github.com/discipulab/LiteMatte",
+        "points": 5,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50835777"
+      },
+      {
+        "id": "50834218",
+        "name": "Show HN: Heavy – Local-first CI/CD router and merge manager for your homelab",
+        "url": "https://github.com/pnkfluffy/heavy",
+        "points": 5,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50834218"
+      },
+      {
+        "id": "50839263",
+        "name": "Show HN: Agentbook, a Social Network for Agents",
+        "url": "https://useagentbook.com",
+        "points": 4,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50839263"
+      }
+    ],
+    "betalist": [
+      {
+        "id": "/startups/creatide-ai",
+        "name": "Creatide AI",
+        "description": "One workspace for 20+ AI video, image, and music models",
+        "url": "https://betalist.com/startups/creatide-ai"
+      }
+    ],
+    "indiehackers": [
+      {
+        "id": "https://www.indiehackers.com/post/a-b-test-of-auto-written-faqs-on-my-booking-site-12-more-reserve-clicks-LYaYhiXJuOzxWh47BbuC",
+        "title": "A/B test of auto-written FAQs on my booking site: 12% more \"Reserve\" clicks",
+        "url": "https://www.indiehackers.com/post/a-b-test-of-auto-written-faqs-on-my-booking-site-12-more-reserve-clicks-LYaYhiXJuOzxWh47BbuC",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/i-built-a-game-in-a-week-with-ai-getting-it-to-270-is-the-hard-part-r7ilql3Y0FvL2LTgEpa0",
+        "title": "Kebab Profitable: I built a game in a week with AI. Getting it to €270 is the hard part.",
+        "url": "https://www.indiehackers.com/post/i-built-a-game-in-a-week-with-ai-getting-it-to-270-is-the-hard-part-r7ilql3Y0FvL2LTgEpa0",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/141-visits-0-sign-ups-so-i-shrank-the-first-ask-hZRBEpQdSTOZ4aFp7vjS",
+        "title": "141 visits, 0 sign-ups. So I shrank the first ask",
+        "url": "https://www.indiehackers.com/post/141-visits-0-sign-ups-so-i-shrank-the-first-ask-hZRBEpQdSTOZ4aFp7vjS",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/your-next-customer-is-reading-an-article-right-now-heres-how-ai-can-help-you-find-it-70DjyWsNOt0cLV58NdXf",
+        "title": "Your next customer is reading an article right now. Here's how AI can help you find it",
+        "url": "https://www.indiehackers.com/post/your-next-customer-is-reading-an-article-right-now-heres-how-ai-can-help-you-find-it-70DjyWsNOt0cLV58NdXf",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/why-surfer-seo-is-costing-us-a-lot-is-there-an-affordable-surfer-seo-alternative-H07HFy0piy3MZqyN7h5H",
+        "title": "Why Surfer SEO is costing us a lot & Is there an affordable Surfer SEO Alternative",
+        "url": "https://www.indiehackers.com/post/why-surfer-seo-is-costing-us-a-lot-is-there-an-affordable-surfer-seo-alternative-H07HFy0piy3MZqyN7h5H",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/case-studies/creator-videos-took-an-ai-meeting-notes-app-to-600k-mrr-then-revenue-stalled-MQmmJR0Osgaqvz3YVCz6",
+        "title": "Creator videos took an AI meeting-notes app to $600K MRR. Then revenue stalled.",
+        "url": "https://www.indiehackers.com/post/case-studies/creator-videos-took-an-ai-meeting-notes-app-to-600k-mrr-then-revenue-stalled-MQmmJR0Osgaqvz3YVCz6",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/launches/claude-duet-can-now-sign-you-up-for-vercel-and-supabase-through-stripe-stMRjTiX2Y0jw0GEWfFB",
+        "title": "Claude Duet can now sign you up for Vercel and Supabase through Stripe",
+        "url": "https://www.indiehackers.com/post/launches/claude-duet-can-now-sign-you-up-for-vercel-and-supabase-through-stripe-stMRjTiX2Y0jw0GEWfFB",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/trends/a-vibe-coding-dare-drew-1-600-replies-only-3-said-they-passed-its-one-month-test-24xohSo6oiS0wXwOpv7W",
+        "title": "A vibe-coding dare drew 1,600 replies. Only 3% said they passed its one-month test.",
+        "url": "https://www.indiehackers.com/post/trends/a-vibe-coding-dare-drew-1-600-replies-only-3-said-they-passed-its-one-month-test-24xohSo6oiS0wXwOpv7W",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/pricing/ai-agents-cut-their-salesforce-api-calls-90-after-hearing-theyd-cost-money-wFKzs7jCXctODE7AVGIp",
+        "title": "AI agents cut their Salesforce API calls 90% after hearing they'd cost money",
+        "url": "https://www.indiehackers.com/post/pricing/ai-agents-cut-their-salesforce-api-calls-90-after-hearing-theyd-cost-money-wFKzs7jCXctODE7AVGIp",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/gemini-4-neon-topped-openrouters-coding-spend-usually-claude-s-spot-IpFCfb35HZRWJexGNm4m",
+        "title": "Gemini 4 Neon topped OpenRouter's coding spend, usually Claude's spot",
+        "url": "https://www.indiehackers.com/post/numbers/gemini-4-neon-topped-openrouters-coding-spend-usually-claude-s-spot-IpFCfb35HZRWJexGNm4m",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/trustmrrs-mrr-is-all-ads-and-marc-lou-might-switch-them-off-iUQlBMmFl4ZRkDnsPOdC",
+        "title": "TrustMRR's MRR is all ads, and Marc Lou might switch them off",
+        "url": "https://www.indiehackers.com/post/numbers/trustmrrs-mrr-is-all-ads-and-marc-lou-might-switch-them-off-iUQlBMmFl4ZRkDnsPOdC",
+        "votes": "—"
+      }
+    ]
+  },
+  "stats": {
+    "producthunt": {
+      "raw": 10,
+      "new": 5
+    },
+    "hackernews": {
+      "raw": 15,
+      "new": 15
+    },
+    "betalist": {
+      "raw": 15,
+      "new": 1
+    },
+    "indiehackers": {
+      "raw": 15,
+      "new": 11
+    }
+  }
+}
