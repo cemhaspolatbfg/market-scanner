@@ -1,0 +1,325 @@
+{
+  "scan_time": "2026-12-12T21:37:09.673911+00:00",
+  "sources": {
+    "producthunt": [
+      {
+        "id": "claude-duet-3",
+        "name": "Claude Duet",
+        "tagline": "Proactive AI agent for work",
+        "description": "Make room for your best work with Claude Duet. It's a proactive agent that comes to you first. Throughout the day, it checks connected tools like your email and calendar and picks up tasks before you ask. It has its own computer in the cloud, so it can keep working while you're away. Now out of research preview and available as a standalone app in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.",
+        "votes": 380,
+        "ph_url": "https://www.producthunt.com/posts/claude-duet-3",
+        "website": "https://www.producthunt.com/r/VCVVGHYYKJ5L4S?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Messaging",
+          "Artificial Intelligence",
+          "Bots"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "altertable-ai",
+        "name": "Altertable.ai",
+        "tagline": "The agentic platform that puts your company data to work",
+        "description": "Altertable is an AI-native data platform built on DuckDB for agents, apps, and humans. Ingest records and files through SQL, APIs, or existing pipelines. Capture product events with SDKs, and send logs, traces, and metrics through OpenTelemetry. Federate queries across your databases, warehouses, and S3 buckets, leaving the data where it lives. Join ingested and external data with the same SQL engine. Add metrics, semantic models, and docs as shared context for agents and humans.",
+        "votes": 355,
+        "ph_url": "https://www.producthunt.com/posts/altertable-ai",
+        "website": "https://www.producthunt.com/r/KW7LJOPS65CTLO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Developer Tools",
+          "Database",
+          "SDK"
+        ],
+        "source": "Product Hunt"
+      }
+    ],
+    "hackernews": [
+      {
+        "id": "50864434",
+        "name": "Show HN: Building a peer to peer \"internet\"",
+        "url": "https://github.com/plainprince/pwb",
+        "points": 184,
+        "comments": 109,
+        "hn_url": "https://news.ycombinator.com/item?id=50864434"
+      },
+      {
+        "id": "50861666",
+        "name": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+        "url": "https://eraofai.org/",
+        "points": 95,
+        "comments": 38,
+        "hn_url": "https://news.ycombinator.com/item?id=50861666"
+      },
+      {
+        "id": "50865651",
+        "name": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
+        "url": "https://github.com/Azzurriii/egron",
+        "points": 76,
+        "comments": 25,
+        "hn_url": "https://news.ycombinator.com/item?id=50865651"
+      },
+      {
+        "id": "50863119",
+        "name": "Show HN: Turning an old iPad into an always-on wall dashboard",
+        "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+        "points": 44,
+        "comments": 15,
+        "hn_url": "https://news.ycombinator.com/item?id=50863119"
+      },
+      {
+        "id": "50865101",
+        "name": "Show HN: No Slop UI",
+        "url": "https://no-slop-ui.dev/",
+        "points": 41,
+        "comments": 17,
+        "hn_url": "https://news.ycombinator.com/item?id=50865101"
+      },
+      {
+        "id": "50868786",
+        "name": "Show HN: Lightweight glTF Exports of Microsoft's Rocketbox Avatars for Three.js",
+        "url": "https://github.com/ch-bas/rocketbox-threejs",
+        "points": 32,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50868786"
+      },
+      {
+        "id": "50867755",
+        "name": "Show HN: Hacker News Power Tools",
+        "url": "https://veeragoni.github.io/hackernews-powertools/",
+        "points": 29,
+        "comments": 7,
+        "hn_url": "https://news.ycombinator.com/item?id=50867755"
+      },
+      {
+        "id": "50862399",
+        "name": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+        "url": "https://rdui.app",
+        "points": 21,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50862399"
+      },
+      {
+        "id": "50868442",
+        "name": "Show HN: OiaPeda, a tiny jukebox on your home WiFi",
+        "url": "https://github.com/victorcarrico/oiapeda",
+        "points": 16,
+        "comments": 8,
+        "hn_url": "https://news.ycombinator.com/item?id=50868442"
+      },
+      {
+        "id": "50868134",
+        "name": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+        "url": "https://github.com/tuct/alpstuga-esphome",
+        "points": 15,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50868134"
+      },
+      {
+        "id": "50865776",
+        "name": "Show HN: Offidia – Offline Notion alternative in a single HTML file",
+        "url": "https://github.com/cr545l/offidia",
+        "points": 15,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50865776"
+      },
+      {
+        "id": "50862998",
+        "name": "Show HN: GPT-6.3 Astra and Gemini made GEB videos and playgrounds",
+        "url": "https://www.signalandnoise.email/projects/geb-astra/",
+        "points": 12,
+        "comments": 9,
+        "hn_url": "https://news.ycombinator.com/item?id=50862998"
+      },
+      {
+        "id": "50867299",
+        "name": "Show HN: Loop, a Kubernetes-native agentic offensive framework",
+        "url": "https://github.com/r3drun3/loop",
+        "points": 11,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50867299"
+      },
+      {
+        "id": "50868825",
+        "name": "Show HN: Kennelbench – Which language is the most token-efficient for CRUD apps?",
+        "url": "https://www.kennelbench.pet/",
+        "points": 7,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50868825"
+      },
+      {
+        "id": "50864792",
+        "name": "Show HN: Brevier –  a reading browser on Rust (no webview, no CSS, no JS)",
+        "url": "https://brevier.bizibah.com/",
+        "points": 6,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50864792"
+      }
+    ],
+    "betalist": [
+      {
+        "id": "/startups/ai-agents-marketplace",
+        "name": "AI Agents Marketplace",
+        "description": "Discover and hire AI agents across 300+ human-equivalent roles",
+        "url": "https://betalist.com/startups/ai-agents-marketplace"
+      },
+      {
+        "id": "/startups/pixelflow",
+        "name": "PixelFlow",
+        "description": "Server-side conversion tracking for 7 ad platforms without a tag manager",
+        "url": "https://betalist.com/startups/pixelflow"
+      },
+      {
+        "id": "/startups/opttab",
+        "name": "Opttab",
+        "description": "Help brands be discoverable and chosen by AI shopping agents",
+        "url": "https://betalist.com/startups/opttab"
+      },
+      {
+        "id": "/startups/moonriot",
+        "name": "Moonriot",
+        "description": "Quotes clients sign on their phone, then invoices in one tap",
+        "url": "https://betalist.com/startups/moonriot"
+      },
+      {
+        "id": "/startups/fontdance",
+        "name": "FontDance",
+        "description": "Generate usable fonts from a prompt or image and export TTF or WOFF2",
+        "url": "https://betalist.com/startups/fontdance"
+      },
+      {
+        "id": "/startups/seedance3",
+        "name": "seedance 3.0",
+        "description": "Turn text, pictures, and reference media into short AI videos",
+        "url": "https://betalist.com/startups/seedance3"
+      },
+      {
+        "id": "/startups/orizn-sober",
+        "name": "ORIZN Sober",
+        "description": "A recovery app for any addiction where a slip never resets you to zero",
+        "url": "https://betalist.com/startups/orizn-sober"
+      },
+      {
+        "id": "/startups/airies",
+        "name": "AIRIES",
+        "description": "Learn practical AI skills with gamified lessons and an AI coach",
+        "url": "https://betalist.com/startups/airies"
+      },
+      {
+        "id": "/startups/matana-labs",
+        "name": "Matana Labs",
+        "description": "Backtest trading ideas on second-by-second data before risking money",
+        "url": "https://betalist.com/startups/matana-labs"
+      },
+      {
+        "id": "/startups/djournee",
+        "name": "Djournee",
+        "description": "One AI planner for work, family and everything in between",
+        "url": "https://betalist.com/startups/djournee"
+      },
+      {
+        "id": "/startups/typetoflow",
+        "name": "TypeToFlow",
+        "description": "AI workflows for your files, right in your browser",
+        "url": "https://betalist.com/startups/typetoflow"
+      },
+      {
+        "id": "/startups/houseprecheck",
+        "name": "HousePrecheck",
+        "description": "Toronto house records on one page before making an offer",
+        "url": "https://betalist.com/startups/houseprecheck"
+      },
+      {
+        "id": "/startups/viral-video-ai",
+        "name": "Viral Video AI",
+        "description": "Free AI video generator for TikTok, Instagram, and YouTube Shorts",
+        "url": "https://betalist.com/startups/viral-video-ai"
+      },
+      {
+        "id": "/startups/creatrflow-os",
+        "name": "CreatrFlow OS",
+        "description": "Build a personalized weekly content system sized to your time",
+        "url": "https://betalist.com/startups/creatrflow-os"
+      }
+    ],
+    "indiehackers": [
+      {
+        "id": "https://www.indiehackers.com/post/no-sale-in-19-days-turns-out-91-of-my-customers-were-fake-AWoH3tw3fCviGSVpQSEB",
+        "title": "No sale in 19 days. Turns out 91% of my \"customers\" were fake.",
+        "url": "https://www.indiehackers.com/post/no-sale-in-19-days-turns-out-91-of-my-customers-were-fake-AWoH3tw3fCviGSVpQSEB",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/ai-videos-shouldnt-look-same-so-we-built-brand-kits-skills-on-cardboard-and-now-you-can-make-every-video-tasteful-and-yours-l7wkQSk8WcoAx7ys2gXm",
+        "title": "AI videos shouldn't look same. So we built Brand Kits & Skills on Cardboard, and now, you can make every video tasteful and yours!",
+        "url": "https://www.indiehackers.com/post/ai-videos-shouldnt-look-same-so-we-built-brand-kits-skills-on-cardboard-and-now-you-can-make-every-video-tasteful-and-yours-l7wkQSk8WcoAx7ys2gXm",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/how-do-you-decide-what-to-blog-about-when-nobody-knows-your-product-yet-BeuJ8xBMHldkkuYp3jkx",
+        "title": "Ploma: How do you decide what to blog about when nobody knows your product yet?",
+        "url": "https://www.indiehackers.com/post/how-do-you-decide-what-to-blog-about-when-nobody-knows-your-product-yet-BeuJ8xBMHldkkuYp3jkx",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/i-built-keepfollow-because-traditional-crms-felt-too-complicated-SgVAk1BeXnCezQ556kia",
+        "title": "I built KeepFollow because traditional CRMs felt too complicated.",
+        "url": "https://www.indiehackers.com/post/i-built-keepfollow-because-traditional-crms-felt-too-complicated-SgVAk1BeXnCezQ556kia",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/three-people-an-80m-run-rate-and-a-1-700-a-day-ai-payroll-joDuQ0HcHG2oO4SDofxC",
+        "title": "Three people, an $80M run rate, and a $1,700-a-day AI payroll",
+        "url": "https://www.indiehackers.com/post/numbers/three-people-an-80m-run-rate-and-a-1-700-a-day-ai-payroll-joDuQ0HcHG2oO4SDofxC",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/news/the-half-price-claude-can-cost-as-much-as-the-full-price-one-K77Ty2lVQp04Pd5BkJNI",
+        "title": "The half-price Claude can cost as much as the full-price one",
+        "url": "https://www.indiehackers.com/post/news/the-half-price-claude-can-cost-as-much-as-the-full-price-one-K77Ty2lVQp04Pd5BkJNI",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/one-hackathon-entrant-is-now-outselling-the-next-nine-combined-2oj5OzmrMPiG80pwSalF",
+        "title": "One hackathon entrant is now outselling the next nine combined",
+        "url": "https://www.indiehackers.com/post/numbers/one-hackathon-entrant-is-now-outselling-the-next-nine-combined-2oj5OzmrMPiG80pwSalF",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/launches/codex-films-the-app-videos-you-keep-putting-off-tXZUTLFXW7MhDgIjG7eg",
+        "title": "Codex films the app videos you keep putting off",
+        "url": "https://www.indiehackers.com/post/launches/codex-films-the-app-videos-you-keep-putting-off-tXZUTLFXW7MhDgIjG7eg",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/pricing/googles-200-ai-plan-can-buy-about-50x-more-in-its-own-app-than-in-opencode-n3OrJMl13ecFo7rGeSur",
+        "title": "Google's $200 AI plan can buy about 50x more in its own app than in OpenCode",
+        "url": "https://www.indiehackers.com/post/pricing/googles-200-ai-plan-can-buy-about-50x-more-in-its-own-app-than-in-opencode-n3OrJMl13ecFo7rGeSur",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/a-14-year-old-made-14k-at-a-school-that-aims-to-mint-millionaires-1HJlF1ZpyJuxqMQo3DQo",
+        "title": "A 14-year-old made $14K at a school that aims to mint millionaires",
+        "url": "https://www.indiehackers.com/post/numbers/a-14-year-old-made-14k-at-a-school-that-aims-to-mint-millionaires-1HJlF1ZpyJuxqMQo3DQo",
+        "votes": "—"
+      }
+    ]
+  },
+  "stats": {
+    "producthunt": {
+      "raw": 10,
+      "new": 2
+    },
+    "hackernews": {
+      "raw": 15,
+      "new": 15
+    },
+    "betalist": {
+      "raw": 15,
+      "new": 14
+    },
+    "indiehackers": {
+      "raw": 15,
+      "new": 10
+    }
+  }
+}
