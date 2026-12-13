@@ -1,0 +1,310 @@
+{
+  "scan_time": "2026-12-13T20:57:00.550163+00:00",
+  "sources": {
+    "producthunt": [
+      {
+        "id": "nico-2",
+        "name": "Nico",
+        "tagline": "AI desktop buddy. Share your screen, talk about anything.",
+        "description": "Nico is your AI desktop buddy on Mac. Share your screen, talk about anything. She sees what you're working on, points things out, and is always up for a chat. Hold a key and ask, circle what you mean, or drop a file on her. No copy-pasting, no explaining, no prompts to write.",
+        "votes": 345,
+        "ph_url": "https://www.producthunt.com/posts/nico-2",
+        "website": "https://www.producthunt.com/r/63KX5EEVCLFJSL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Mac",
+          "Productivity",
+          "Artificial Intelligence"
+        ],
+        "source": "Product Hunt"
+      }
+    ],
+    "hackernews": [
+      {
+        "id": "50877124",
+        "name": "Show HN: Technomachina – A techno music generator running in the browser",
+        "url": "https://technomachina.surge.sh/",
+        "points": 12,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50877124"
+      },
+      {
+        "id": "50872399",
+        "name": "Show HN: Local Git hook for active code review (Help needed)",
+        "url": "https://afonsopaiva.github.io/kanko/",
+        "points": 11,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50872399"
+      },
+      {
+        "id": "50873017",
+        "name": "Show HN: New Page – A start page you make your own",
+        "url": "https://new-page.me/",
+        "points": 6,
+        "comments": 5,
+        "hn_url": "https://news.ycombinator.com/item?id=50873017"
+      },
+      {
+        "id": "50876783",
+        "name": "Show HN: Carillon, a 35B model split across CPU-only machines",
+        "url": "https://github.com/lucapersichini/carillon",
+        "points": 6,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50876783"
+      },
+      {
+        "id": "50874430",
+        "name": "Show HN: Tuck, a 600-line menu bar icon hider for macOS (MIT)",
+        "url": "https://github.com/dominik-meszaros/tuck",
+        "points": 6,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50874430"
+      },
+      {
+        "id": "50872111",
+        "name": "Show HN: Ask your phone anything with no internet, get the real source passage",
+        "url": "https://unshut.org/",
+        "points": 5,
+        "comments": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=50872111"
+      },
+      {
+        "id": "50876522",
+        "name": "Show HN: NousViz, an open-source BI tool you can self-host",
+        "url": "https://nousviz.com/",
+        "points": 5,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50876522"
+      },
+      {
+        "id": "50873131",
+        "name": "Show HN: Four – a 60s anime horror short, every frame made by Python in Blender",
+        "url": "https://github.com/apoorvdarshan/compilm/tree/main/films/four",
+        "points": 5,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50873131"
+      },
+      {
+        "id": "50871796",
+        "name": "Show HN: TracePcap – Self-hosted PCAP forensics with Suricata and local LLMs",
+        "url": "https://github.com/NotYuSheng/TracePcap",
+        "points": 5,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50871796"
+      },
+      {
+        "id": "50873120",
+        "name": "Show HN: WanMint – plan 45s AI video shots and compare per-second API costs",
+        "url": "https://wanmint.com/",
+        "points": 5,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50873120"
+      },
+      {
+        "id": "50872528",
+        "name": "Show HN: Interactive 3D Engine for Learning",
+        "url": "https://gmnz.xyz/motorlab/",
+        "points": 5,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50872528"
+      },
+      {
+        "id": "50870671",
+        "name": "Show HN: CosmoQt – Compile a GUI app once, run it everywhere",
+        "url": "https://www.arnorehn.de/blog/2026/12/12/cosmoqt-compile-a-gui-app-once-run-it-everywhere/",
+        "points": 5,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50870671"
+      },
+      {
+        "id": "50877474",
+        "name": "Show HN: An app and website that tell you what sports game to watch and why",
+        "url": "https://www.thelineup.is/tonight",
+        "points": 4,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50877474"
+      },
+      {
+        "id": "50876654",
+        "name": "Show HN: Emuly, a free Android emulator that runs in your GitHub Codespace",
+        "url": "https://emuly.xyz",
+        "points": 4,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50876654"
+      },
+      {
+        "id": "50874946",
+        "name": "Show HN: I made a visual Browser because I got sick of tabs",
+        "url": "https://canvasbrowser.io",
+        "points": 4,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50874946"
+      }
+    ],
+    "betalist": [
+      {
+        "id": "/startups/coado",
+        "name": "Coado",
+        "description": "Brew better coffee with guided timers and a built-in journal",
+        "url": "https://betalist.com/startups/coado"
+      },
+      {
+        "id": "/startups/paww",
+        "name": "Paww",
+        "description": "Organize daily care, health records, and shared dog routines",
+        "url": "https://betalist.com/startups/paww"
+      },
+      {
+        "id": "/startups/universal-paper",
+        "name": "Universal Paper",
+        "description": "Open language and engine for drafting and verifying supply chain agreements",
+        "url": "https://betalist.com/startups/universal-paper"
+      },
+      {
+        "id": "/startups/datemyride",
+        "name": "DateMyRide",
+        "description": "Meet people by the car they drive, dream of, or don’t have",
+        "url": "https://betalist.com/startups/datemyride"
+      },
+      {
+        "id": "/startups/quiztr",
+        "name": "Quiztr",
+        "description": "Turn your notes into skills you actually master",
+        "url": "https://betalist.com/startups/quiztr"
+      },
+      {
+        "id": "/startups/raytonica",
+        "name": "Raytonica",
+        "description": "Review footage fast with keyboard playback and visual search",
+        "url": "https://betalist.com/startups/raytonica"
+      },
+      {
+        "id": "/startups/imagey",
+        "name": "imagey",
+        "description": "Resize, compress, crop, and convert images in your browser",
+        "url": "https://betalist.com/startups/imagey"
+      },
+      {
+        "id": "/startups/audioclear-ai",
+        "name": "Audioclear AI",
+        "description": "Clean recordings, remove noise, and split songs into stems",
+        "url": "https://betalist.com/startups/audioclear-ai"
+      },
+      {
+        "id": "/startups/sage-focus-studio",
+        "name": "Sage & Focus Studio",
+        "description": "Zero-login ADHD focus timers, brown noise, and 4K sleep cinema",
+        "url": "https://betalist.com/startups/sage-focus-studio"
+      },
+      {
+        "id": "/startups/revern",
+        "name": "Revern",
+        "description": "Find where any photo was taken using AI with verifiable evidence",
+        "url": "https://betalist.com/startups/revern"
+      },
+      {
+        "id": "/startups/songflip",
+        "name": "SongFlip",
+        "description": "TestFlight",
+        "url": "https://betalist.com/startups/songflip"
+      },
+      {
+        "id": "/startups/aurafora",
+        "name": "AuraFora",
+        "description": "A job board for your house where only your kids can apply",
+        "url": "https://betalist.com/startups/aurafora"
+      },
+      {
+        "id": "/startups/facesearch",
+        "name": "FaceSearch",
+        "description": "Upload a photo to find matching faces across the web",
+        "url": "https://betalist.com/startups/facesearch"
+      },
+      {
+        "id": "/startups/vigilhold",
+        "name": "Vigilhold",
+        "description": "Linux server security that stops attacks and proves every action",
+        "url": "https://betalist.com/startups/vigilhold"
+      }
+    ],
+    "indiehackers": [
+      {
+        "id": "https://www.indiehackers.com/post/correction-4-of-10-sites-served-every-sitemap-file-to-our-script-then-blocked-every-page-those-files-listed-tjue0zDoUanPh69891o9",
+        "title": "Correction: 4 of 10 sites served every sitemap file to our script, then blocked every page those files listed",
+        "url": "https://www.indiehackers.com/post/correction-4-of-10-sites-served-every-sitemap-file-to-our-script-then-blocked-every-page-those-files-listed-tjue0zDoUanPh69891o9",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/i-built-a-free-does-chatgpt-name-your-business-tool-as-a-claude-artifact-today-yBgOpxX0jo8ylGbOx8cg",
+        "title": "i built a free \"does chatgpt name your business?\" tool as a claude artifact today",
+        "url": "https://www.indiehackers.com/post/i-built-a-free-does-chatgpt-name-your-business-tool-as-a-claude-artifact-today-yBgOpxX0jo8ylGbOx8cg",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/i-re-asked-the-ai-assistants-that-ignored-my-product-2-weeks-later-1-mention-out-of-9-9WjyMBZyZduwV8Ue922n",
+        "title": "Declone: I re-asked the AI assistants that ignored my product. 2 weeks later: 1 mention out of 9",
+        "url": "https://www.indiehackers.com/post/i-re-asked-the-ai-assistants-that-ignored-my-product-2-weeks-later-1-mention-out-of-9-9WjyMBZyZduwV8Ue922n",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/what-i-found-checking-ai-built-apps-before-launch-and-looking-for-10-testers-QbiUVWxep77JvOMCWZqv",
+        "title": "What I found checking AI-built apps before launch (and looking for 10 testers)",
+        "url": "https://www.indiehackers.com/post/what-i-found-checking-ai-built-apps-before-launch-and-looking-for-10-testers-QbiUVWxep77JvOMCWZqv",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/case-studies/the-app-host-that-tried-to-quit-google-cloud-now-pays-it-about-2m-a-month-6QfsrGRQqge2JPXnDx4t",
+        "title": "The app host that tried to quit Google Cloud now pays it about $2M a month",
+        "url": "https://www.indiehackers.com/post/case-studies/the-app-host-that-tried-to-quit-google-cloud-now-pays-it-about-2m-a-month-6QfsrGRQqge2JPXnDx4t",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/news/even-solo-founders-cant-buy-google-s-19-99-ai-pro-plan-with-a-workspace-account-ZWJD8Mf62CqABX2M0wnr",
+        "title": "Even solo founders can't buy Google's $19.99 AI Pro plan with a Workspace account",
+        "url": "https://www.indiehackers.com/post/news/even-solo-founders-cant-buy-google-s-19-99-ai-pro-plan-with-a-workspace-account-ZWJD8Mf62CqABX2M0wnr",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/news/summarizing-old-chats-in-advance-cut-claudes-answer-time-from-23-seconds-to-8-in-a-test-kiIbkiFejBr81lERFt6A",
+        "title": "Summarizing old chats in advance cut Claude's answer time from 23 seconds to 8 in a test",
+        "url": "https://www.indiehackers.com/post/news/summarizing-old-chats-in-advance-cut-claudes-answer-time-from-23-seconds-to-8-in-a-test-kiIbkiFejBr81lERFt6A",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/about-7-700-people-signed-up-for-marc-lous-hackathon-one-has-passed-100-000-in-sales-qaKzjXTddULi0oyuPlS0",
+        "title": "About 7,700 people signed up for Marc Lou's hackathon. One has passed $100,000 in sales.",
+        "url": "https://www.indiehackers.com/post/numbers/about-7-700-people-signed-up-for-marc-lous-hackathon-one-has-passed-100-000-in-sales-qaKzjXTddULi0oyuPlS0",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/a-tiktok-tracker-hits-40k-mrr-twice-what-it-had-when-it-went-viral-18-months-ago-NJSZHAzzucpCWyBn79xB",
+        "title": "A TikTok tracker hits $40K MRR, twice what it had when it went viral 18 months ago",
+        "url": "https://www.indiehackers.com/post/numbers/a-tiktok-tracker-hits-40k-mrr-twice-what-it-had-when-it-went-viral-18-months-ago-NJSZHAzzucpCWyBn79xB",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/news/posthogs-breach-took-329-ai-keys-some-belonging-to-its-customers-own-users-mxJ10ozoRpTf87GpHZIx",
+        "title": "PostHog's breach took 329 AI keys, some belonging to its customers' own users",
+        "url": "https://www.indiehackers.com/post/news/posthogs-breach-took-329-ai-keys-some-belonging-to-its-customers-own-users-mxJ10ozoRpTf87GpHZIx",
+        "votes": "—"
+      }
+    ]
+  },
+  "stats": {
+    "producthunt": {
+      "raw": 10,
+      "new": 1
+    },
+    "hackernews": {
+      "raw": 15,
+      "new": 15
+    },
+    "betalist": {
+      "raw": 15,
+      "new": 14
+    },
+    "indiehackers": {
+      "raw": 15,
+      "new": 10
+    }
+  }
+}
