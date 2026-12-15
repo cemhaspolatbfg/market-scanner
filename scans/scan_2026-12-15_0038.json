@@ -1,0 +1,355 @@
+{
+  "scan_time": "2026-12-15T00:38:40.392814+00:00",
+  "sources": {
+    "producthunt": [
+      {
+        "id": "own-page-2-0",
+        "name": "own.page 2.0",
+        "tagline": "Paste one link. AI builds your bento link in bio",
+        "description": "Paste your social media, existing link-in-bio or website and get a ready page, made with AI in under a minute. Add widgets for what you want to achieve: win clients, grow your audience, sell your products and showcase your work. Put it in your bio, check your traffic, collect emails and use your own domain. Restyle it anytime with new bento tile styles, or just ask Claude or ChatGPT to edit it for you.",
+        "votes": 365,
+        "ph_url": "https://www.producthunt.com/posts/own-page-2-0",
+        "website": "https://www.producthunt.com/r/AO6UXDQ3KE3FL5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Productivity",
+          "Website Builder",
+          "No-Code"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "altertable",
+        "name": "Altertable",
+        "tagline": "The agentic platform that puts your company data to work",
+        "description": "Altertable is an AI-native data platform built on DuckDB for agents, apps, and humans. Ingest records and files through SQL, APIs, or existing pipelines. Capture product events with SDKs, and send logs, traces, and metrics through OpenTelemetry. Federate queries across your databases, warehouses, and S3 buckets, leaving the data where it lives. Join ingested and external data with the same SQL engine. Add metrics, semantic models, and docs as shared context for agents and humans.",
+        "votes": 360,
+        "ph_url": "https://www.producthunt.com/posts/altertable",
+        "website": "https://www.producthunt.com/r/KW7LJOPS65CTLO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Developer Tools",
+          "Database",
+          "SDK"
+        ],
+        "source": "Product Hunt"
+      }
+    ],
+    "hackernews": [
+      {
+        "id": "50893397",
+        "name": "Show HN: Grad – open-source post-training stack for developers",
+        "url": "https://github.com/gradiated/grad",
+        "points": 149,
+        "comments": 15,
+        "hn_url": "https://news.ycombinator.com/item?id=50893397"
+      },
+      {
+        "id": "50891170",
+        "name": "Show HN: Pomar – Small, fast compiling, system programming language",
+        "url": "https://bbodi.github.io/pomarlang/",
+        "points": 52,
+        "comments": 61,
+        "hn_url": "https://news.ycombinator.com/item?id=50891170"
+      },
+      {
+        "id": "50888820",
+        "name": "Show HN: Clackety – Mechanical keyboard sounds for the web",
+        "url": "https://clackety.hunvreus.workers.dev/",
+        "points": 47,
+        "comments": 24,
+        "hn_url": "https://news.ycombinator.com/item?id=50888820"
+      },
+      {
+        "id": "50890206",
+        "name": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
+        "url": "https://github.com/gnawbit/tabretake",
+        "points": 40,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50890206"
+      },
+      {
+        "id": "50885345",
+        "name": "Show HN: Just Dashboard – a self-hosted control panel for a single Linux server",
+        "url": "https://github.com/JustDashboard/Just-Dashboard",
+        "points": 35,
+        "comments": 12,
+        "hn_url": "https://news.ycombinator.com/item?id=50885345"
+      },
+      {
+        "id": "50896787",
+        "name": "Show HN: SVG that boots Linux",
+        "url": "https://svglinux.pages.dev",
+        "points": 26,
+        "comments": 17,
+        "hn_url": "https://news.ycombinator.com/item?id=50896787"
+      },
+      {
+        "id": "50889337",
+        "name": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
+        "url": "https://github.com/skillland-io/skill-validator",
+        "points": 25,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50889337"
+      },
+      {
+        "id": "50884028",
+        "name": "Show HN: A robot that physically operate an iPhone",
+        "url": "https://github.com/physiclaw/PhysiClaw",
+        "points": 19,
+        "comments": 10,
+        "hn_url": "https://news.ycombinator.com/item?id=50884028"
+      },
+      {
+        "id": "50889315",
+        "name": "Show HN: LionSQL, SQL Server and PostgreSQL compatible single binary server",
+        "url": "https://lionsql.com/",
+        "points": 13,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50889315"
+      },
+      {
+        "id": "50890802",
+        "name": "Show HN: P3dK – a 3D-printing workbench that runs in the browser",
+        "url": "https://p3dk.com/",
+        "points": 11,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50890802"
+      },
+      {
+        "id": "50891117",
+        "name": "Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch",
+        "url": "https://www.mjanssen.nl/devbeacon/",
+        "points": 10,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50891117"
+      },
+      {
+        "id": "50889664",
+        "name": "Show HN: ttsort – fastest constant-time SIMD sort",
+        "url": "https://github.com/sortforge/ttsort",
+        "points": 9,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50889664"
+      },
+      {
+        "id": "50890645",
+        "name": "Show HN: I built a multiplayer RTS game using GPT-Astra 6.3",
+        "url": "https://www.rtsonline.io/",
+        "points": 8,
+        "comments": 10,
+        "hn_url": "https://news.ycombinator.com/item?id=50890645"
+      },
+      {
+        "id": "50896840",
+        "name": "Show HN: IPv4 Explorer, every IPv4 address on one zoomable map",
+        "url": "https://ipv4.dev.sarl/",
+        "points": 8,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50896840"
+      },
+      {
+        "id": "50884001",
+        "name": "Show HN: Metro – octilinear transit map layout",
+        "url": "https://dawnofthe.dad/metro",
+        "points": 8,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50884001"
+      }
+    ],
+    "betalist": [
+      {
+        "id": "/startups/patti-supply",
+        "name": "Patti Supply",
+        "description": "Build standout websites faster with ready-made creative components",
+        "url": "https://betalist.com/startups/patti-supply"
+      },
+      {
+        "id": "/startups/commonground",
+        "name": "commonground",
+        "description": "The performance review, rebuilt around the conversation",
+        "url": "https://betalist.com/startups/commonground"
+      },
+      {
+        "id": "/startups/rankitect",
+        "name": "Rankitect",
+        "description": "Audit AI competitor recommendations and get a clear fix plan",
+        "url": "https://betalist.com/startups/rankitect"
+      },
+      {
+        "id": "/startups/shf-club",
+        "name": "SHF CLUB",
+        "description": "A playful mindfulness practice to do alone or with friends",
+        "url": "https://betalist.com/startups/shf-club"
+      },
+      {
+        "id": "/startups/launchqa",
+        "name": "LaunchQA",
+        "description": "An autonomous AI QA engineer built for development agencies",
+        "url": "https://betalist.com/startups/launchqa"
+      },
+      {
+        "id": "/startups/towmycar-ai",
+        "name": "TowMyCar.ai",
+        "description": "See the real tow price in Philadelphia before booking",
+        "url": "https://betalist.com/startups/towmycar-ai"
+      },
+      {
+        "id": "/startups/magi-2",
+        "name": "Magi 2",
+        "description": "Create 30-second 1080p AI videos with sound from text, images, or refs",
+        "url": "https://betalist.com/startups/magi-2"
+      },
+      {
+        "id": "/startups/colintell",
+        "name": "Colintell",
+        "description": "AI agents turn customer conversations into business outcomes",
+        "url": "https://betalist.com/startups/colintell"
+      },
+      {
+        "id": "/startups/plotix",
+        "name": "Plotix",
+        "description": "Teams can draw, review, and play back AI architecture diagrams",
+        "url": "https://betalist.com/startups/plotix"
+      },
+      {
+        "id": "/startups/got-everything",
+        "name": "Got Everything",
+        "description": "TestFlight",
+        "url": "https://betalist.com/startups/got-everything"
+      },
+      {
+        "id": "/startups/ui-to-html",
+        "name": "UI to HTML",
+        "description": "Convert Figma .fig and .site files into clean, responsive HTML and CSS",
+        "url": "https://betalist.com/startups/ui-to-html"
+      },
+      {
+        "id": "/startups/srt-tracker",
+        "name": "SRT tracker",
+        "description": "Track your UK midnights and workdays for the Statutory Residence Test",
+        "url": "https://betalist.com/startups/srt-tracker"
+      },
+      {
+        "id": "/startups/hesabu",
+        "name": "Hesabu",
+        "description": "Run UK accounts, from first enquiry to VAT-ready books, on one ledger",
+        "url": "https://betalist.com/startups/hesabu"
+      },
+      {
+        "id": "/startups/whatcoloristhis-com",
+        "name": "whatcoloristhis.com",
+        "description": "Explore all 16.7 million colors with no sign-up needed",
+        "url": "https://betalist.com/startups/whatcoloristhis-com"
+      }
+    ],
+    "indiehackers": [
+      {
+        "id": "https://www.indiehackers.com/post/69-ad-clicks-0-installs-what-i-got-wrong-launching-a-slack-app-7Fkggb2zlQxAc29EkqPT",
+        "title": "69 ad clicks, 0 installs: what I got wrong launching a Slack app",
+        "url": "https://www.indiehackers.com/post/69-ad-clicks-0-installs-what-i-got-wrong-launching-a-slack-app-7Fkggb2zlQxAc29EkqPT",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/drop-your-product-below-ill-find-3-people-asking-for-it-this-week-ljrLHja1rEj4JXGjZn65",
+        "title": "Drop your product below. I'll find 3 people asking for it this week",
+        "url": "https://www.indiehackers.com/post/drop-your-product-below-ill-find-3-people-asking-for-it-this-week-ljrLHja1rEj4JXGjZn65",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/216-visits-this-week-about-130-were-my-own-test-tools-NiW48rfNSkefTAXvvqrH",
+        "title": "216 visits this week. About 130 were my own test tools",
+        "url": "https://www.indiehackers.com/post/216-visits-this-week-about-130-were-my-own-test-tools-NiW48rfNSkefTAXvvqrH",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/i-applied-for-yc-and-didnt-get-in-is-my-startup-idea-any-good-because-i-want-to-quit-3CJxGS6gSqt0nGngnRUS",
+        "title": "I applied for YC and didn't get in. Is my startup idea any good? Because I want to quit.",
+        "url": "https://www.indiehackers.com/post/i-applied-for-yc-and-didnt-get-in-is-my-startup-idea-any-good-because-i-want-to-quit-3CJxGS6gSqt0nGngnRUS",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/packaging-two-way-real-handwriting-ai-digitization-free-tier-vs-multi-writer-pricing-feedback-Y4gL2zVX42aiIJMvVBDI",
+        "title": "Packaging Two-Way Real Handwriting + AI Digitization: Free Tier vs. Multi-Writer Pricing Feedback",
+        "url": "https://www.indiehackers.com/post/packaging-two-way-real-handwriting-ai-digitization-free-tier-vs-multi-writer-pricing-feedback-Y4gL2zVX42aiIJMvVBDI",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/how-i-look-for-mobile-app-ideas-that-already-make-money-N63NnbAEjiGn8iISU1c9",
+        "title": "How I look for mobile app ideas that already make money",
+        "url": "https://www.indiehackers.com/post/how-i-look-for-mobile-app-ideas-that-already-make-money-N63NnbAEjiGn8iISU1c9",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/i-let-an-ai-run-my-side-business-its-first-move-was-to-unpublish-all-my-products-0b8xLK6zXCaI99g0wqIW",
+        "title": "I let an AI run my side business. Its first move was to unpublish all my products.",
+        "url": "https://www.indiehackers.com/post/i-let-an-ai-run-my-side-business-its-first-move-was-to-unpublish-all-my-products-0b8xLK6zXCaI99g0wqIW",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/we-launched-an-ai-qa-tool-with-0-users-trying-to-get-10-in-14-days-in-public-L9V1JNxuA4bdD2qRiL8e",
+        "title": "We launched an AI QA tool with 0 users. Trying to get 10 in 14 days, in public.",
+        "url": "https://www.indiehackers.com/post/we-launched-an-ai-qa-tool-with-0-users-trying-to-get-10-in-14-days-in-public-L9V1JNxuA4bdD2qRiL8e",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/i-built-an-app-for-talking-to-strangers-the-strangers-didnt-show-up-4l7qLuptcUh4DMxuQsuu",
+        "title": "Murmurline: I built an app for talking to strangers. The strangers didn't show up.",
+        "url": "https://www.indiehackers.com/post/i-built-an-app-for-talking-to-strangers-the-strangers-didnt-show-up-4l7qLuptcUh4DMxuQsuu",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/a-creator-sold-39-657-in-digital-products-in-three-weeks-on-just-44-orders-7ZenS6XMqcWywShq0aeP",
+        "title": "A creator sold $39,657 in digital products in three weeks on just 44 orders",
+        "url": "https://www.indiehackers.com/post/numbers/a-creator-sold-39-657-in-digital-products-in-three-weeks-on-just-44-orders-7ZenS6XMqcWywShq0aeP",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/a-founder-says-his-apps-brought-in-2-699-in-13-days-without-him-making-a-single-decision-OMrFgJDyjr591tO3A2ii",
+        "title": "A founder says his apps brought in $2,699 in 13 days without him making a single decision",
+        "url": "https://www.indiehackers.com/post/numbers/a-founder-says-his-apps-brought-in-2-699-in-13-days-without-him-making-a-single-decision-OMrFgJDyjr591tO3A2ii",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/launches/openai-says-chatgpt-can-start-a-task-on-your-mac-before-you-finish-asking-6LCuJ5TGMMrOLklIoU6a",
+        "title": "OpenAI says ChatGPT can start a task on your Mac before you finish asking",
+        "url": "https://www.indiehackers.com/post/launches/openai-says-chatgpt-can-start-a-task-on-your-mac-before-you-finish-asking-6LCuJ5TGMMrOLklIoU6a",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/two-teens-at-the-same-high-school-report-making-14k-and-65k-in-three-months-6Z0dGU7zFL3ceWnFlA02",
+        "title": "Two teens at the same high school report making $14K and $65K in three months",
+        "url": "https://www.indiehackers.com/post/numbers/two-teens-at-the-same-high-school-report-making-14k-and-65k-in-three-months-6Z0dGU7zFL3ceWnFlA02",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/pricing/an-seo-firm-now-charges-7-500-for-a-shot-at-a-chatgpt-recommendation-ERB7Mw9EvsxY1XHx9W1n",
+        "title": "An SEO firm now charges $7,500 for a shot at a ChatGPT recommendation",
+        "url": "https://www.indiehackers.com/post/pricing/an-seo-firm-now-charges-7-500-for-a-shot-at-a-chatgpt-recommendation-ERB7Mw9EvsxY1XHx9W1n",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/a-christmas-video-seller-now-outsells-the-next-99-hackathon-entrants-combined-by-114-273-eoCyIGbcfuuJSi2DATaX",
+        "title": "A Christmas video seller now outsells the next 99 hackathon entrants combined by $114,273",
+        "url": "https://www.indiehackers.com/post/numbers/a-christmas-video-seller-now-outsells-the-next-99-hackathon-entrants-combined-by-114-273-eoCyIGbcfuuJSi2DATaX",
+        "votes": "—"
+      }
+    ]
+  },
+  "stats": {
+    "producthunt": {
+      "raw": 10,
+      "new": 2
+    },
+    "hackernews": {
+      "raw": 15,
+      "new": 15
+    },
+    "betalist": {
+      "raw": 15,
+      "new": 14
+    },
+    "indiehackers": {
+      "raw": 15,
+      "new": 15
+    }
+  }
+}
