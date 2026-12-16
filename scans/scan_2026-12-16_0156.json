@@ -1,0 +1,250 @@
+{
+  "scan_time": "2026-12-16T01:56:15.603132+00:00",
+  "sources": {
+    "producthunt": [
+      {
+        "id": "pixverse-v7",
+        "name": "PixVerse V7",
+        "tagline": "A flagship AI video model for fast, precise production",
+        "description": "PixVerse V7 is a flagship AI video model for bringing your ideas to life with cinematic visuals, native audio and precise creative control, making high-quality video creation faster and more affordable.",
+        "votes": 383,
+        "ph_url": "https://www.producthunt.com/posts/pixverse-v7",
+        "website": "https://www.producthunt.com/r/PIYGXUFUUS6X2U?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Developer Tools",
+          "Artificial Intelligence",
+          "Games"
+        ],
+        "source": "Product Hunt"
+      }
+    ],
+    "hackernews": [
+      {
+        "id": "50905886",
+        "name": "Show HN: Dedalus Machines – Putting the E back in EC2",
+        "url": "",
+        "points": 91,
+        "comments": 48,
+        "hn_url": "https://news.ycombinator.com/item?id=50905886"
+      },
+      {
+        "id": "50906026",
+        "name": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+        "url": "https://github.com/cleett/amda",
+        "points": 87,
+        "comments": 19,
+        "hn_url": "https://news.ycombinator.com/item?id=50906026"
+      },
+      {
+        "id": "50905062",
+        "name": "Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive",
+        "url": "https://github.com/lymvista/DeskDive",
+        "points": 23,
+        "comments": 5,
+        "hn_url": "https://news.ycombinator.com/item?id=50905062"
+      },
+      {
+        "id": "50910147",
+        "name": "Show HN: Ocelot – Compiled programming language for modelling programs with FSP",
+        "url": "https://github.com/ocelotlang/ocelot",
+        "points": 9,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50910147"
+      },
+      {
+        "id": "50903193",
+        "name": "Show HN: Pzip – efficient, searchable compression for network packets",
+        "url": "https://github.com/DelftThreatIntelligenceLab/pzip",
+        "points": 7,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50903193"
+      },
+      {
+        "id": "50900859",
+        "name": "Show HN: Gremlins – Go mutation testing that a coding agent can run end to end",
+        "url": "https://gremlins.dev/0.9/usage/agents/",
+        "points": 7,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50900859"
+      },
+      {
+        "id": "50906437",
+        "name": "Show HN: Authentic – Ambient, local, open AI text detection in the browser",
+        "url": "https://github.com/mrgeorge/authentic",
+        "points": 6,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50906437"
+      },
+      {
+        "id": "50907698",
+        "name": "Show HN: A score-synced annotated listening guide for classical music",
+        "url": "https://tamersalama.github.io/annotated-listening/antar/",
+        "points": 6,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50907698"
+      },
+      {
+        "id": "50905802",
+        "name": "Show HN: CV Maker – a local-first job search app that works with Claude (MCP)",
+        "url": "https://github.com/Tibab222/cvMaker",
+        "points": 6,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50905802"
+      },
+      {
+        "id": "50903628",
+        "name": "Show HN: CADground – open-source 3D agent harness for real world scans",
+        "url": "https://github.com/flatlogic/cadground",
+        "points": 6,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50903628"
+      },
+      {
+        "id": "50909065",
+        "name": "Show HN: Simulate Physical Sound in Browser",
+        "url": "https://douglastarr.com/shaker/",
+        "points": 5,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50909065"
+      },
+      {
+        "id": "50904484",
+        "name": "Show HN: NAK (nak://), the web rebuilt as sandboxed RISC-V apps over QUIC",
+        "url": "https://petros-papatheodorou.dev/writing/nak/introducing-nak/",
+        "points": 5,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50904484"
+      },
+      {
+        "id": "50907145",
+        "name": "Show HN: Deterministic SPF 10-Lookup, DMARC, DKIM and MTA-STS Auditor (Edge)",
+        "url": "https://mailauth-api.getlancreations.workers.dev",
+        "points": 5,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50907145"
+      },
+      {
+        "id": "50904489",
+        "name": "Show HN: Easle – Daily game, can you guess the artist from 1 colour?",
+        "url": "https://easle.net/",
+        "points": 5,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50904489"
+      },
+      {
+        "id": "50906768",
+        "name": "Show HN: Tunerva – a 90s clock radio rebuilt as a web app",
+        "url": "https://tunerva.app/",
+        "points": 4,
+        "comments": 6,
+        "hn_url": "https://news.ycombinator.com/item?id=50906768"
+      }
+    ],
+    "betalist": [
+      {
+        "id": "/startups/openness",
+        "name": "Openness",
+        "description": "Scan Linux and Windows servers for vulnerabilities via SSH and WinRM",
+        "url": "https://betalist.com/startups/openness"
+      },
+      {
+        "id": "/startups/fim",
+        "name": "FIM",
+        "description": "See where your money goes without linking your bank",
+        "url": "https://betalist.com/startups/fim"
+      },
+      {
+        "id": "/startups/andromedatrade",
+        "name": "AndromedaTrade",
+        "description": "Let AI scan markets and trade stocks within your risk limits",
+        "url": "https://betalist.com/startups/andromedatrade"
+      },
+      {
+        "id": "/startups/aria",
+        "name": "Aria",
+        "description": "Free color analysis and honest verdicts before you buy",
+        "url": "https://betalist.com/startups/aria"
+      }
+    ],
+    "indiehackers": [
+      {
+        "id": "https://www.indiehackers.com/post/quitpayingfor-week-3-224-pages-on-google-367-clicks-still-0-and-what-your-comments-changed-oSMvoOajQD1mr4wfzPGw",
+        "title": "QuitPayingFor, week 3: 224 pages on Google, 367 clicks, still $0, and what your comments changed",
+        "url": "https://www.indiehackers.com/post/quitpayingfor-week-3-224-pages-on-google-367-clicks-still-0-and-what-your-comments-changed-oSMvoOajQD1mr4wfzPGw",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/claude-named-5-of-87-products-chatgpt-named-22-same-questions-mexQWiBq7NwKQsXlZv4i",
+        "title": "claude named 5 of 87 products. chatgpt named 22. same questions",
+        "url": "https://www.indiehackers.com/post/claude-named-5-of-87-products-chatgpt-named-22-same-questions-mexQWiBq7NwKQsXlZv4i",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/we-answered-cooking-questions-for-10-days-without-mentioning-our-app-heres-what-came-back-mXj8nV9zQ0qQUHFYaUOv",
+        "title": "We answered cooking questions for 10 days without mentioning our app. Here's what came back.",
+        "url": "https://www.indiehackers.com/post/we-answered-cooking-questions-for-10-days-without-mentioning-our-app-heres-what-came-back-mXj8nV9zQ0qQUHFYaUOv",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/3-weeks-of-submitting-a-small-saas-to-75-directories-what-actually-happened-6xSO3uybP8xzvUWVGDuG",
+        "title": "Trade4 Backtester: 3 weeks of submitting a small SaaS to ~75 directories: what actually happened",
+        "url": "https://www.indiehackers.com/post/3-weeks-of-submitting-a-small-saas-to-75-directories-what-actually-happened-6xSO3uybP8xzvUWVGDuG",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/news/x-hid-view-counts-in-some-feeds-but-kept-sending-them-to-the-browser-VJy4XR4GNGhWXgY8rBCW",
+        "title": "X hid view counts in some feeds but kept sending them to the browser",
+        "url": "https://www.indiehackers.com/post/news/x-hid-view-counts-in-some-feeds-but-kept-sending-them-to-the-browser-VJy4XR4GNGhWXgY8rBCW",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/news/sam-parr-favors-snail-mail-over-email-for-his-next-newsletter-business-i-just-think-it-s-dope-gYFUwmv2aNASJrA2VqmH",
+        "title": "Sam Parr favors snail mail over email for his next newsletter business. “I just think it’s dope.”",
+        "url": "https://www.indiehackers.com/post/news/sam-parr-favors-snail-mail-over-email-for-his-next-newsletter-business-i-just-think-it-s-dope-gYFUwmv2aNASJrA2VqmH",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/news/a-cto-job-advertises-up-to-10k-a-month-the-application-asks-how-little-you-can-live-on-1f5msv1AqCR7qN0m5dj8",
+        "title": "A CTO job advertises up to $10K a month. The application asks how little you can live on.",
+        "url": "https://www.indiehackers.com/post/news/a-cto-job-advertises-up-to-10k-a-month-the-application-asks-how-little-you-can-live-on-1f5msv1AqCR7qN0m5dj8",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/case-studies/reaching-29-mvp-users-by-turning-a-nightly-habit-into-an-app-with-ai-nTYuZl1huAcjqadDyW0c",
+        "title": "Reaching 29 MVP users by turning a nightly habit into an app with AI",
+        "url": "https://www.indiehackers.com/post/case-studies/reaching-29-mvp-users-by-turning-a-nightly-habit-into-an-app-with-ai-nTYuZl1huAcjqadDyW0c",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/seven-indie-products-gained-134k-in-30-day-revenue-across-all-367-the-gain-was-just-10k-hhErkKf8SJe1IGgCuRN3",
+        "title": "Seven indie products gained $134K in 30-day revenue. Across all 367, the gain was just $10K.",
+        "url": "https://www.indiehackers.com/post/numbers/seven-indie-products-gained-134k-in-30-day-revenue-across-all-367-the-gain-was-just-10k-hhErkKf8SJe1IGgCuRN3",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/pricing/switching-to-gpt-6-3-nearly-triples-the-coding-allowance-on-chatgpt-s-200-pro-plan-BRLB2cuKR1DjheBPo6ZZ",
+        "title": "Switching to GPT-6.3 nearly triples the coding allowance on ChatGPT’s $200 Pro plan",
+        "url": "https://www.indiehackers.com/post/pricing/switching-to-gpt-6-3-nearly-triples-the-coding-allowance-on-chatgpt-s-200-pro-plan-BRLB2cuKR1DjheBPo6ZZ",
+        "votes": "—"
+      }
+    ]
+  },
+  "stats": {
+    "producthunt": {
+      "raw": 10,
+      "new": 1
+    },
+    "hackernews": {
+      "raw": 15,
+      "new": 15
+    },
+    "betalist": {
+      "raw": 15,
+      "new": 4
+    },
+    "indiehackers": {
+      "raw": 15,
+      "new": 10
+    }
+  }
+}
