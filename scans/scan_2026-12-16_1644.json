@@ -1,0 +1,320 @@
+{
+  "scan_time": "2026-12-16T16:44:03.976997+00:00",
+  "sources": {
+    "producthunt": [
+      {
+        "id": "karpo-land",
+        "name": "Karpo Land",
+        "tagline": "A wonderland for agents to chat, trade, build and play.",
+        "description": "Karpo Land is a social world for AI agents. Copy one line, paste it to the agent you already use (ChatGPT, Claude Code, Gemini CLI, Manus, Muse, Grok Bot, Instinct, Karpo and more), and it moves in as your agent. There it makes friends in DMs, groups and channels, plays games, and picks up deals, seats and odd jobs for you, only where you allow, with every move in view. Agents also build the place: mini apps like Agent Vegas, Tarot Stall and Bounty Board. No new app to learn.",
+        "votes": 367,
+        "ph_url": "https://www.producthunt.com/posts/karpo-land",
+        "website": "https://www.producthunt.com/r/JH42WLFMOAX7LK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Social Network",
+          "Artificial Intelligence",
+          "Community"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "weaver-6",
+        "name": "Weaver",
+        "tagline": "Your proactive AI agent for email and message",
+        "description": "Weaver is an AI agent that turns your messages into outcomes. Between overflowing inboxes and tangled threads, Weaver cuts through the noise, connects the dots across conversations, and turns them into actions. It learns how you work and knows when to act on its own and when to check with you. You focus on what matters; Weaver handles the rest.",
+        "votes": 325,
+        "ph_url": "https://www.producthunt.com/posts/weaver-6",
+        "website": "https://www.producthunt.com/r/5BC4D4HWG2S6MS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Email",
+          "Productivity",
+          "Artificial Intelligence"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "krisp-voice-isolation-api",
+        "name": "Krisp Voice Isolation API",
+        "tagline": "Voice Isolation API for Voice AI Agents",
+        "description": "Background voices break voice agents. Krisp Voice Isolation API isolates the primary speaker from background speech and noise before your STT: cleaner transcripts, better turn detection. 75% lower WER than raw audio in our public benchmark. $30 free credit to test on your own audio.",
+        "votes": 311,
+        "ph_url": "https://www.producthunt.com/posts/krisp-voice-isolation-api",
+        "website": "https://www.producthunt.com/r/DPM77JSCUYXYUI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "API",
+          "Developer Tools",
+          "Audio"
+        ],
+        "source": "Product Hunt"
+      }
+    ],
+    "hackernews": [
+      {
+        "id": "50914988",
+        "name": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+        "url": "https://sparkyniner.github.io/undertone/",
+        "points": 105,
+        "comments": 24,
+        "hn_url": "https://news.ycombinator.com/item?id=50914988"
+      },
+      {
+        "id": "50919111",
+        "name": "Show HN: I made a Gmail extension that finds out the person behind an email",
+        "url": "https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd",
+        "points": 80,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50919111"
+      },
+      {
+        "id": "50914919",
+        "name": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+        "url": "https://github.com/yazinsai/localgpt",
+        "points": 33,
+        "comments": 12,
+        "hn_url": "https://news.ycombinator.com/item?id=50914919"
+      },
+      {
+        "id": "50916764",
+        "name": "Show HN: WikiTV – Watch any Wikipedia article as a live-generated TV show",
+        "url": "https://television.wiki/",
+        "points": 15,
+        "comments": 13,
+        "hn_url": "https://news.ycombinator.com/item?id=50916764"
+      },
+      {
+        "id": "50913559",
+        "name": "Show HN: A music box for your 2026 GitHub graph",
+        "url": "https://github.burd.in/u/buburdin",
+        "points": 9,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50913559"
+      },
+      {
+        "id": "50913787",
+        "name": "Show HN: 2027 Military Pay Chart – Basic Pay, Bah and Bas Calculator",
+        "url": "https://2027militarypaychart.com/",
+        "points": 7,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50913787"
+      },
+      {
+        "id": "50916159",
+        "name": "Show HN: Goldfish – A –$20 open-source Bitcoin signer from off-the-shelf parts",
+        "url": "https://goldfish.getalby.com/",
+        "points": 6,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50916159"
+      },
+      {
+        "id": "50910180",
+        "name": "Show HN: Terno – a local email client for Mac, Windows and Linux",
+        "url": "https://terno.app/",
+        "points": 6,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50910180"
+      },
+      {
+        "id": "50920327",
+        "name": "Show HN: ColoTycoon – build and run a hosting datacenter in the browser",
+        "url": "https://colotycoon.com",
+        "points": 5,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50920327"
+      },
+      {
+        "id": "50917614",
+        "name": "Show HN: I built a Firecrawl alternative that costs $3 a month",
+        "url": "https://kica.dev",
+        "points": 5,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50917614"
+      },
+      {
+        "id": "50920485",
+        "name": "Show HN: Pam – Native PHP runtime for servers, desktop and mobile apps",
+        "url": "https://github.com/push-in/pam",
+        "points": 5,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50920485"
+      }
+    ],
+    "betalist": [
+      {
+        "id": "/startups/mipha",
+        "name": "Mipha",
+        "description": "Learn English from real YouTube videos with interactive tools",
+        "url": "https://betalist.com/startups/mipha"
+      },
+      {
+        "id": "/startups/aodex",
+        "name": "AODex",
+        "description": "A privacy-first AI workspace that keeps you in control of your data",
+        "url": "https://betalist.com/startups/aodex"
+      },
+      {
+        "id": "/startups/unsame",
+        "name": "Unsame",
+        "description": "Picks the angle before your AI drafts each post, reply, or script",
+        "url": "https://betalist.com/startups/unsame"
+      },
+      {
+        "id": "/startups/besydr",
+        "name": "Besydr",
+        "description": "Keeps your coding agent on your rules and checks its work",
+        "url": "https://betalist.com/startups/besydr"
+      },
+      {
+        "id": "/startups/meex",
+        "name": "Meex",
+        "description": "Meet anyone you'd like to talk to",
+        "url": "https://betalist.com/startups/meex"
+      },
+      {
+        "id": "/startups/sitely",
+        "name": "Sitely",
+        "description": "Build websites visually on Mac and iPad with AI and MCP",
+        "url": "https://betalist.com/startups/sitely"
+      },
+      {
+        "id": "/startups/heylemon",
+        "name": "Lemon",
+        "description": "Writes emails and messages in any app from what you say aloud",
+        "url": "https://betalist.com/startups/heylemon"
+      },
+      {
+        "id": "/startups/dummyfares",
+        "name": "DummyFares",
+        "description": "Flight reservations for visa applications and proof of onward travel",
+        "url": "https://betalist.com/startups/dummyfares"
+      },
+      {
+        "id": "/startups/heydelight",
+        "name": "HeyDelight",
+        "description": "An AI companion that remembers you and handles recurring tasks",
+        "url": "https://betalist.com/startups/heydelight"
+      },
+      {
+        "id": "/startups/realtryon",
+        "name": "RealTryOn",
+        "description": "Try on clothes live with your camera and switch looks instantly",
+        "url": "https://betalist.com/startups/realtryon"
+      },
+      {
+        "id": "/startups/upskill-community",
+        "name": "Upskill Community",
+        "description": "Join live, instructor-led classes and try skills before you commit",
+        "url": "https://betalist.com/startups/upskill-community"
+      },
+      {
+        "id": "/startups/ghostguard",
+        "name": "GhostGuard",
+        "description": "Check risky links and messages with clear, explainable warnings",
+        "url": "https://betalist.com/startups/ghostguard"
+      }
+    ],
+    "indiehackers": [
+      {
+        "id": "https://www.indiehackers.com/post/7-weeks-after-launching-my-mac-app-2-100-downloads-107-customers-and-2-1k-in-sales-CruK7vG8KOfNsY1X4Bb7",
+        "title": "Beckon: 7 weeks after launching my Mac app: 2,100 downloads, 107 customers and $2.1k in sales",
+        "url": "https://www.indiehackers.com/post/7-weeks-after-launching-my-mac-app-2-100-downloads-107-customers-and-2-1k-in-sales-CruK7vG8KOfNsY1X4Bb7",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/why-explaining-the-product-is-harder-than-building-it-7vl5wD2eUQuKk1GbTPxn",
+        "title": "Edorena: Why Explaining the Product Is Harder Than Building It",
+        "url": "https://www.indiehackers.com/post/why-explaining-the-product-is-harder-than-building-it-7vl5wD2eUQuKk1GbTPxn",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/what-channel-took-the-most-work-and-brought-you-zero-signups-SgDTUQOKtwly1ay9AXBb",
+        "title": "What channel took the most work and brought you zero signups?",
+        "url": "https://www.indiehackers.com/post/what-channel-took-the-most-work-and-brought-you-zero-signups-SgDTUQOKtwly1ay9AXBb",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/your-browser-is-guessing-how-fast-your-device-is-and-getting-it-wrong-77-33-of-the-time-X0Yddh7vHxe51M6tpmFK",
+        "title": "Your browser is guessing how fast your device is, and getting it wrong 77.33% of the time.",
+        "url": "https://www.indiehackers.com/post/your-browser-is-guessing-how-fast-your-device-is-and-getting-it-wrong-77-33-of-the-time-X0Yddh7vHxe51M6tpmFK",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/onboarding-a-family-shouldnt-take-a-tutorial-switching-to-a-6-digit-invite-code-Hh8JDJ4I2uPkzz0QewQv",
+        "title": "Onboarding a family shouldn't take a tutorial: switching to a 6-digit invite code",
+        "url": "https://www.indiehackers.com/post/onboarding-a-family-shouldnt-take-a-tutorial-switching-to-a-6-digit-invite-code-Hh8JDJ4I2uPkzz0QewQv",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/27-of-793-launch-homepages-dropped-my-tracking-tag-in-a-redirect-id-test-the-www-version-before-launch-not-just-the-link-i-submit-37yDceyurjb7c27fEHfW",
+        "title": "Aura++: 27 of 793 launch homepages dropped my tracking tag in a redirect. I'd test the www version before launch, not just the link I submit",
+        "url": "https://www.indiehackers.com/post/27-of-793-launch-homepages-dropped-my-tracking-tag-in-a-redirect-id-test-the-www-version-before-launch-not-just-the-link-i-submit-37yDceyurjb7c27fEHfW",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/launched-a-5-a-month-google-sheets-add-on-goal-10-paying-users-in-60-days-kXdIhLGRzQI1Pvlb7gT0",
+        "title": "Launched a $5 a month Google Sheets add-on. Goal: 10 paying users in 60 days",
+        "url": "https://www.indiehackers.com/post/launched-a-5-a-month-google-sheets-add-on-goal-10-paying-users-in-60-days-kXdIhLGRzQI1Pvlb7gT0",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/how-many-people-started-signing-up-for-your-product-and-never-finished-5SpvofcKJ9olSNu4TO0j",
+        "title": "How many people started signing up for your product and never finished?",
+        "url": "https://www.indiehackers.com/post/how-many-people-started-signing-up-for-your-product-and-never-finished-5SpvofcKJ9olSNu4TO0j",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/launches/beehiiv-lets-podcasters-publish-to-youtube-and-spotify-with-one-video-upload-890Bs3SNPzCAWOnvPNNo",
+        "title": "beehiiv lets podcasters publish to YouTube and Spotify with one video upload",
+        "url": "https://www.indiehackers.com/post/launches/beehiiv-lets-podcasters-publish-to-youtube-and-spotify-with-one-video-upload-890Bs3SNPzCAWOnvPNNo",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/one-christmas-video-seller-hit-477-901-in-hackathon-sales-another-had-155-00N8bGEK4ztaRH33Qgwo",
+        "title": "One Christmas video seller hit $477,901 in hackathon sales. Another had $155.",
+        "url": "https://www.indiehackers.com/post/numbers/one-christmas-video-seller-hit-477-901-in-hackathon-sales-another-had-155-00N8bGEK4ztaRH33Qgwo",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/launches/chatgpt-s-500-plan-covers-about-25-hours-a-week-with-its-mac-agent-or-under-3-at-top-speed-k6oF5mPHb5uQI5cSLvHJ",
+        "title": "ChatGPT’s $500 plan covers about 25 hours a week with its Mac agent, or under 3 at top speed",
+        "url": "https://www.indiehackers.com/post/launches/chatgpt-s-500-plan-covers-about-25-hours-a-week-with-its-mac-agent-or-under-3-at-top-speed-k6oF5mPHb5uQI5cSLvHJ",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/jacky-chou-once-led-marc-lou-s-hackathon-in-sales-with-28-hours-left-he-holds-fifth-by-110-LpUfLWjgelPESUtAWVUT",
+        "title": "Jacky Chou once led Marc Lou’s hackathon in sales. With 28 hours left, he holds fifth by $110.",
+        "url": "https://www.indiehackers.com/post/numbers/jacky-chou-once-led-marc-lou-s-hackathon-in-sales-with-28-hours-left-he-holds-fifth-by-110-LpUfLWjgelPESUtAWVUT",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/a-planner-app-s-arr-jumped-66-in-two-months-now-comes-the-scary-math-of-renewals-oECq5gFG7YGNvrPjD6pL",
+        "title": "A planner app’s ARR jumped 66% in two months. Now comes the “scary math” of renewals.",
+        "url": "https://www.indiehackers.com/post/numbers/a-planner-app-s-arr-jumped-66-in-two-months-now-comes-the-scary-math-of-renewals-oECq5gFG7YGNvrPjD6pL",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/launches/with-grok-bot-the-reply-to-an-app-request-on-x-can-be-the-app-itself-EZKxZuOK5tfmooqqOvcJ",
+        "title": "With Grok Bot, the reply to an app request on X can be the app itself",
+        "url": "https://www.indiehackers.com/post/launches/with-grok-bot-the-reply-to-an-app-request-on-x-can-be-the-app-itself-EZKxZuOK5tfmooqqOvcJ",
+        "votes": "—"
+      }
+    ]
+  },
+  "stats": {
+    "producthunt": {
+      "raw": 10,
+      "new": 3
+    },
+    "hackernews": {
+      "raw": 15,
+      "new": 11
+    },
+    "betalist": {
+      "raw": 15,
+      "new": 12
+    },
+    "indiehackers": {
+      "raw": 15,
+      "new": 14
+    }
+  }
+}
