@@ -1,0 +1,277 @@
+{
+  "scan_time": "2026-12-17T12:25:56.976346+00:00",
+  "sources": {
+    "producthunt": [
+      {
+        "id": "g-mos-2",
+        "name": "G-MOS",
+        "tagline": "Create self-updating ad creatives from your product feed",
+        "description": "G-MOS Creative Editor automates branded creative production across entire product catalogs. Use product feed fields in your designs, calculate discounts automatically, and set rules for when badges or other elements appear. Assign different designs to product groups and automatically update creatives as feed data changes. Export enriched product feeds for campaigns across Meta, Pinterest, TikTok, Snapchat, Reddit, email marketing and more.",
+        "votes": 365,
+        "ph_url": "https://www.producthunt.com/posts/g-mos-2",
+        "website": "https://www.producthunt.com/r/MXFWOO4UVRHBAY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Advertising",
+          "E-Commerce",
+          "Marketing automation"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "kea-by-heard-labs",
+        "name": "Kea by Heard Labs",
+        "tagline": "Agents that join your call and do the work while you talk",
+        "description": "Build agents that talk, see, hear, and work with you. Give each one a job, a voice and your team's tools, then bring it to your next meeting. It can pull the numbers, write the brief and chase the follow-ups.",
+        "votes": 349,
+        "ph_url": "https://www.producthunt.com/posts/kea-by-heard-labs",
+        "website": "https://www.producthunt.com/r/OKYT3OMD5JP5ZP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Productivity",
+          "Meetings",
+          "Artificial Intelligence"
+        ],
+        "source": "Product Hunt"
+      }
+    ],
+    "hackernews": [
+      {
+        "id": "50927560",
+        "name": "Show HN: I'm 80 and built a wisdom playground with AI",
+        "url": "https://wisdomtable.ai/",
+        "points": 342,
+        "comments": 88,
+        "hn_url": "https://news.ycombinator.com/item?id=50927560"
+      },
+      {
+        "id": "50924255",
+        "name": "Show HN: A relief map you can pour water on",
+        "url": "https://tactile.earth/cloudburst/",
+        "points": 87,
+        "comments": 13,
+        "hn_url": "https://news.ycombinator.com/item?id=50924255"
+      },
+      {
+        "id": "50932503",
+        "name": "Show HN: Math 3.0 – Math textbooks with Lean",
+        "url": "https://math3.tamnd.com/",
+        "points": 13,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50932503"
+      },
+      {
+        "id": "50927116",
+        "name": "Show HN: Arden, open-source, local-first personal agent for Mac",
+        "url": "https://github.com/arden-hq/arden",
+        "points": 12,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50927116"
+      },
+      {
+        "id": "50923482",
+        "name": "Show HN: Media Search – Offline semantic search for Android (EmbeddingGemma 2)",
+        "url": "https://github.com/sohamw03/media-search",
+        "points": 11,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50923482"
+      },
+      {
+        "id": "50922709",
+        "name": "Show HN: Pocket Models – Nostalgic Open-World AI Model Catching Game",
+        "url": "https://pocketmodels.riskgaming.com/welcome",
+        "points": 7,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50922709"
+      },
+      {
+        "id": "50932282",
+        "name": "Show HN: Kycle, a free and open-source window switcher for macOS",
+        "url": "https://kycle.app/",
+        "points": 6,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50932282"
+      },
+      {
+        "id": "50921514",
+        "name": "Show HN: Relay – Open-source Postman/Bruno alternative for Mac written in Swift",
+        "url": "https://relayhttp.com",
+        "points": 6,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50921514"
+      },
+      {
+        "id": "50926652",
+        "name": "Show HN: PolyAct – A coding agent that works on multiple tasks in parallel",
+        "url": "https://github.com/ringlochid/polyact-cli",
+        "points": 6,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50926652"
+      },
+      {
+        "id": "50919552",
+        "name": "Show HN: stift – a pencil for collaborating with your agent on your codebase",
+        "url": "https://www.stift.ink/",
+        "points": 5,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50919552"
+      },
+      {
+        "id": "50926633",
+        "name": "Show HN: Winakase – Omarchy's Linux desktop running unmodified on Windows",
+        "url": "https://github.com/lipchanskiy/Winakase",
+        "points": 5,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50926633"
+      },
+      {
+        "id": "50930186",
+        "name": "Show HN: A browser-based noise meter for classrooms (no audio leaves the device)",
+        "url": "https://noisemeterforclassroom.com/",
+        "points": 5,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50930186"
+      }
+    ],
+    "betalist": [
+      {
+        "id": "/startups/clargus",
+        "name": "Clargus",
+        "description": "Stock market intelligence and research platform for investors and funds",
+        "url": "https://betalist.com/startups/clargus"
+      },
+      {
+        "id": "/startups/appilite-ai",
+        "name": "Appilite AI",
+        "description": "Run CRM, ERP, and HR by chatting with AI agents you control",
+        "url": "https://betalist.com/startups/appilite-ai"
+      },
+      {
+        "id": "/startups/videobee",
+        "name": "VideoBee",
+        "description": "Compress, convert, and cut videos online with AI compression up to 10 GB",
+        "url": "https://betalist.com/startups/videobee"
+      },
+      {
+        "id": "/startups/nuzzleback",
+        "name": "NuzzleBack",
+        "description": "A companion made from photos and videos of your own dog or cat",
+        "url": "https://betalist.com/startups/nuzzleback"
+      },
+      {
+        "id": "/startups/turnshift",
+        "name": "TurnShift",
+        "description": "Google Calendar designed for team schedules and on-call rotations",
+        "url": "https://betalist.com/startups/turnshift"
+      },
+      {
+        "id": "/startups/testee",
+        "name": "testee",
+        "description": "AI interviewer for structured, evidence-based candidate assessments",
+        "url": "https://betalist.com/startups/testee"
+      },
+      {
+        "id": "/startups/launch-roulette",
+        "name": "Launch Roulette",
+        "description": "Head-to-head launches paired randomly",
+        "url": "https://betalist.com/startups/launch-roulette"
+      },
+      {
+        "id": "/startups/satellite-feng-shui",
+        "name": "Satellite Feng Shui",
+        "description": "Check the feng shui around any address from satellite imagery",
+        "url": "https://betalist.com/startups/satellite-feng-shui"
+      },
+      {
+        "id": "/startups/notie",
+        "name": "Notie",
+        "description": "Document-style client forms with unlimited free responses",
+        "url": "https://betalist.com/startups/notie"
+      },
+      {
+        "id": "/startups/sekary",
+        "name": "sekary",
+        "description": "Turns voice or text messages into business actions you confirm",
+        "url": "https://betalist.com/startups/sekary"
+      }
+    ],
+    "indiehackers": [
+      {
+        "id": "https://www.indiehackers.com/post/google-skipped-57-of-my-90-pages-im-testing-a-fix-on-one-page-only-sI3Rlk4H2KCeJWYrxGZR",
+        "title": "Google skipped 57 of my 90 pages. I'm testing a fix on one page only.",
+        "url": "https://www.indiehackers.com/post/google-skipped-57-of-my-90-pages-im-testing-a-fix-on-one-page-only-sI3Rlk4H2KCeJWYrxGZR",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/does-seasonal-content-work-for-a-small-app-s9Hk9CJWXiDz5DSknqJE",
+        "title": "Does seasonal content work for a small app?",
+        "url": "https://www.indiehackers.com/post/does-seasonal-content-work-for-a-small-app-s9Hk9CJWXiDz5DSknqJE",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/builder-forums-gave-me-feedback-instagram-gave-me-the-only-2-join-clicks-lw1wXTKdxsp4ibbO8Oyl",
+        "title": "Builder forums gave me feedback. Instagram gave me the only 2 join clicks",
+        "url": "https://www.indiehackers.com/post/builder-forums-gave-me-feedback-instagram-gave-me-the-only-2-join-clicks-lw1wXTKdxsp4ibbO8Oyl",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/week-8-of-my-relaunch-41-sign-ups-search-clicks-up-by-half-and-a-way-to-say-not-looking-right-now-IE9otpwl97sTmBqYOK5j",
+        "title": "Week 8 of my relaunch: 41 sign-ups, search clicks up by half, and a way to say \"not looking right now\"",
+        "url": "https://www.indiehackers.com/post/week-8-of-my-relaunch-41-sign-ups-search-clicks-up-by-half-and-a-way-to-say-not-looking-right-now-IE9otpwl97sTmBqYOK5j",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/exits/replit-could-download-cline-for-free-why-pay-an-estimated-110m-for-the-company-ysiKgblHdJfxGEGu6AcI",
+        "title": "Replit could download Cline for free. Why pay an estimated $110M for the company?",
+        "url": "https://www.indiehackers.com/post/exits/replit-could-download-cline-for-free-why-pay-an-estimated-110m-for-the-company-ysiKgblHdJfxGEGu6AcI",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/news/gpt-6-3-guessed-two-sentences-a-founder-tapped-out-on-a-bare-table-he-d-forgotten-what-the-second-said-ceKtOWhhDNz4oaiimgPF",
+        "title": "GPT-6.3 guessed two sentences a founder tapped out on a bare table. He’d forgotten what the second said.",
+        "url": "https://www.indiehackers.com/post/news/gpt-6-3-guessed-two-sentences-a-founder-tapped-out-on-a-bare-table-he-d-forgotten-what-the-second-said-ceKtOWhhDNz4oaiimgPF",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/news/gpt-6-3-astra-cost-six-times-as-much-as-gpt-6-2-on-24-finance-tasks-both-scored-4-2-wX5mMKvWkyEQXqoHUawO",
+        "title": "GPT-6.3 Astra cost six times as much as GPT-6.2 on 24 finance tasks. Both scored 4.2%.",
+        "url": "https://www.indiehackers.com/post/news/gpt-6-3-astra-cost-six-times-as-much-as-gpt-6-2-on-24-finance-tasks-both-scored-4-2-wX5mMKvWkyEQXqoHUawO",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/a-founder-nearly-at-7m-in-arr-just-started-tracking-which-posts-bring-in-free-trials-fVHFaxNthrq8AYcx3ZoQ",
+        "title": "A founder nearly at $7M in ARR just started tracking which posts bring in free trials",
+        "url": "https://www.indiehackers.com/post/numbers/a-founder-nearly-at-7m-in-arr-just-started-tracking-which-posts-bring-in-free-trials-fVHFaxNthrq8AYcx3ZoQ",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/a-founder-helps-businesses-get-mentioned-by-chatgpt-he-says-he-hit-10k-a-month-in-10-days-ddJhoq3oNO8reu9vHWrx",
+        "title": "A founder helps businesses get mentioned by ChatGPT. He says he hit $10K a month in 10 days.",
+        "url": "https://www.indiehackers.com/post/numbers/a-founder-helps-businesses-get-mentioned-by-chatgpt-he-says-he-hit-10k-a-month-in-10-days-ddJhoq3oNO8reu9vHWrx",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/launches/google-charges-90-cents-for-10-minutes-of-silence-in-a-gemini-live-duplex-1-audio-session-jsLrwdsXgLHFS7StHPCW",
+        "title": "Google charges 90 cents for 10 minutes of silence in a Gemini Live Duplex 1 audio session",
+        "url": "https://www.indiehackers.com/post/launches/google-charges-90-cents-for-10-minutes-of-silence-in-a-gemini-live-duplex-1-audio-session-jsLrwdsXgLHFS7StHPCW",
+        "votes": "—"
+      }
+    ]
+  },
+  "stats": {
+    "producthunt": {
+      "raw": 10,
+      "new": 2
+    },
+    "hackernews": {
+      "raw": 15,
+      "new": 12
+    },
+    "betalist": {
+      "raw": 15,
+      "new": 10
+    },
+    "indiehackers": {
+      "raw": 15,
+      "new": 10
+    }
+  }
+}
