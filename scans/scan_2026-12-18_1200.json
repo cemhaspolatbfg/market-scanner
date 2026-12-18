@@ -1,0 +1,322 @@
+{
+  "scan_time": "2026-12-18T12:00:32.523649+00:00",
+  "sources": {
+    "producthunt": [
+      {
+        "id": "layerpx",
+        "name": "LayerPx",
+        "tagline": "From messy ideas to a plan tree for solo or team work",
+        "description": "LayerPx is a visual planner for people with too much in their head. Paste notes or a ChatGPT answer, or just say it out loud, and get a tree of goals, branches and next steps. Unlike a flat to-do list, the tree shows the whole plan at a glance, and you can work it as a list or board too. Keep personal branches private and share others with your team by link, with live cursors. Connect LayerPx via MCP to plan straight from ChatGPT. Lock sensitive cards with a PIN. Free forever plan.",
+        "votes": 549,
+        "ph_url": "https://www.producthunt.com/posts/layerpx",
+        "website": "https://www.producthunt.com/r/ZFMCYY5JED54E4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Productivity",
+          "SaaS",
+          "Artificial Intelligence"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "ateve",
+        "name": "Ateve",
+        "tagline": "Search built for AI Agents for a fraction of the cost of Exa",
+        "description": "Ateve is building agent-native search that's more accurate, up-to-date, and reliable than anything designed for humans. And we offer it at a fraction of the cost. Ateve provides search APIs for AI agents and LLMs. Developers can use Web Search to find recent information, retrieve original sources, and ground their agents' responses in web content.",
+        "votes": 432,
+        "ph_url": "https://www.producthunt.com/posts/ateve",
+        "website": "https://www.producthunt.com/r/FB3QWCCWGF7LAO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "API",
+          "Artificial Intelligence",
+          "Search"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "vocci-2",
+        "name": "Vocci",
+        "tagline": "Turn conversations into tasks for Claude or Codex",
+        "description": "Vocci brings your real-world conversations and online meetings into one place. Vocci Ring captures spoken ideas and in-person conversations. The mobile app syncs them to your library. Vocci Desktop adds online meetings without a meeting bot. Open a to-do to see what was said, then send the task and that context to Claude or Codex. You can start free on Mac or Windows without a ring.",
+        "votes": 331,
+        "ph_url": "https://www.producthunt.com/posts/vocci-2",
+        "website": "https://www.producthunt.com/r/RQE36G2E46GO6Z?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Productivity",
+          "Wearables",
+          "Artificial Intelligence"
+        ],
+        "source": "Product Hunt"
+      }
+    ],
+    "hackernews": [
+      {
+        "id": "50944081",
+        "name": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+        "url": "https://github.com/FedNazar/KittenRed",
+        "points": 68,
+        "comments": 24,
+        "hn_url": "https://news.ycombinator.com/item?id=50944081"
+      },
+      {
+        "id": "50943885",
+        "name": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+        "url": "https://lukstei.com/dsh-plugins/",
+        "points": 68,
+        "comments": 12,
+        "hn_url": "https://news.ycombinator.com/item?id=50943885"
+      },
+      {
+        "id": "50936289",
+        "name": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+        "url": "https://openii.gs/",
+        "points": 58,
+        "comments": 19,
+        "hn_url": "https://news.ycombinator.com/item?id=50936289"
+      },
+      {
+        "id": "50941287",
+        "name": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+        "url": "https://whiteboard.build/",
+        "points": 53,
+        "comments": 20,
+        "hn_url": "https://news.ycombinator.com/item?id=50941287"
+      },
+      {
+        "id": "50936869",
+        "name": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+        "url": "https://www.impulselabs.ai/",
+        "points": 29,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50936869"
+      },
+      {
+        "id": "50948678",
+        "name": "Show HN: Fredrin.com – The Multiplayer Software Factory",
+        "url": "https://www.fredrin.com",
+        "points": 25,
+        "comments": 16,
+        "hn_url": "https://news.ycombinator.com/item?id=50948678"
+      },
+      {
+        "id": "50939675",
+        "name": "Show HN: Gta4-reversed – Clean-room C++20 runtime reimplementation of GTA IV",
+        "url": "https://github.com/master4824/gta4-reversed",
+        "points": 17,
+        "comments": 6,
+        "hn_url": "https://news.ycombinator.com/item?id=50939675"
+      },
+      {
+        "id": "50944071",
+        "name": "Show HN: Dotplane, SQL editor with built-in data analysis",
+        "url": "https://dotplane.ai/app",
+        "points": 13,
+        "comments": 10,
+        "hn_url": "https://news.ycombinator.com/item?id=50944071"
+      },
+      {
+        "id": "50949528",
+        "name": "Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep",
+        "url": "https://valuationvertigo.com",
+        "points": 12,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50949528"
+      },
+      {
+        "id": "50941198",
+        "name": "Show HN: We ported our full desktop email client to terminal, because why not?",
+        "url": "https://mattermail.app/terminal",
+        "points": 11,
+        "comments": 5,
+        "hn_url": "https://news.ycombinator.com/item?id=50941198"
+      },
+      {
+        "id": "50946815",
+        "name": "Show HN: Flaremail (FMail) Is Gmail on Cloudflare",
+        "url": "https://flaremail.app/",
+        "points": 10,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50946815"
+      },
+      {
+        "id": "50937635",
+        "name": "Show HN: Evatype: English Fonts Derived from Neon Genesis Evangelion",
+        "url": "https://evatype.dev/",
+        "points": 7,
+        "comments": 6,
+        "hn_url": "https://news.ycombinator.com/item?id=50937635"
+      },
+      {
+        "id": "50936120",
+        "name": "Show HN: Colour Picker for Mac",
+        "url": "https://apps.apple.com/us/app/desktop-colour-picker/id6815316384?mt=12",
+        "points": 6,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50936120"
+      },
+      {
+        "id": "50938344",
+        "name": "Show HN: Mardo can open a 50 GB Markdown file in less than 200 ms",
+        "url": "https://mardo.app/",
+        "points": 5,
+        "comments": 5,
+        "hn_url": "https://news.ycombinator.com/item?id=50938344"
+      },
+      {
+        "id": "50937887",
+        "name": "Show HN: Omnimodal harness to increase the bandwidth of human-agent interaction",
+        "url": "https://github.com/Bicycle-HQ/bicycle-app",
+        "points": 5,
+        "comments": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=50937887"
+      }
+    ],
+    "betalist": [
+      {
+        "id": "/startups/gatheriq",
+        "name": "GatherIQ",
+        "description": "Collect client documents with one link, automatic reminders, and AI checks",
+        "url": "https://betalist.com/startups/gatheriq"
+      },
+      {
+        "id": "/startups/zackem",
+        "name": "Zackem",
+        "description": "Combine all your email accounts in one fast, private inbox",
+        "url": "https://betalist.com/startups/zackem"
+      },
+      {
+        "id": "/startups/kuponaut",
+        "name": "Kuponaut",
+        "description": "Find real, dated discount codes for AI tools and see true costs",
+        "url": "https://betalist.com/startups/kuponaut"
+      },
+      {
+        "id": "/startups/bluesilk",
+        "name": "Bluesilk",
+        "description": "Automate fan chats and sales for OnlyFans and Fanvue",
+        "url": "https://betalist.com/startups/bluesilk"
+      },
+      {
+        "id": "/startups/okou",
+        "name": "Okou",
+        "description": "An AI teammate that connects to 6,000+ tools",
+        "url": "https://betalist.com/startups/okou"
+      },
+      {
+        "id": "/startups/contact-me",
+        "name": "Contact Me",
+        "description": "Your AI-powered link-in-bio page, digital business card and inbox",
+        "url": "https://betalist.com/startups/contact-me"
+      },
+      {
+        "id": "/startups/arapia",
+        "name": "arapia",
+        "description": "Land a job in Denmark with a dedicated workspace for each application",
+        "url": "https://betalist.com/startups/arapia"
+      },
+      {
+        "id": "/startups/mouse-jiggler",
+        "name": "Mouse Jiggler",
+        "description": "Keep your Mac awake from the menu bar on your schedule",
+        "url": "https://betalist.com/startups/mouse-jiggler"
+      },
+      {
+        "id": "/startups/bizzit-ai",
+        "name": "Bizzit AI",
+        "description": "Discover curated business opportunities tailored to your interests",
+        "url": "https://betalist.com/startups/bizzit-ai"
+      },
+      {
+        "id": "/startups/homoplantus",
+        "name": "HomoPlantus",
+        "description": "Track plant care and trade locally with trusted, verified exchanges",
+        "url": "https://betalist.com/startups/homoplantus"
+      }
+    ],
+    "indiehackers": [
+      {
+        "id": "https://www.indiehackers.com/post/google-stopped-showing-my-site-in-4-days-i-cut-52-seo-pages-qRQ2YMbfUIcLbgvkpZ1i",
+        "title": "Clipcroft: Google stopped showing my site in 4 days. I cut 52 SEO pages",
+        "url": "https://www.indiehackers.com/post/google-stopped-showing-my-site-in-4-days-i-cut-52-seo-pages-qRQ2YMbfUIcLbgvkpZ1i",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/12-400-views-37-visitors-4-downloads-0-sign-ups-then-i-installed-my-own-app-like-a-stranger-XhSIHoxmY6Stx7C7ZADo",
+        "title": "ClipEngine: 12,400 views, 37 visitors, 4 downloads, 0 sign-ups. Then I installed my own app like a stranger",
+        "url": "https://www.indiehackers.com/post/12-400-views-37-visitors-4-downloads-0-sign-ups-then-i-installed-my-own-app-like-a-stranger-XhSIHoxmY6Stx7C7ZADo",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/building-a-good-product-isnt-enough-if-nobody-can-find-it-4weAXSNndujmTa8JVGfr",
+        "title": "Building a Good Product Isn't Enough If Nobody Can Find It",
+        "url": "https://www.indiehackers.com/post/building-a-good-product-isnt-enough-if-nobody-can-find-it-4weAXSNndujmTa8JVGfr",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/every-lottery-scanner-i-tried-read-my-7s-as-1s-so-i-added-a-second-reader-XR56MXE1ic6jIS0kcb8A",
+        "title": "Every lottery scanner I tried read my 7s as 1s, so I added a second reader",
+        "url": "https://www.indiehackers.com/post/every-lottery-scanner-i-tried-read-my-7s-as-1s-so-i-added-a-second-reader-XR56MXE1ic6jIS0kcb8A",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/we-gave-people-gpus-by-the-hour-most-needed-them-for-an-afternoon-xWVHlgcGS1Jxid27TTzD",
+        "title": "We gave people GPUs by the hour. Most needed them for an afternoon.",
+        "url": "https://www.indiehackers.com/post/we-gave-people-gpus-by-the-hour-most-needed-them-for-an-afternoon-xWVHlgcGS1Jxid27TTzD",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/news/one-safety-flag-can-switch-claude-to-an-older-model-for-the-rest-of-the-chat-M3SIScbnBR8NiVPPhBJ4",
+        "title": "One safety flag can switch Claude to an older model for the rest of the chat",
+        "url": "https://www.indiehackers.com/post/news/one-safety-flag-can-switch-claude-to-an-older-model-for-the-rest-of-the-chat-M3SIScbnBR8NiVPPhBJ4",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/exits/stripe-reportedly-paid-over-7b-for-openrouter-and-can-t-say-what-it-ll-bring-in-next-year-0mzNzXULyTm1NDBh6MNM",
+        "title": "Stripe reportedly paid over $7B for OpenRouter and can’t say what it’ll bring in next year",
+        "url": "https://www.indiehackers.com/post/exits/stripe-reportedly-paid-over-7b-for-openrouter-and-can-t-say-what-it-ll-bring-in-next-year-0mzNzXULyTm1NDBh6MNM",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/case-studies/a-reddit-tool-leaves-automatic-posting-out-of-its-free-trial-54-of-trial-users-pay-199-a-month-RNo28Q70e7SEy8ii24VN",
+        "title": "A Reddit tool leaves automatic posting out of its free trial. 54% of trial users pay $199 a month.",
+        "url": "https://www.indiehackers.com/post/case-studies/a-reddit-tool-leaves-automatic-posting-out-of-its-free-trial-54-of-trial-users-pay-199-a-month-RNo28Q70e7SEy8ii24VN",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/marc-lou-s-coding-starter-kit-once-made-133k-in-a-month-in-november-it-made-548-hasRqZOUVqN7SJFmqo6v",
+        "title": "Marc Lou’s coding starter kit once made $133K in a month. In November it made $548.",
+        "url": "https://www.indiehackers.com/post/numbers/marc-lou-s-coding-starter-kit-once-made-133k-in-a-month-in-november-it-made-548-hasRqZOUVqN7SJFmqo6v",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/news/even-founders-of-us-companies-can-get-banned-for-using-claude-on-a-trip-to-china-gkBPV690uNbt8sZIlyDi",
+        "title": "Even founders of US companies can get banned for using Claude on a trip to China",
+        "url": "https://www.indiehackers.com/post/news/even-founders-of-us-companies-can-get-banned-for-using-claude-on-a-trip-to-china-gkBPV690uNbt8sZIlyDi",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/launches/approved-app-makers-can-now-offer-claude-without-anthropic-keeping-customer-prompts-or-replies-nzWgqcJLKTvzNrbXo50I",
+        "title": "Approved app makers can now offer Claude without Anthropic keeping customer prompts or replies",
+        "url": "https://www.indiehackers.com/post/launches/approved-app-makers-can-now-offer-claude-without-anthropic-keeping-customer-prompts-or-replies-nzWgqcJLKTvzNrbXo50I",
+        "votes": "—"
+      }
+    ]
+  },
+  "stats": {
+    "producthunt": {
+      "raw": 10,
+      "new": 3
+    },
+    "hackernews": {
+      "raw": 15,
+      "new": 15
+    },
+    "betalist": {
+      "raw": 15,
+      "new": 10
+    },
+    "indiehackers": {
+      "raw": 15,
+      "new": 11
+    }
+  }
+}
