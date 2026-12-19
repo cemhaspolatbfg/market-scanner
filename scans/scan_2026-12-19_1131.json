@@ -1,0 +1,310 @@
+{
+  "scan_time": "2026-12-19T11:31:27.832266+00:00",
+  "sources": {
+    "producthunt": [
+      {
+        "id": "agentcall-7",
+        "name": "Agentcall",
+        "tagline": "Your AI agents join meetings and speak 90+ languages",
+        "description": "agentcall lets any AI agent join Google Meet, Zoom and Teams as a real participant. It listens and responds in real time in 90+ languages, shares its screen, presents and chats, all with the context your agent already has. Install it as a skill in Claude Code, Codex, Cursor or Gemini CLI, or build it into your product for sales calls, product demos, customer support and interviews.",
+        "votes": 391,
+        "ph_url": "https://www.producthunt.com/posts/agentcall-7",
+        "website": "https://www.producthunt.com/r/W36JT3JUS2R5LE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Meetings",
+          "Developer Tools",
+          "Artificial Intelligence",
+          "GitHub",
+          "OpenAI Day"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "revolte-2-0-3",
+        "name": "Revolte 2.0",
+        "tagline": "Your always-on software factory. You approve what ships.",
+        "description": "Revolte 2.0 is your always-on software factory. Give it the engineering work that keeps slipping to next sprint: framework upgrades, security fixes, flaky tests, stories waiting for a pull request. Agents run each job using your code and your standards, then stop wherever you want to approve. Start from a ready-made workflow, change it without code, and pick the AI model for each step. Free plan, no credit card, and no repo needed for your first prompt.",
+        "votes": 386,
+        "ph_url": "https://www.producthunt.com/posts/revolte-2-0-3",
+        "website": "https://www.producthunt.com/r/JRWSE26L5I6KEJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Software Engineering",
+          "Developer Tools",
+          "Artificial Intelligence",
+          "OpenAI Day"
+        ],
+        "source": "Product Hunt"
+      }
+    ],
+    "hackernews": [
+      {
+        "id": "50956530",
+        "name": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+        "url": "https://github.com/V3sr/chonk.cpp",
+        "points": 316,
+        "comments": 99,
+        "hn_url": "https://news.ycombinator.com/item?id=50956530"
+      },
+      {
+        "id": "50953660",
+        "name": "Show HN: Femto – Pico CSS rewritten as vanilla CSS",
+        "url": "https://femto.style",
+        "points": 21,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50953660"
+      },
+      {
+        "id": "50962553",
+        "name": "Show HN: ML News – Hacker News for machine learning related content",
+        "url": "https://mlnews.fyi/",
+        "points": 12,
+        "comments": 5,
+        "hn_url": "https://news.ycombinator.com/item?id=50962553"
+      },
+      {
+        "id": "50957838",
+        "name": "Show HN: Assert – A new way to review software",
+        "url": "",
+        "points": 10,
+        "comments": 11,
+        "hn_url": "https://news.ycombinator.com/item?id=50957838"
+      },
+      {
+        "id": "50951007",
+        "name": "Show HN: I built a calendar where to-do list is part of the event",
+        "url": "https://apps.apple.com/ph/app/daily-planner-zesfy/id6479947874",
+        "points": 8,
+        "comments": 8,
+        "hn_url": "https://news.ycombinator.com/item?id=50951007"
+      },
+      {
+        "id": "50955089",
+        "name": "Show HN: OCR Arena, the fastest way to benchmark OCR",
+        "url": "https://www.ocrarena.ai",
+        "points": 7,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50955089"
+      },
+      {
+        "id": "50954111",
+        "name": "Show HN: Formal Verification for TypeScript",
+        "url": "",
+        "points": 7,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50954111"
+      },
+      {
+        "id": "50952125",
+        "name": "Show HN: Which way should your coffee lid hole point?",
+        "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
+        "points": 7,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50952125"
+      },
+      {
+        "id": "50956174",
+        "name": "Show HN: Cuddle-1 – A full-duplex speech model with memory encoded in audio",
+        "url": "https://taicu.org/cuddle",
+        "points": 6,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50956174"
+      },
+      {
+        "id": "50953543",
+        "name": "Show HN: Frostline – Run iOS Simulator Apps on ARM64 Linux",
+        "url": "https://frostline.sh",
+        "points": 6,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50953543"
+      },
+      {
+        "id": "50956808",
+        "name": "Show HN: Linux Client for macOS High-Performance Screen Sharing, built in Rust",
+        "url": "https://getpippin.dev",
+        "points": 6,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50956808"
+      },
+      {
+        "id": "50953475",
+        "name": "Show HN: Tactwell – Open-source Home Assistant that runs on your Windows PC",
+        "url": "https://github.com/benkilcoyne10-dev/tactwell",
+        "points": 6,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50953475"
+      },
+      {
+        "id": "50954968",
+        "name": "Show HN: Mosaic – a tiny macOS window tiler",
+        "url": "https://onsi.github.io/mosaic/",
+        "points": 5,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50954968"
+      },
+      {
+        "id": "50953720",
+        "name": "Show HN: Sapphire, static language with arena-scoped prototypes (Python/Lua)",
+        "url": "https://sapphire-lang.org/playground/",
+        "points": 5,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50953720"
+      },
+      {
+        "id": "50954255",
+        "name": "Show HN: Kelvin – PCB design in Rust, opens and saves KiCad 10 files",
+        "url": "https://github.com/hridaya423/kelvin",
+        "points": 5,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50954255"
+      }
+    ],
+    "betalist": [
+      {
+        "id": "/startups/vocaba",
+        "name": "Vocaba",
+        "description": "Master Spanish with AI duels, precise grading, and custom sentences",
+        "url": "https://betalist.com/startups/vocaba"
+      },
+      {
+        "id": "/startups/transportli",
+        "name": "Transportli",
+        "description": "Compare real quotes from vetted carriers and book your shipment",
+        "url": "https://betalist.com/startups/transportli"
+      },
+      {
+        "id": "/startups/needlz",
+        "name": "needlz",
+        "description": "Tattoo studio software for projects, deposits, and consent",
+        "url": "https://betalist.com/startups/needlz"
+      },
+      {
+        "id": "/startups/metar-ws",
+        "name": "METAR.ws",
+        "description": "Real-time METAR and SPECI weather reports via WebSocket in JSON",
+        "url": "https://betalist.com/startups/metar-ws"
+      },
+      {
+        "id": "/startups/skipinn",
+        "name": "SkipInn",
+        "description": "Analyze hotel reviews with AI and avoid bad stays",
+        "url": "https://betalist.com/startups/skipinn"
+      },
+      {
+        "id": "/startups/outloud-reader",
+        "name": "Outloud Reader",
+        "description": "Convert any text, PDF, or photo to audio with adjustable speed and voices",
+        "url": "https://betalist.com/startups/outloud-reader"
+      },
+      {
+        "id": "/startups/stashphotovault",
+        "name": "Stash",
+        "description": "Hide private photos and files behind a working calculator",
+        "url": "https://betalist.com/startups/stashphotovault"
+      },
+      {
+        "id": "/startups/angaro-mail",
+        "name": "Angaro Mail",
+        "description": "Email app for iOS, macOS, Windows, Android, and web",
+        "url": "https://betalist.com/startups/angaro-mail"
+      },
+      {
+        "id": "/startups/essaypay",
+        "name": "EssayPay",
+        "description": "Check essays instantly with grammar and readability feedback",
+        "url": "https://betalist.com/startups/essaypay"
+      }
+    ],
+    "indiehackers": [
+      {
+        "id": "https://www.indiehackers.com/post/i-started-a-printable-calendar-site-on-dec-11-now-im-racing-the-january-cliff-LIHxG5mtsLszo4u1b3Pu",
+        "title": "I started a printable calendar site on Dec 11. Now I'm racing the January cliff",
+        "url": "https://www.indiehackers.com/post/i-started-a-printable-calendar-site-on-dec-11-now-im-racing-the-january-cliff-LIHxG5mtsLszo4u1b3Pu",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/how-did-you-get-your-first-paying-customers-VIAkXJN38VoTNokNoJyK",
+        "title": "How did you get your first paying customers?",
+        "url": "https://www.indiehackers.com/post/how-did-you-get-your-first-paying-customers-VIAkXJN38VoTNokNoJyK",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/we-launched-paid-plans-this-week-show-hn-flopped-heres-what-s-working-instead-nAYmbR1bzFenzrlEd9F5",
+        "title": "SimpleIPAM: We launched paid plans this week. Show HN flopped. Here's what's working instead.",
+        "url": "https://www.indiehackers.com/post/we-launched-paid-plans-this-week-show-hn-flopped-heres-what-s-working-instead-nAYmbR1bzFenzrlEd9F5",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/3-weeks-6-builders-0-reviews-what-i-learned-trying-to-validate-a-launch-check-for-ai-built-apps-mOMPYJEHsgebmAw26F3c",
+        "title": "3 weeks, 6 builders, 0 reviews: what I learned trying to validate a launch check for AI-built apps",
+        "url": "https://www.indiehackers.com/post/3-weeks-6-builders-0-reviews-what-i-learned-trying-to-validate-a-launch-check-for-ai-built-apps-mOMPYJEHsgebmAw26F3c",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/do-you-track-who-owns-each-recurring-task-or-just-who-reports-to-whom-QtjUQZgirT4hR6VOas7q",
+        "title": "Tidy Cents: Do you track who owns each recurring task, or just who reports to whom?",
+        "url": "https://www.indiehackers.com/post/do-you-track-who-owns-each-recurring-task-or-just-who-reports-to-whom-QtjUQZgirT4hR6VOas7q",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/what-did-you-pay-to-be-seen-that-never-paid-you-back-iZTblKRplgz5XxVzbX8j",
+        "title": "What did you pay to be seen that never paid you back?",
+        "url": "https://www.indiehackers.com/post/what-did-you-pay-to-be-seen-that-never-paid-you-back-iZTblKRplgz5XxVzbX8j",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/case-studies/bannerbear-tripled-its-daily-google-clicks-and-still-only-won-back-half-of-what-it-lost-zgwXoy7EaNEk7OheGXvp",
+        "title": "Bannerbear tripled its daily Google clicks and still only won back half of what it lost",
+        "url": "https://www.indiehackers.com/post/case-studies/bannerbear-tripled-its-daily-google-clicks-and-still-only-won-back-half-of-what-it-lost-zgwXoy7EaNEk7OheGXvp",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/news/x-pays-pieter-levels-15k-to-20k-a-month-he-s-still-figuring-out-how-to-monetize-a-million-followers-pf4J1PyvgRs0gwszJQx0",
+        "title": "X pays Pieter Levels $15K to $20K a month. He’s still figuring out how to monetize a million followers.",
+        "url": "https://www.indiehackers.com/post/news/x-pays-pieter-levels-15k-to-20k-a-month-he-s-still-figuring-out-how-to-monetize-a-million-followers-pf4J1PyvgRs0gwszJQx0",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/how-much-airtime-comes-with-a-2-9-million-sponsorship-on-the-acquired-podcast-about-eight-minutes-KNXYL75jqjHRsqO4QpqW",
+        "title": "How much airtime comes with a $2.9 million sponsorship on the Acquired podcast? About eight minutes.",
+        "url": "https://www.indiehackers.com/post/numbers/how-much-airtime-comes-with-a-2-9-million-sponsorship-on-the-acquired-podcast-about-eight-minutes-KNXYL75jqjHRsqO4QpqW",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/pricing/openai-s-25-bonus-per-seat-buys-just-12-extra-minutes-with-chatgpt-s-mac-agent-nvJFjxQ7IXGwIuL9blx0",
+        "title": "OpenAI’s $25 bonus per seat buys just 12½ extra minutes with ChatGPT’s Mac agent",
+        "url": "https://www.indiehackers.com/post/pricing/openai-s-25-bonus-per-seat-buys-just-12-extra-minutes-with-chatgpt-s-mac-agent-nvJFjxQ7IXGwIuL9blx0",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/news/an-erotic-hypnosis-script-fooled-an-ai-detector-and-won-a-tester-2-500-2ufRrO11dflMj8SGOXwT",
+        "title": "An erotic hypnosis script fooled an AI detector and won a tester $2,500",
+        "url": "https://www.indiehackers.com/post/news/an-erotic-hypnosis-script-fooled-an-ai-detector-and-won-a-tester-2-500-2ufRrO11dflMj8SGOXwT",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/case-studies/pieter-levels-doubted-founders-revenue-screenshots-marc-lou-built-a-way-to-check-Pk7AJXs7kmwP9hYN2hmw",
+        "title": "Pieter Levels doubted founders’ revenue screenshots. Marc Lou built a way to check.",
+        "url": "https://www.indiehackers.com/post/case-studies/pieter-levels-doubted-founders-revenue-screenshots-marc-lou-built-a-way-to-check-Pk7AJXs7kmwP9hYN2hmw",
+        "votes": "—"
+      }
+    ]
+  },
+  "stats": {
+    "producthunt": {
+      "raw": 10,
+      "new": 2
+    },
+    "hackernews": {
+      "raw": 15,
+      "new": 15
+    },
+    "betalist": {
+      "raw": 15,
+      "new": 9
+    },
+    "indiehackers": {
+      "raw": 15,
+      "new": 12
+    }
+  }
+}
