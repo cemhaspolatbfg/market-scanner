@@ -1,0 +1,232 @@
+{
+  "scan_time": "2026-12-20T11:41:10.472601+00:00",
+  "sources": {
+    "producthunt": [
+      {
+        "id": "inflow-ai-4",
+        "name": "Inflow AI",
+        "tagline": "Bring AI to every text field for context aware output",
+        "description": "Inflow AI brings your work context to your cursor in any app and makes communicating easier and more accurate. It builds an understanding of your work on your computer, so when you press one key in any text field, the reply already has the right names, dates and details. No digging through chats, docs and old meetings first. Ask the notch chat about your work, or let Claude and ChatGPT use that context through MCP. It briefs you before meetings and takes the notes. Available on Mac and Windows.",
+        "votes": 358,
+        "ph_url": "https://www.producthunt.com/posts/inflow-ai-4",
+        "website": "https://www.producthunt.com/r/VBQVGKCTMHSFBN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Productivity",
+          "Artificial Intelligence",
+          "OpenAI Day"
+        ],
+        "source": "Product Hunt"
+      }
+    ],
+    "hackernews": [
+      {
+        "id": "50972864",
+        "name": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+        "url": "https://github.com/gianklug/esp-dect",
+        "points": 103,
+        "comments": 30,
+        "hn_url": "https://news.ycombinator.com/item?id=50972864"
+      },
+      {
+        "id": "50975131",
+        "name": "Show HN: A web browser for going down rabbit holes",
+        "url": "",
+        "points": 62,
+        "comments": 34,
+        "hn_url": "https://news.ycombinator.com/item?id=50975131"
+      },
+      {
+        "id": "50964416",
+        "name": "Show HN: A live map of what your agents are doing",
+        "url": "https://github.com/ktataa/patchbay",
+        "points": 26,
+        "comments": 8,
+        "hn_url": "https://news.ycombinator.com/item?id=50964416"
+      },
+      {
+        "id": "50970661",
+        "name": "Show HN: Infinite Christmas Tree Zoom",
+        "url": "https://antoinemopa.github.io/tree-2026/?m=eyJ0IjoiTWVycnkgQ2hyaXN0bWFzIEhOISIsImIiOiIifQ",
+        "points": 16,
+        "comments": 8,
+        "hn_url": "https://news.ycombinator.com/item?id=50970661"
+      },
+      {
+        "id": "50972852",
+        "name": "Show HN: Color Matching Game – How accurately can you mix colors by eye?",
+        "url": "https://colormatchinggame.app/",
+        "points": 12,
+        "comments": 5,
+        "hn_url": "https://news.ycombinator.com/item?id=50972852"
+      },
+      {
+        "id": "50970920",
+        "name": "Show HN: Lambda VPN – A Mac VPN Using AWS Lambda or Google Runner",
+        "url": "https://github.com/jonclegg/lambda-vpn",
+        "points": 6,
+        "comments": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=50970920"
+      },
+      {
+        "id": "50967275",
+        "name": "Show HN: Your Website Through a Buyer's Eyes",
+        "url": "https://arcglass.io/review/",
+        "points": 5,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50967275"
+      },
+      {
+        "id": "50970312",
+        "name": "Show HN: Hyper-Palace 4D – Real-time 4D walkthrough in one HTML file",
+        "url": "https://github.com/jeboldman-rgb/hyper-palace-4d",
+        "points": 5,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50970312"
+      },
+      {
+        "id": "50968596",
+        "name": "Show HN: Generate clip-art word posters from 2005",
+        "url": "https://postermaker2000.com/",
+        "points": 5,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50968596"
+      },
+      {
+        "id": "50964253",
+        "name": "Show HN: Sentinel – OSS Authorization Platform for Microservices and AI Agents",
+        "url": "https://narioinc.github.io/sentinel-v2/",
+        "points": 4,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50964253"
+      },
+      {
+        "id": "50969201",
+        "name": "Show HN: Jazz Report – Live jazz listings across 100 NYC venues",
+        "url": "https://jazz.report/",
+        "points": 4,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50969201"
+      },
+      {
+        "id": "50972550",
+        "name": "Show HN: N8n-xray – semantic diffs, linting, and offline replay for n8n",
+        "url": "https://github.com/zzgtylor/n8n-xray",
+        "points": 4,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50972550"
+      },
+      {
+        "id": "50970307",
+        "name": "Show HN: Addrbench, a Geocoder Benchmark",
+        "url": "https://github.com/andyfowler/addrbench",
+        "points": 4,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50970307"
+      },
+      {
+        "id": "50970451",
+        "name": "Show HN: I gave 9 AI models the same prompts to compose with my synth engine",
+        "url": "https://jwaschkau.github.io/music-demo/",
+        "points": 3,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50970451"
+      },
+      {
+        "id": "50975399",
+        "name": "Show HN: I built a narrative game about running a thrift shop in early 2000s",
+        "url": "https://store.steampowered.com/app/2961120/Shop_Crush/",
+        "points": 3,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50975399"
+      }
+    ],
+    "betalist": [],
+    "indiehackers": [
+      {
+        "id": "https://www.indiehackers.com/post/it-wasnt-a-discipline-problem-it-was-a-friction-problem-0FFbbRlnNvMNYEvXS9ld",
+        "title": "It wasn't a discipline problem. It was a friction problem.",
+        "url": "https://www.indiehackers.com/post/it-wasnt-a-discipline-problem-it-was-a-friction-problem-0FFbbRlnNvMNYEvXS9ld",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/first-28-days-of-search-console-on-my-free-ai-tools-site-2-243-impressions-5-clicks-and-one-surprise-k65bAPTIlFIZ2sZjgsQZ",
+        "title": "First 28 days of Search Console on my free AI tools site: 2,243 impressions, 5 clicks, and one surprise",
+        "url": "https://www.indiehackers.com/post/first-28-days-of-search-console-on-my-free-ai-tools-site-2-243-impressions-5-clicks-and-one-surprise-k65bAPTIlFIZ2sZjgsQZ",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/week-1-of-a-pay-once-pdf-to-excel-tool-145-visitors-mostly-bots-0-paying-users-hhCLfQ6XdEoJDz7pB1Nk",
+        "title": "Doc2Ledger: Week 1 of a pay-once PDF-to-Excel tool: ~145 visitors, mostly bots, 0 paying users",
+        "url": "https://www.indiehackers.com/post/week-1-of-a-pay-once-pdf-to-excel-tool-145-visitors-mostly-bots-0-paying-users-hhCLfQ6XdEoJDz7pB1Nk",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/i-launched-a-crypto-tax-tool-1-week-ago-here-are-my-real-numbers-0-customers-so-far-YQT2lfSsFTNy4fUoJzZv",
+        "title": "GainGauge: I launched a crypto tax tool 1 week ago. Here are my real numbers (0 customers so far)",
+        "url": "https://www.indiehackers.com/post/i-launched-a-crypto-tax-tool-1-week-ago-here-are-my-real-numbers-0-customers-so-far-YQT2lfSsFTNy4fUoJzZv",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/my-gmail-send-check-is-now-on-chrome-edge-and-firefox-week-1-5-users-and-what-three-stores-taught-me-4zSscgqugEDHCoKqOFxo",
+        "title": "My Gmail send-check is now on Chrome, Edge and Firefox. Week 1: 5 users, and what three stores taught me",
+        "url": "https://www.indiehackers.com/post/my-gmail-send-check-is-now-on-chrome-edge-and-firefox-week-1-5-users-and-what-three-stores-taught-me-4zSscgqugEDHCoKqOFxo",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/takes/nevo-david-fears-his-577-000-a-month-app-could-crash-if-he-ever-eases-off-xWSjexxDYGfi8j81zE4P",
+        "title": "Nevo David fears his $577,000-a-month app could crash if he ever eases off",
+        "url": "https://www.indiehackers.com/post/takes/nevo-david-fears-his-577-000-a-month-app-could-crash-if-he-ever-eases-off-xWSjexxDYGfi8j81zE4P",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/news/a-founder-making-571-000-a-month-suspects-his-air-is-crematorium-smoke-unL13uGLGu6vajdAgNma",
+        "title": "A founder making $571,000 a month suspects his air is crematorium smoke",
+        "url": "https://www.indiehackers.com/post/news/a-founder-making-571-000-a-month-suspects-his-air-is-crematorium-smoke-unL13uGLGu6vajdAgNma",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/a-founder-blames-chatgpt-for-his-apps-slide-from-35k-a-month-plenty-of-repliers-blame-him-1RMLrQ4sbW17bmluqooz",
+        "title": "A founder blames ChatGPT for his app's slide from $35K a month. Plenty of repliers blame him.",
+        "url": "https://www.indiehackers.com/post/numbers/a-founder-blames-chatgpt-for-his-apps-slide-from-35k-a-month-plenty-of-repliers-blame-him-1RMLrQ4sbW17bmluqooz",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/launches/openais-new-chatgpt-for-marketing-names-adobe-hubspot-and-an-indie-app-making-571k-a-month-UTPI8JFNw5guGGIGerso",
+        "title": "OpenAI's new ChatGPT for Marketing names Adobe, HubSpot, and an indie app making $571K a month",
+        "url": "https://www.indiehackers.com/post/launches/openais-new-chatgpt-for-marketing-names-adobe-hubspot-and-an-indie-app-making-571k-a-month-UTPI8JFNw5guGGIGerso",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/news/anthropics-next-opus-will-block-llm-pretraining-work-by-default-even-on-tiny-toy-models-H9NMyipO1WcEmGxL8ykv",
+        "title": "Anthropic's next Opus will block LLM pretraining work by default, even on tiny toy models",
+        "url": "https://www.indiehackers.com/post/news/anthropics-next-opus-will-block-llm-pretraining-work-by-default-even-on-tiny-toy-models-H9NMyipO1WcEmGxL8ykv",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/a-founder-quadrupled-his-hackathon-sales-the-gap-to-10th-grew-from-59-to-12-434-kci7YXIpUl7RYzHVoXRe",
+        "title": "A founder quadrupled his hackathon sales. The gap to 10th grew from $59 to $12,434.",
+        "url": "https://www.indiehackers.com/post/numbers/a-founder-quadrupled-his-hackathon-sales-the-gap-to-10th-grew-from-59-to-12-434-kci7YXIpUl7RYzHVoXRe",
+        "votes": "—"
+      }
+    ]
+  },
+  "stats": {
+    "producthunt": {
+      "raw": 10,
+      "new": 1
+    },
+    "hackernews": {
+      "raw": 15,
+      "new": 15
+    },
+    "betalist": {
+      "raw": 0,
+      "new": 0,
+      "error": "403 Client Error: Forbidden for url: https://betalist.com/"
+    },
+    "indiehackers": {
+      "raw": 15,
+      "new": 11
+    }
+  }
+}
