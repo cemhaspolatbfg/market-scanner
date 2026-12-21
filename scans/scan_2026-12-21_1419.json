@@ -1,0 +1,246 @@
+{
+  "scan_time": "2026-12-21T14:19:28.832258+00:00",
+  "sources": {
+    "producthunt": [],
+    "hackernews": [
+      {
+        "id": "50977377",
+        "name": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+        "url": "https://github.com/hitxueliang/cancel-without-pain",
+        "points": 152,
+        "comments": 14,
+        "hn_url": "https://news.ycombinator.com/item?id=50977377"
+      },
+      {
+        "id": "50978303",
+        "name": "Show HN: Vespin – a Slack style workspace for coding agents",
+        "url": "https://vespin.dev/",
+        "points": 14,
+        "comments": 16,
+        "hn_url": "https://news.ycombinator.com/item?id=50978303"
+      },
+      {
+        "id": "50979748",
+        "name": "Show HN: Sourcing All Marian McPartland Piano Jazz Episodes",
+        "url": "https://pianojazz.nyc",
+        "points": 7,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50979748"
+      },
+      {
+        "id": "50980259",
+        "name": "Show HN: I designed a nonogram-crossword hybrid to improve my kid's handwriting",
+        "url": "https://nounogram.com/",
+        "points": 7,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50980259"
+      },
+      {
+        "id": "50980645",
+        "name": "Show HN: Motionscript – open-source motion graphics for humans and AI agents",
+        "url": "https://motionscript.dev",
+        "points": 6,
+        "comments": 5,
+        "hn_url": "https://news.ycombinator.com/item?id=50980645"
+      },
+      {
+        "id": "50981439",
+        "name": "Show HN: StableBar – A native macOS menu bar with themes and dynamic profiles",
+        "url": "https://stablebar.app/",
+        "points": 6,
+        "comments": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=50981439"
+      },
+      {
+        "id": "50986668",
+        "name": "Show HN: Hermes Studio (3D DES, crowd, and experimental fire/smoke simulator)",
+        "url": "https://github.com/SouKot/HERMES-Studio",
+        "points": 6,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50986668"
+      },
+      {
+        "id": "50983673",
+        "name": "Show HN: A low-cost Frame.io replacement, pay-by-use (and the Future of SaaS)",
+        "url": "",
+        "points": 5,
+        "comments": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=50983673"
+      },
+      {
+        "id": "50977707",
+        "name": "Show HN: Self-hosted alternative to Muse and Claude Cowork",
+        "url": "https://lilt.work",
+        "points": 5,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50977707"
+      },
+      {
+        "id": "50981846",
+        "name": "Show HN: Books mentioned on Hacker News in 2026",
+        "url": "https://hn-readings.pages.dev/",
+        "points": 5,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50981846"
+      },
+      {
+        "id": "50980567",
+        "name": "Show HN: Aleph – A free, open-source outliner",
+        "url": "https://macedotavares.github.io/aleph/",
+        "points": 5,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50980567"
+      },
+      {
+        "id": "50981977",
+        "name": "Show HN: Open Skill.md for Hermes, Claude Code and Cursor (Verified AI Data)",
+        "url": "https://aiunderstanding.org/agents",
+        "points": 4,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50981977"
+      },
+      {
+        "id": "50988989",
+        "name": "Show HN: Bench Ghost – Tracking which benchmarks LLM launches leave out",
+        "url": "https://bench-ghost.yonkshi.com/",
+        "points": 4,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50988989"
+      },
+      {
+        "id": "50983503",
+        "name": "Show HN: Making OpenAI's Skydive Work on Linux",
+        "url": "https://github.com/nakasyou/skydive-niri-and-not-niri",
+        "points": 4,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50983503"
+      },
+      {
+        "id": "50989640",
+        "name": "Show HN: Noyce; local first app to switch from Claude Code to Codex in same chat",
+        "url": "https://github.com/NoyceDev/noyce",
+        "points": 4,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50989640"
+      }
+    ],
+    "betalist": [
+      {
+        "id": "/startups/billionaire-os",
+        "name": "Billionaire OS",
+        "description": "Track cash, runway, and profit across one or more businesses",
+        "url": "https://betalist.com/startups/billionaire-os"
+      },
+      {
+        "id": "/startups/passcraft",
+        "name": "PassCraft",
+        "description": "Learn to code by building real projects, with checks and hints as you type",
+        "url": "https://betalist.com/startups/passcraft"
+      },
+      {
+        "id": "/startups/zinn-boards",
+        "name": "Zinn Boards",
+        "description": "Kanban board with a client portal and two-way GitHub Projects sync",
+        "url": "https://betalist.com/startups/zinn-boards"
+      },
+      {
+        "id": "/startups/quotix",
+        "name": "Quotix",
+        "description": "Centralize pricing rules to govern quotes across all sales channels",
+        "url": "https://betalist.com/startups/quotix"
+      },
+      {
+        "id": "/startups/opsyogi",
+        "name": "OpsYogi",
+        "description": "See whether AI recommends your business or your competitors",
+        "url": "https://betalist.com/startups/opsyogi"
+      },
+      {
+        "id": "/startups/knocknoc",
+        "name": "Knocknoc",
+        "description": "Hide systems until a verified user signs in, using your existing controls",
+        "url": "https://betalist.com/startups/knocknoc"
+      },
+      {
+        "id": "/startups/tarca",
+        "name": "Tarca",
+        "description": "Boosted",
+        "url": "https://betalist.com/startups/tarca"
+      },
+      {
+        "id": "/startups/or4cl3",
+        "name": "Or4cl3",
+        "description": "Ask astrology about yourself, your partner, and your family",
+        "url": "https://betalist.com/startups/or4cl3"
+      },
+      {
+        "id": "/startups/owlocker",
+        "name": "Owlocker",
+        "description": "Share documents securely, see who read each page, and get them signed",
+        "url": "https://betalist.com/startups/owlocker"
+      },
+      {
+        "id": "/startups/postcapy",
+        "name": "Postcapy",
+        "description": "Schedule social media posts from your AI assistant",
+        "url": "https://betalist.com/startups/postcapy"
+      },
+      {
+        "id": "/startups/primeur",
+        "name": "Primeur",
+        "description": "TestFlight",
+        "url": "https://betalist.com/startups/primeur"
+      }
+    ],
+    "indiehackers": [
+      {
+        "id": "https://www.indiehackers.com/post/255-on-search-ads-39-trials-0-sales-nAwhCM7qrpLFGeV84OSz",
+        "title": "$255 on search ads: 39 trials, 0 sales",
+        "url": "https://www.indiehackers.com/post/255-on-search-ads-39-trials-0-sales-nAwhCM7qrpLFGeV84OSz",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/how-did-you-get-your-first-strangers-to-trust-a-brand-new-product-7ZhauSMHQgCPUakJLnKk",
+        "title": "How did you get your first strangers to trust a brand-new product?",
+        "url": "https://www.indiehackers.com/post/how-did-you-get-your-first-strangers-to-trust-a-brand-new-product-7ZhauSMHQgCPUakJLnKk",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/i-cut-free-from-my-google-ads-then-saw-how-much-seo-depends-on-it-g5x6F93fdvB0Vikg6jDJ",
+        "title": "I cut \"free\" from my Google Ads, then saw how much SEO depends on it",
+        "url": "https://www.indiehackers.com/post/i-cut-free-from-my-google-ads-then-saw-how-much-seo-depends-on-it-g5x6F93fdvB0Vikg6jDJ",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/i-lead-trips-and-built-a-free-aurora-forecast-app-EuHxZyNGVwQxHjPyZltS",
+        "title": "NowAurora: I lead trips and built a free aurora forecast app",
+        "url": "https://www.indiehackers.com/post/i-lead-trips-and-built-a-free-aurora-forecast-app-EuHxZyNGVwQxHjPyZltS",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/my-sms-parsing-guide-sits-at-position-88-page-1-showed-me-why-obXKbUH2USYGnvaAYa5d",
+        "title": "My \"sms parsing\" guide sits at position 88. Page 1 showed me why",
+        "url": "https://www.indiehackers.com/post/my-sms-parsing-guide-sits-at-position-88-page-1-showed-me-why-obXKbUH2USYGnvaAYa5d",
+        "votes": "—"
+      }
+    ]
+  },
+  "stats": {
+    "producthunt": {
+      "raw": 10,
+      "new": 0
+    },
+    "hackernews": {
+      "raw": 15,
+      "new": 15
+    },
+    "betalist": {
+      "raw": 15,
+      "new": 11
+    },
+    "indiehackers": {
+      "raw": 15,
+      "new": 5
+    }
+  }
+}
