@@ -1,0 +1,320 @@
+{
+  "scan_time": "2026-12-22T13:31:45.194459+00:00",
+  "sources": {
+    "producthunt": [
+      {
+        "id": "wandeo",
+        "name": "Wandeo",
+        "tagline": "Your end-to-end AI director for product videos",
+        "description": "Wandeo reads your website, GitHub repo, or docs, plans the story, and records your real product in action. Or give it a recording to edit. You get a finished video with voiceover and music, plus dubbing with lip-sync and translated captions. Free to start. Built on GPT-6.3 Astra.",
+        "votes": 319,
+        "ph_url": "https://www.producthunt.com/posts/wandeo",
+        "website": "https://www.producthunt.com/r/SYGNFWAGWY7OV5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Marketing",
+          "Artificial Intelligence",
+          "Video",
+          "OpenAI Day"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "aina-ring-2",
+        "name": "Aina Ring",
+        "tagline": "AI ring that knows what you need. Control apps, agents, Mac.",
+        "description": "Aina is an AI ring with a screen, built for Voice and Proactive AI. It anticipates what you need and brings the right actions to your finger. Flick to join a meeting, approve an agent’s request, book an Uber or control your Mac. Press and hold to talk to AI agents, take notes or make calls.",
+        "votes": 309,
+        "ph_url": "https://www.producthunt.com/posts/aina-ring-2",
+        "website": "https://www.producthunt.com/r/UVXJM4EJRDLTRY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Productivity",
+          "Wearables",
+          "Tech"
+        ],
+        "source": "Product Hunt"
+      }
+    ],
+    "hackernews": [
+      {
+        "id": "51000025",
+        "name": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+        "url": "https://mesmer.tools/free-tools/tts-generator",
+        "points": 203,
+        "comments": 42,
+        "hn_url": "https://news.ycombinator.com/item?id=51000025"
+      },
+      {
+        "id": "51001491",
+        "name": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+        "url": "https://github.com/day50-dev/unrefuse",
+        "points": 103,
+        "comments": 11,
+        "hn_url": "https://news.ycombinator.com/item?id=51001491"
+      },
+      {
+        "id": "51003559",
+        "name": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time",
+        "url": "",
+        "points": 22,
+        "comments": 7,
+        "hn_url": "https://news.ycombinator.com/item?id=51003559"
+      },
+      {
+        "id": "50994974",
+        "name": "Show HN: I trained a tiny 99 KB model to extract articles from messy HTML",
+        "url": "https://webxtract.taekim.dev/",
+        "points": 9,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50994974"
+      },
+      {
+        "id": "50993102",
+        "name": "Show HN: macOS WiFi connectivity sucks, I build an app to fix that",
+        "url": "https://github.com/samarkandiy/MacOS-WiFi-optimizer",
+        "points": 9,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50993102"
+      },
+      {
+        "id": "51003180",
+        "name": "Show HN: Keyvalstore – A simple HTTP based key-value store",
+        "url": "https://keyvalstore.com/",
+        "points": 7,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=51003180"
+      },
+      {
+        "id": "51002312",
+        "name": "Show HN: Spindle – A turntable wallpaper for macOS, written in Rust",
+        "url": "https://github.com/svviitzerland/spindle",
+        "points": 6,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=51002312"
+      },
+      {
+        "id": "50993488",
+        "name": "Show HN: Chmig – migrate Postgres without WAL access",
+        "url": "https://github.com/ClickHouse/chmig",
+        "points": 6,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50993488"
+      },
+      {
+        "id": "50994108",
+        "name": "Show HN: I got tired of GitHub Actions billing so I implemented GitLab's job API",
+        "url": "https://www.araelespinosa.dev/blog/gciwog-gitlab-ci-without-gitlab",
+        "points": 5,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50994108"
+      },
+      {
+        "id": "51001953",
+        "name": "Show HN: I checked 500 US brand websites for a way to reach a human",
+        "url": "https://github.com/inoion/Human-Reach-500",
+        "points": 5,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51001953"
+      },
+      {
+        "id": "50999939",
+        "name": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
+        "url": "https://ai-arena.dev",
+        "points": 5,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50999939"
+      },
+      {
+        "id": "50994158",
+        "name": "Show HN: A Herdr-inspired browser where everything is a customisable mod",
+        "url": "https://describebrowser.com/",
+        "points": 5,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50994158"
+      },
+      {
+        "id": "51001405",
+        "name": "Show HN: Wodenbase – A MySQL-compatible database built from scratch in Rust",
+        "url": "https://github.com/yzsind/wodenbase",
+        "points": 4,
+        "comments": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=51001405"
+      },
+      {
+        "id": "51004418",
+        "name": "Show HN: Smartest Chess Country – Fast no-login chess ranked by country",
+        "url": "https://smartestchesscountry.vercel.app/",
+        "points": 4,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51004418"
+      },
+      {
+        "id": "51002044",
+        "name": "Show HN: Looking back at 17 years of HN predictions",
+        "url": "https://eagleclaw0075.github.io/hn-oracle/",
+        "points": 4,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51002044"
+      }
+    ],
+    "betalist": [
+      {
+        "id": "/startups/frameyard",
+        "name": "Frameyard",
+        "description": "A maintained workspace for your notes, files, and tools",
+        "url": "https://betalist.com/startups/frameyard"
+      },
+      {
+        "id": "/startups/shpyrd",
+        "name": "Shpyrd",
+        "description": "Deploy projects with hosting, databases, backups, and access controls",
+        "url": "https://betalist.com/startups/shpyrd"
+      },
+      {
+        "id": "/startups/scrapeatlas",
+        "name": "ScrapeAtlas",
+        "description": "Data API for public social and marketplace data with MCP and CLI for AI",
+        "url": "https://betalist.com/startups/scrapeatlas"
+      },
+      {
+        "id": "/startups/night-air",
+        "name": "Night & Air",
+        "description": "TestFlight",
+        "url": "https://betalist.com/startups/night-air"
+      },
+      {
+        "id": "/startups/video2ppt",
+        "name": "Video2PPT",
+        "description": "Turn videos into editable PowerPoint decks with fast, private processing",
+        "url": "https://betalist.com/startups/video2ppt"
+      },
+      {
+        "id": "/startups/crowdlist",
+        "name": "CrowdList",
+        "description": "WhatsApp marketing for event promoters tracking tickets sold per message",
+        "url": "https://betalist.com/startups/crowdlist"
+      },
+      {
+        "id": "/startups/socialfaktory",
+        "name": "SocialFaktory",
+        "description": "Automates organic social media with AI posts, images, and videos on 8 hubs",
+        "url": "https://betalist.com/startups/socialfaktory"
+      },
+      {
+        "id": "/startups/lekhya",
+        "name": "Lekhya",
+        "description": "Track money privately on your phone with auto-recorded transactions",
+        "url": "https://betalist.com/startups/lekhya"
+      },
+      {
+        "id": "/startups/tenured",
+        "name": "Tenured",
+        "description": "Lets your AI agent find current specialist recommendations, with sources",
+        "url": "https://betalist.com/startups/tenured"
+      },
+      {
+        "id": "/startups/noonlaunch",
+        "name": "NoonLaunch",
+        "description": "Free weekly product launches with lasting exposure and SEO boost",
+        "url": "https://betalist.com/startups/noonlaunch"
+      }
+    ],
+    "indiehackers": [
+      {
+        "id": "https://www.indiehackers.com/post/i-made-my-pro-features-visible-but-locked-70-clicks-in-a-week-0-sales-wPgjDZqVLb72jhSXvIca",
+        "title": "Sharry: I made my Pro features visible but locked. ~70 clicks in a week, 0 sales",
+        "url": "https://www.indiehackers.com/post/i-made-my-pro-features-visible-but-locked-70-clicks-in-a-week-0-sales-wPgjDZqVLb72jhSXvIca",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/a-month-after-my-first-customer-left-4-sign-ups-0-paying-and-what-im-trying-now-PSBSfzkMwNtqpj089wIB",
+        "title": "A month after my first customer left: 4 sign-ups, 0 paying, and what I'm trying now",
+        "url": "https://www.indiehackers.com/post/a-month-after-my-first-customer-left-4-sign-ups-0-paying-and-what-im-trying-now-PSBSfzkMwNtqpj089wIB",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/my-dashboard-showed-41-free-audits-every-single-one-was-mine-Ykih3PDSY4jDIf8cdkZy",
+        "title": "My dashboard showed 41 free audits. Every single one was mine.",
+        "url": "https://www.indiehackers.com/post/my-dashboard-showed-41-free-audits-every-single-one-was-mine-Ykih3PDSY4jDIf8cdkZy",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/i-looked-for-buyers-for-40-products-this-week-what-separated-the-ones-where-i-found-someone-ipTWRXx6JbRjxzO2NDNu",
+        "title": "I looked for buyers for 40+ products this week. What separated the ones where I found someone",
+        "url": "https://www.indiehackers.com/post/i-looked-for-buyers-for-40-products-this-week-what-separated-the-ones-where-i-found-someone-ipTWRXx6JbRjxzO2NDNu",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/i-built-a-free-in-browser-tool-that-turns-argentine-bank-statements-into-excel-0u2QTBP4272MD2okzxNG",
+        "title": "I built a free in-browser tool that turns Argentine bank statements into Excel",
+        "url": "https://www.indiehackers.com/post/i-built-a-free-in-browser-tool-that-turns-argentine-bank-statements-into-excel-0u2QTBP4272MD2okzxNG",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/book-lovers-i-d-love-to-hear-your-thoughts-qiauSoxjWZk4FoFa7d5j",
+        "title": "Pocket Meridian: Book lovers, I’d love to hear your thoughts! 📚🌍",
+        "url": "https://www.indiehackers.com/post/book-lovers-i-d-love-to-hear-your-thoughts-qiauSoxjWZk4FoFa7d5j",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/why-we-kept-our-150-mb-sketchup-viewer-100-client-side-instead-of-routing-it-to-our-cloud-workers-fd3VMqgtI679JoSuPn1V",
+        "title": "SKP Kit: Why we kept our 150 MB SketchUp viewer 100% client-side instead of routing it to our cloud workers",
+        "url": "https://www.indiehackers.com/post/why-we-kept-our-150-mb-sketchup-viewer-100-client-side-instead-of-routing-it-to-our-cloud-workers-fd3VMqgtI679JoSuPn1V",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/a-developer-who-aimed-for-1k-in-mrr-this-year-just-added-ten-times-that-in-one-week-o4DZow5MtoPow8XgPzWA",
+        "title": "A developer who aimed for $1K in MRR this year just added ten times that in one week",
+        "url": "https://www.indiehackers.com/post/numbers/a-developer-who-aimed-for-1k-in-mrr-this-year-just-added-ten-times-that-in-one-week-o4DZow5MtoPow8XgPzWA",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/pricing/small-apps-in-japan-can-pay-apple-10-instead-of-15-if-they-build-their-own-checkout-UNR7X7OFEK8C6JMrIvNo",
+        "title": "Small apps in Japan can pay Apple 10% instead of 15%, if they build their own checkout",
+        "url": "https://www.indiehackers.com/post/pricing/small-apps-in-japan-can-pay-apple-10-instead-of-15-if-they-build-their-own-checkout-UNR7X7OFEK8C6JMrIvNo",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/news/the-no-claude-license-bars-anthropic-from-using-the-code-can-developers-still-use-claude-AnogJwLwyvqGNMCrUeT2",
+        "title": "The “NO CLAUDE” license bars Anthropic from using the code. Can developers still use Claude?",
+        "url": "https://www.indiehackers.com/post/news/the-no-claude-license-bars-anthropic-from-using-the-code-can-developers-still-use-claude-AnogJwLwyvqGNMCrUeT2",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/launches/a-free-christmas-hackathon-now-pays-22-000-to-the-most-profitable-new-product-and-anyone-can-still-enter-Hw5wN8GXyot8ZM7iqqOx",
+        "title": "A free Christmas hackathon now pays $22,000 to the most profitable new product, and anyone can still enter",
+        "url": "https://www.indiehackers.com/post/launches/a-free-christmas-hackathon-now-pays-22-000-to-the-most-profitable-new-product-and-anyone-can-still-enter-Hw5wN8GXyot8ZM7iqqOx",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/a-notion-rival-that-made-6-582-in-all-of-2023-just-passed-50-000-in-30-days-for-the-first-time-qpckVnyRFyiUVxFTp2hd",
+        "title": "A Notion rival that made $6,582 in all of 2023 just passed $50,000 in 30 days for the first time",
+        "url": "https://www.indiehackers.com/post/numbers/a-notion-rival-that-made-6-582-in-all-of-2023-just-passed-50-000-in-30-days-for-the-first-time-qpckVnyRFyiUVxFTp2hd",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/on-indie-hackers-159-owners-listed-business-finance-tools-this-week-up-from-a-recent-average-of-87-CtQJ8uKJM8Ys6sSN0MXD",
+        "title": "On Indie Hackers, 159 owners listed business finance tools this week, up from a recent average of 87",
+        "url": "https://www.indiehackers.com/post/numbers/on-indie-hackers-159-owners-listed-business-finance-tools-this-week-up-from-a-recent-average-of-87-CtQJ8uKJM8Ys6sSN0MXD",
+        "votes": "—"
+      }
+    ]
+  },
+  "stats": {
+    "producthunt": {
+      "raw": 10,
+      "new": 2
+    },
+    "hackernews": {
+      "raw": 15,
+      "new": 15
+    },
+    "betalist": {
+      "raw": 15,
+      "new": 10
+    },
+    "indiehackers": {
+      "raw": 15,
+      "new": 13
+    }
+  }
+}
