@@ -1,0 +1,279 @@
+{
+  "scan_time": "2026-12-24T13:17:56.273915+00:00",
+  "sources": {
+    "producthunt": [
+      {
+        "id": "claude-opus-5-6",
+        "name": "Claude Opus 5.6",
+        "tagline": "Anthropic's new model for coding, design and 3D builds",
+        "description": "Claude Opus 5.6 is a substantial improvement on Opus 5.5, with big gains in vision and spatial awareness. Anthropic says it is much better at building simulations and visualizations, front end web work, reading dense charts, producing 3D models and creating its own images and videos by writing code. It also tops the Artificial Analysis Intelligence Index with a score of 65 and is available at the same price as Opus 5.5.",
+        "votes": 289,
+        "ph_url": "https://www.producthunt.com/posts/claude-opus-5-6",
+        "website": "https://www.producthunt.com/r/DEMZLQUENFCALS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Design Tools",
+          "Developer Tools",
+          "Artificial Intelligence"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "playyy",
+        "name": "Playyy",
+        "tagline": "Create editable designs, decks & sites on one AI canvas",
+        "description": "Playyy is the go-to creative AI for every marketer: great design, no designer needed. Ask once and get posts, product images, slides, docs and sites that look designed and match as one set. Every design opens as real layers: change any word, photo or shape, or circle one part and say what to change, and the rest stays put. Paste your website and Playyy puts your logo, colors and fonts on every design. Drop in a PDF, Word, PowerPoint or Excel file and get a design you can edit and export.",
+        "votes": 283,
+        "ph_url": "https://www.producthunt.com/posts/playyy",
+        "website": "https://www.producthunt.com/r/RTGFKV2NXHDR4T?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Design Tools",
+          "Marketing",
+          "Artificial Intelligence"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "snap-by-brila",
+        "name": "Snap by Brila",
+        "tagline": "Build a website from a single video of your business",
+        "description": "Film your shop, studio or café on your phone and say what you do, your hours and how to reach you. OpenAI's GPT-6.3 Astra watches and listens, then builds a one-page site in your words. Shaky footage is fine: photos from the video are upscaled and retouched, with blur and noise removed and lines straightened. Change anything by saying it out loud. Your site goes live free on brila.ai: a fast static page that Google, ChatGPT and other AI search can crawl and index.",
+        "votes": 270,
+        "ph_url": "https://www.producthunt.com/posts/snap-by-brila",
+        "website": "https://www.producthunt.com/r/Y745ODASLN2FEI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Website Builder",
+          "Artificial Intelligence",
+          "No-Code",
+          "OpenAI Day"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "zizkadb-2",
+        "name": "ZizkaDB",
+        "tagline": "Open-source compliance database for AI agents",
+        "description": "ZizkaDB keeps tamper-evident records of every AI agent decision. Each event is cryptographically hash-chained, so auditors can verify nothing changed. Replay sessions, show the evidence behind each step, and support EU AI Act, DORA, and GDPR record-keeping, including erasure. Python and TypeScript SDKs. Open source and self-hosted, or managed cloud hosted in the EU. Built for banking, healthcare, and defense.",
+        "votes": 262,
+        "ph_url": "https://www.producthunt.com/posts/zizkadb-2",
+        "website": "https://www.producthunt.com/r/UN5GEBSJDW2TUE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Open Source",
+          "Developer Tools",
+          "Artificial Intelligence",
+          "GitHub"
+        ],
+        "source": "Product Hunt"
+      }
+    ],
+    "hackernews": [
+      {
+        "id": "51026332",
+        "name": "Show HN: Tracking HN sentiment on AI labs and their models",
+        "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+        "points": 458,
+        "comments": 213,
+        "hn_url": "https://news.ycombinator.com/item?id=51026332"
+      },
+      {
+        "id": "51022963",
+        "name": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+        "url": "https://github.com/erfanzar/inferrex",
+        "points": 323,
+        "comments": 98,
+        "hn_url": "https://news.ycombinator.com/item?id=51022963"
+      },
+      {
+        "id": "51035998",
+        "name": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+        "url": "https://mackgrenfell.com/berlin-wall",
+        "points": 52,
+        "comments": 30,
+        "hn_url": "https://news.ycombinator.com/item?id=51035998"
+      },
+      {
+        "id": "51023598",
+        "name": "Show HN: HN Wrapped 2026",
+        "url": "https://hn-wrapped.kadoa.com",
+        "points": 17,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51023598"
+      },
+      {
+        "id": "51026102",
+        "name": "Show HN: Ski simulator in the Swiss Alps (real geo data)",
+        "url": "https://games.appbrain.com/game/ski",
+        "points": 11,
+        "comments": 9,
+        "hn_url": "https://news.ycombinator.com/item?id=51026102"
+      },
+      {
+        "id": "51025861",
+        "name": "Show HN: I log AI outages, breaches, CVEs, capability, etc. from 170 sources",
+        "url": "https://singularityrecord.com",
+        "points": 9,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=51025861"
+      },
+      {
+        "id": "51034656",
+        "name": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+        "url": "https://wikimile.com/",
+        "points": 6,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=51034656"
+      },
+      {
+        "id": "51028540",
+        "name": "Show HN: Say Sans – see how English sounds",
+        "url": "https://adam.am/saysans/",
+        "points": 6,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=51028540"
+      },
+      {
+        "id": "51022740",
+        "name": "Show HN: Pinnacle OS – An OS for phones, written from scratch in Rust",
+        "url": "https://pinnacle-os.eu",
+        "points": 6,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51022740"
+      },
+      {
+        "id": "51030045",
+        "name": "Show HN: Google Custom Search is ending. Here is a free index you can build on",
+        "url": "https://prieco.net/cse",
+        "points": 5,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51030045"
+      },
+      {
+        "id": "51028034",
+        "name": "Show HN: Sin - Agentic music editor with musical theory support features",
+        "url": "https://sin-music.netlify.app/",
+        "points": 4,
+        "comments": 5,
+        "hn_url": "https://news.ycombinator.com/item?id=51028034"
+      },
+      {
+        "id": "51025235",
+        "name": "Show HN: Wavespace – A web-based music-making platform written by hand",
+        "url": "https://wavespace.mondobe.com/",
+        "points": 4,
+        "comments": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=51025235"
+      },
+      {
+        "id": "51024065",
+        "name": "Show HN: I vibe coded my dream calculator that I wish I had in uni",
+        "url": "https://antoinemopa.github.io/lunarsolve/",
+        "points": 4,
+        "comments": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=51024065"
+      },
+      {
+        "id": "51032534",
+        "name": "Show HN: AI agents paid wrong invoices, then told us the prices matched",
+        "url": "https://github.com/duelpointai/duelpoint-bench",
+        "points": 4,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=51032534"
+      },
+      {
+        "id": "51035908",
+        "name": "Show HN: Strom – A lightweight DAG execution engine for Kotlin coroutines",
+        "url": "https://github.com/strom-kt/strom",
+        "points": 4,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51035908"
+      }
+    ],
+    "betalist": [],
+    "indiehackers": [
+      {
+        "id": "https://www.indiehackers.com/post/a-month-after-launch-almost-nobody-keeps-using-my-app-heres-my-guess-at-why-qpJNdPcM9FXMwWu5eB6S",
+        "title": "A month after launch, almost nobody keeps using my app. Here's my guess at why",
+        "url": "https://www.indiehackers.com/post/a-month-after-launch-almost-nobody-keeps-using-my-app-heres-my-guess-at-why-qpJNdPcM9FXMwWu5eB6S",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/what-do-you-think-this-site-does-honest-5-second-first-impressions-wanted-RMa16EpjLpRrWk7nfLF0",
+        "title": "AgentShare: What do you think this site does? Honest 5-second first impressions wanted",
+        "url": "https://www.indiehackers.com/post/what-do-you-think-this-site-does-honest-5-second-first-impressions-wanted-RMa16EpjLpRrWk7nfLF0",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/we-closed-sign-ups-to-find-out-if-anyone-wants-our-product-3152CHf7LQbJw2IwvN9K",
+        "title": "Pocket Meridian: We closed sign-ups to find out if anyone wants our product",
+        "url": "https://www.indiehackers.com/post/we-closed-sign-ups-to-find-out-if-anyone-wants-our-product-3152CHf7LQbJw2IwvN9K",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/i-asked-where-your-first-10-customers-came-from-the-zeros-taught-me-the-most-US99uMvj9Px2lfVED1pu",
+        "title": "I asked where your first 10 customers came from. The zeros taught me the most",
+        "url": "https://www.indiehackers.com/post/i-asked-where-your-first-10-customers-came-from-the-zeros-taught-me-the-most-US99uMvj9Px2lfVED1pu",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/our-qr-codes-are-the-artwork-itself-where-did-your-first-10-paying-customers-come-from-ayEaPbqUS6ANhsx7bpfC",
+        "title": "AriaQR: Our QR codes are the artwork itself. Where did your first 10 paying customers come from?",
+        "url": "https://www.indiehackers.com/post/our-qr-codes-are-the-artwork-itself-where-did-your-first-10-paying-customers-come-from-ayEaPbqUS6ANhsx7bpfC",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/takes/ashton-kutcher-says-companies-will-tire-of-fixing-their-own-apps-one-founder-gave-the-job-to-ai-agents-Hmw6kbvoY2fPi4o9VdZT",
+        "title": "Ashton Kutcher says companies will tire of fixing their own apps. One founder gave the job to AI agents.",
+        "url": "https://www.indiehackers.com/post/takes/ashton-kutcher-says-companies-will-tire-of-fixing-their-own-apps-one-founder-gave-the-job-to-ai-agents-Hmw6kbvoY2fPi4o9VdZT",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/a-startup-ceo-paid-10-000-for-the-top-spot-on-a-leaderboard-built-in-three-hours-ErZ7HvDRlP3YZeJQqO9N",
+        "title": "A startup CEO paid $10,000 for the top spot on a leaderboard built in three hours",
+        "url": "https://www.indiehackers.com/post/numbers/a-startup-ceo-paid-10-000-for-the-top-spot-on-a-leaderboard-built-in-three-hours-ErZ7HvDRlP3YZeJQqO9N",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/jason-calacanis-dared-gumroads-founder-to-return-50x-a-50-000-check-came-back-as-6-3-million-GpwwUYmS90JSWJrNlB6V",
+        "title": "Jason Calacanis dared Gumroad's founder to return 50x. A $50,000 check came back as $6.3 million.",
+        "url": "https://www.indiehackers.com/post/numbers/jason-calacanis-dared-gumroads-founder-to-return-50x-a-50-000-check-came-back-as-6-3-million-GpwwUYmS90JSWJrNlB6V",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/news/starting-january-15-cloudflares-contract-says-it-owns-threat-data-drawn-from-your-traffic-iuXkl3ydcbsnX8MfRbFH",
+        "title": "Starting January 15, Cloudflare's contract says it owns threat data drawn from your traffic",
+        "url": "https://www.indiehackers.com/post/news/starting-january-15-cloudflares-contract-says-it-owns-threat-data-drawn-from-your-traffic-iuXkl3ydcbsnX8MfRbFH",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/news/pick-claude-opus-5-6-in-claude-code-and-an-older-claude-model-may-end-up-doing-the-work-sHJFotquAkqKYuk6LsId",
+        "title": "Pick Claude Opus 5.6 in Claude Code, and an older Claude model may end up doing the work",
+        "url": "https://www.indiehackers.com/post/news/pick-claude-opus-5-6-in-claude-code-and-an-older-claude-model-may-end-up-doing-the-work-sHJFotquAkqKYuk6LsId",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/trends/starter-story-s-pat-walls-would-now-rather-build-an-iphone-app-than-search-the-app-store-8wvaSuclXBIWqvvkT14W",
+        "title": "Starter Story’s Pat Walls would now rather build an iPhone app than search the App Store",
+        "url": "https://www.indiehackers.com/post/trends/starter-story-s-pat-walls-would-now-rather-build-an-iphone-app-than-search-the-app-store-8wvaSuclXBIWqvvkT14W",
+        "votes": "—"
+      }
+    ]
+  },
+  "stats": {
+    "producthunt": {
+      "raw": 10,
+      "new": 4
+    },
+    "hackernews": {
+      "raw": 15,
+      "new": 15
+    },
+    "betalist": {
+      "raw": 0,
+      "new": 0,
+      "error": "403 Client Error: Forbidden for url: https://betalist.com/"
+    },
+    "indiehackers": {
+      "raw": 15,
+      "new": 11
+    }
+  }
+}
