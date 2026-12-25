@@ -1,0 +1,360 @@
+{
+  "scan_time": "2026-12-25T13:06:07.323645+00:00",
+  "sources": {
+    "producthunt": [
+      {
+        "id": "recupra-3",
+        "name": "Recupra",
+        "tagline": "Win back the revenue your clinic loses to empty slots",
+        "description": "Recupra finds the visits a clinic loses to cancellations, no-shows and patients overdue for care, and wins them back. It calls and texts the right patients, books them into the EHR and shows the revenue each visit brings in, with no extra front-desk staff. Clinics pay only per booked visit. Try it at recupra.com/demo: take a call as the patient, see what your open slots are worth each month, then start with $100 in credit.",
+        "votes": 260,
+        "ph_url": "https://www.producthunt.com/posts/recupra-3",
+        "website": "https://www.producthunt.com/r/MRQQHJ7IXDMF2S?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "SaaS",
+          "Artificial Intelligence",
+          "Health"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "mistral-5",
+        "name": "Mistral 5",
+        "tagline": "Open-weight frontier models for agentic and coding workloads",
+        "description": "Mistral AI unveils the NemoChonks — Mistral 5 Nano and Flash — two ultra-efficient open models delivering frontier-class performance at a fraction of the size and cost. Developed with NVIDIA, these models excel in cyber defense, refuse malicious tasks at industry-leading rates, and offer unmatched value for AI workloads, with previews available today under a flexible open-weight license.",
+        "votes": 259,
+        "ph_url": "https://www.producthunt.com/posts/mistral-5",
+        "website": "https://www.producthunt.com/r/NH72Y3JJNMJAMS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Developer Tools",
+          "Artificial Intelligence"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "21st",
+        "name": "21st",
+        "tagline": "Teach your coding agent your design taste",
+        "description": "Save the apps, pages and components you like and say why. 21st keeps them as your project's Taste, and your coding agent reads it before it designs. Find references in real products, compare directions on a canvas, pin a comment and get the next version. Works with Claude Code, Codex and Cursor. Free to start.",
+        "votes": 258,
+        "ph_url": "https://www.producthunt.com/posts/21st",
+        "website": "https://www.producthunt.com/r/PIV2M27CX4LS5Y?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Design Tools",
+          "Developer Tools",
+          "Artificial Intelligence"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "take-take-take",
+        "name": "Take Take Take",
+        "tagline": "Play chess, improve your game, and share your journey",
+        "description": "Take Take Take is a platform for playing, learning and sharing chess. Play for free on web, iOS and Android, get game reviews, coach sessions and puzzles, and join a community of chess fans. Co-founded by Magnus Carlsen.",
+        "votes": 255,
+        "ph_url": "https://www.producthunt.com/posts/take-take-take",
+        "website": "https://www.producthunt.com/r/IJ44P6CTJC6QTX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Social Network",
+          "Strategy Games",
+          "Online Learning"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "polystatus-dev",
+        "name": "polystatus.dev",
+        "tagline": "A free status page for your site in seconds",
+        "description": "Enter your domain to get a free status page. We’ll find your services, match your brand, and check uptime. Claim your page to use your own domain.",
+        "votes": 230,
+        "ph_url": "https://www.producthunt.com/posts/polystatus-dev",
+        "website": "https://www.producthunt.com/r/VNQ5F6XRC6JZBW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "API",
+          "Developer Tools",
+          "Artificial Intelligence"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "raycast-agents-2",
+        "name": "Raycast Agents",
+        "tagline": "Run Claude Code and Codex in one Mac app",
+        "description": "Raycast Agents is a new Mac app for working with Claude Code and Codex. Turn a Linear issue into a pull request, build a dashboard from your data, or have an agent check your inbox every morning. Connect your tools and share what you build. It’s free for personal use with your existing Claude or ChatGPT subscription. Shared projects and threads are in early access.",
+        "votes": 223,
+        "ph_url": "https://www.producthunt.com/posts/raycast-agents-2",
+        "website": "https://www.producthunt.com/r/UKLUJOJJCUGNRZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Productivity",
+          "Developer Tools",
+          "Artificial Intelligence"
+        ],
+        "source": "Product Hunt"
+      }
+    ],
+    "hackernews": [
+      {
+        "id": "51037202",
+        "name": "Show HN: BUSE – Block Devices in Userspace",
+        "url": "https://github.com/guilt/buse",
+        "points": 81,
+        "comments": 37,
+        "hn_url": "https://news.ycombinator.com/item?id=51037202"
+      },
+      {
+        "id": "51048456",
+        "name": "Show HN: Open-source Pixel Art games harness",
+        "url": "https://pixelart.studio/",
+        "points": 21,
+        "comments": 12,
+        "hn_url": "https://news.ycombinator.com/item?id=51048456"
+      },
+      {
+        "id": "51039292",
+        "name": "Show HN: A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms",
+        "url": "https://github.com/anthod0/fast-prompt-guard",
+        "points": 15,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=51039292"
+      },
+      {
+        "id": "51041004",
+        "name": "Show HN: Kestrel.gg – Race to solve crosswords or solve co-op with friends",
+        "url": "https://kestrel.gg/",
+        "points": 8,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51041004"
+      },
+      {
+        "id": "51046862",
+        "name": "Show HN: Scat, Forever",
+        "url": "https://scat.greg.technology/",
+        "points": 6,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=51046862"
+      },
+      {
+        "id": "51041963",
+        "name": "Show HN: IGN featured our trailer [video]",
+        "url": "https://www.youtube.com/watch?v=HmhwPYU-k7U",
+        "points": 6,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51041963"
+      },
+      {
+        "id": "51037410",
+        "name": "Show HN: Make Your Own Keystrokes",
+        "url": "https://onekeystroke.com/sound-lab",
+        "points": 6,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51037410"
+      },
+      {
+        "id": "51039128",
+        "name": "Show HN: Oncebitten – helps agents learn from errors and corrections",
+        "url": "https://github.com/bcmyguest/oncebitten",
+        "points": 5,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=51039128"
+      },
+      {
+        "id": "51044922",
+        "name": "Show HN: PatchProof, an open-source tool for verifying regression tests",
+        "url": "https://github.com/JayadityaVetsa/PatchProof",
+        "points": 5,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=51044922"
+      },
+      {
+        "id": "51041941",
+        "name": "Show HN: A game where Santa punches elves and reindeer using Blood language",
+        "url": "https://santa-vs-everybody.vercel.app/",
+        "points": 5,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51041941"
+      },
+      {
+        "id": "51046897",
+        "name": "Show HN: Ru-re2 – RE2-compatible regex library for Rust, Python, C++",
+        "url": "https://github.com/curioswitch/ru-re2",
+        "points": 5,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51046897"
+      },
+      {
+        "id": "51040808",
+        "name": "Show HN: MacLock – a free, open-source timer to lock your Mac",
+        "url": "https://mor.llc/apps/maclock",
+        "points": 5,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51040808"
+      },
+      {
+        "id": "51039562",
+        "name": "Show HN: Most Obsidian second brains are just notebooks. I tried to fix mine",
+        "url": "https://github.com/A79-ai/ampup-memory-obsidian",
+        "points": 5,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51039562"
+      },
+      {
+        "id": "51043969",
+        "name": "Show HN: Subway-CLI A command line tool for the New York City Subway system",
+        "url": "https://github.com/ghaliomar/subway-cli",
+        "points": 4,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=51043969"
+      },
+      {
+        "id": "51048719",
+        "name": "Show HN: Carbon Mechanical Keyboard Sound",
+        "url": "https://onekeystroke.com/sounds/carbon",
+        "points": 4,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51048719"
+      }
+    ],
+    "betalist": [
+      {
+        "id": "/startups/squadmind",
+        "name": "Squadmind",
+        "description": "Football forecasts, line-ups, and player valuations scored publicly",
+        "url": "https://betalist.com/startups/squadmind"
+      },
+      {
+        "id": "/startups/geomaps",
+        "name": "GeoMaps",
+        "description": "See your spreadsheet or CRM records as pins on a map",
+        "url": "https://betalist.com/startups/geomaps"
+      },
+      {
+        "id": "/startups/wobblehaus",
+        "name": "wobblehaus",
+        "description": "Hosting with sign-in, sharing, and data for apps your AI agent builds",
+        "url": "https://betalist.com/startups/wobblehaus"
+      },
+      {
+        "id": "/startups/btcwire",
+        "name": "BTCWire",
+        "description": "Distribute crypto press releases across 150+ top blockchain outlets",
+        "url": "https://betalist.com/startups/btcwire"
+      },
+      {
+        "id": "/startups/trufay",
+        "name": "Trufay",
+        "description": "Onboard vendors and share proofs securely in one place",
+        "url": "https://betalist.com/startups/trufay"
+      },
+      {
+        "id": "/startups/capstacker",
+        "name": "Capstacker",
+        "description": "Hire execs and senior talent, pay based on results",
+        "url": "https://betalist.com/startups/capstacker"
+      },
+      {
+        "id": "/startups/alma",
+        "name": "Alma",
+        "description": "One library for everything you watch, read, play, and hear",
+        "url": "https://betalist.com/startups/alma"
+      },
+      {
+        "id": "/startups/nanofile",
+        "name": "nanofile",
+        "description": "Compress 36 file formats in your browser without uploading",
+        "url": "https://betalist.com/startups/nanofile"
+      }
+    ],
+    "indiehackers": [
+      {
+        "id": "https://www.indiehackers.com/post/can-you-trust-a-blue-item-nobody-has-checked-in-a-week-3jPV1JLYLI6eZREMeMZ1",
+        "title": "Can you trust a blue item nobody has checked in a week?",
+        "url": "https://www.indiehackers.com/post/can-you-trust-a-blue-item-nobody-has-checked-in-a-week-3jPV1JLYLI6eZREMeMZ1",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/adding-continue-with-google-without-silently-merging-accounts-vhs94ZG3PpB4h9gu8apV",
+        "title": "Adding \"Continue with Google\" without silently merging accounts",
+        "url": "https://www.indiehackers.com/post/adding-continue-with-google-without-silently-merging-accounts-vhs94ZG3PpB4h9gu8apV",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/1-week-after-launching-3-survey-answers-1-signup-and-nobody-wanted-a-monthly-plan-lPXreRuR1WwC464nyxNH",
+        "title": "1 week after launching: 3 survey answers, 1 signup, and nobody wanted a monthly plan",
+        "url": "https://www.indiehackers.com/post/1-week-after-launching-3-survey-answers-1-signup-and-nobody-wanted-a-monthly-plan-lPXreRuR1WwC464nyxNH",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/tear-our-pricing-apart-4-once-40-starter-150-business-cCwPT7dtLFdAQRm9IpRK",
+        "title": "AriaQR: Tear our pricing apart: $4 once, $40 Starter, $150 Business",
+        "url": "https://www.indiehackers.com/post/tear-our-pricing-apart-4-once-40-starter-150-business-cCwPT7dtLFdAQRm9IpRK",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/i-got-my-first-paying-user-and-i-have-no-idea-where-they-came-from-4zJBg2Whts9dxnBtDofL",
+        "title": "StoreLight: I got my first paying user and I have no idea where they came from",
+        "url": "https://www.indiehackers.com/post/i-got-my-first-paying-user-and-i-have-no-idea-where-they-came-from-4zJBg2Whts9dxnBtDofL",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/39-cold-emails-0-human-replies-and-sending-is-paused-X9iqyD1NeM3GmoNd7hZB",
+        "title": "39 cold emails, 0 human replies, and sending is paused",
+        "url": "https://www.indiehackers.com/post/39-cold-emails-0-human-replies-and-sending-is-paused-X9iqyD1NeM3GmoNd7hZB",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/news/why-seobots-founder-thinks-a-desktop-app-could-cost-49-a-month-instead-of-499-kESJdBDFbIdCYJNMlhGw",
+        "title": "Why SEObot's founder thinks a desktop app could cost $49 a month instead of $499",
+        "url": "https://www.indiehackers.com/post/news/why-seobots-founder-thinks-a-desktop-app-could-cost-49-a-month-instead-of-499-kESJdBDFbIdCYJNMlhGw",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/case-studies/ai-cut-a-3d-artists-rates-so-he-built-an-ai-app-and-taught-his-way-to-104k-a-month-KgjYn9986vc3BiSLq2gZ",
+        "title": "AI cut a 3D artist's rates, so he built an AI app and taught his way to $104K a month",
+        "url": "https://www.indiehackers.com/post/case-studies/ai-cut-a-3d-artists-rates-so-he-built-an-ai-app-and-taught-his-way-to-104k-a-month-KgjYn9986vc3BiSLq2gZ",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/pricing/reaching-openais-top-self-serve-api-tier-takes-500-a-founder-says-the-next-step-costs-20-000-a-year-8EF6dSSB2remT1A8MFgl",
+        "title": "Reaching OpenAI's top self-serve API tier takes $500. A founder says the next step costs $20,000 a year.",
+        "url": "https://www.indiehackers.com/post/pricing/reaching-openais-top-self-serve-api-tier-takes-500-a-founder-says-the-next-step-costs-20-000-a-year-8EF6dSSB2remT1A8MFgl",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/news/devins-maker-swapped-claude-for-gemini-in-random-sessions-and-users-got-more-done-tiW884aqVR8UmHwFAP4n",
+        "title": "Devin's maker swapped Claude for Gemini in random sessions, and users got more done",
+        "url": "https://www.indiehackers.com/post/news/devins-maker-swapped-claude-for-gemini-in-random-sessions-and-users-got-more-done-tiW884aqVR8UmHwFAP4n",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/google-ads-brought-an-ai-headshot-app-massive-profits-until-rivals-piled-in-DqDiS8e2D0NJEDFoA735",
+        "title": "Google Ads brought an AI headshot app 'massive profits' until rivals piled in",
+        "url": "https://www.indiehackers.com/post/numbers/google-ads-brought-an-ai-headshot-app-massive-profits-until-rivals-piled-in-DqDiS8e2D0NJEDFoA735",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/launches/your-ai-agent-can-pay-its-own-hosting-and-ai-model-bills-through-stripe-no-checkout-page-enSa7tkZaXzkmjTSdFJT",
+        "title": "Your AI agent can pay its own hosting and AI model bills through Stripe, no checkout page",
+        "url": "https://www.indiehackers.com/post/launches/your-ai-agent-can-pay-its-own-hosting-and-ai-model-bills-through-stripe-no-checkout-page-enSa7tkZaXzkmjTSdFJT",
+        "votes": "—"
+      }
+    ]
+  },
+  "stats": {
+    "producthunt": {
+      "raw": 10,
+      "new": 6
+    },
+    "hackernews": {
+      "raw": 15,
+      "new": 15
+    },
+    "betalist": {
+      "raw": 15,
+      "new": 8
+    },
+    "indiehackers": {
+      "raw": 15,
+      "new": 12
+    }
+  }
+}
