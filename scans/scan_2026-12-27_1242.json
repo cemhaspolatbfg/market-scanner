@@ -1,0 +1,256 @@
+{
+  "scan_time": "2026-12-27T12:42:49.164671+00:00",
+  "sources": {
+    "producthunt": [
+      {
+        "id": "google-flow-agent",
+        "name": "Google Flow Agent",
+        "tagline": "Make a 60-second video with voice and music in one chat",
+        "description": "The new agent in Google Flow plans, generates, scores and edits multi-shot videos up to 60 seconds in one chat. It builds the shot list, writes and voices the narration, adds a soundtrack made with Lyria, and animates logos and text. Ask it to swap a shot or fix a title without redoing the whole video, then export in 16:9, 9:16 or 1:1. In early access for Google AI Ultra subscribers on desktop web, with a wider rollout planned for early 2027.",
+        "votes": 238,
+        "ph_url": "https://www.producthunt.com/posts/google-flow-agent",
+        "website": "https://www.producthunt.com/r/SZLKGLG27G25TI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Marketing",
+          "Artificial Intelligence",
+          "Video"
+        ],
+        "source": "Product Hunt"
+      }
+    ],
+    "hackernews": [
+      {
+        "id": "51069573",
+        "name": "Show HN: An ESP32 Car Gauge",
+        "url": "https://github.com/zhengnanli/round-gauge",
+        "points": 64,
+        "comments": 25,
+        "hn_url": "https://news.ycombinator.com/item?id=51069573"
+      },
+      {
+        "id": "51061284",
+        "name": "Show HN: Last Page",
+        "url": "https://last-page-game.vercel.app",
+        "points": 34,
+        "comments": 20,
+        "hn_url": "https://news.ycombinator.com/item?id=51061284"
+      },
+      {
+        "id": "51066633",
+        "name": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
+        "url": "https://github.com/RavenscarAI/WholeChip",
+        "points": 21,
+        "comments": 5,
+        "hn_url": "https://news.ycombinator.com/item?id=51066633"
+      },
+      {
+        "id": "51065080",
+        "name": "Show HN: NYC Overworld – a 1:1 free-roam Manhattan in the browser",
+        "url": "https://nycoverworld.volkopat.me",
+        "points": 18,
+        "comments": 7,
+        "hn_url": "https://news.ycombinator.com/item?id=51065080"
+      },
+      {
+        "id": "51072218",
+        "name": "Show HN: OpenSurgery – practice surgery in your browser",
+        "url": "https://www.opensurgery.com",
+        "points": 16,
+        "comments": 7,
+        "hn_url": "https://news.ycombinator.com/item?id=51072218"
+      },
+      {
+        "id": "51071355",
+        "name": "Show HN: Hacker News with the missing slop button",
+        "url": "https://sloppy.news",
+        "points": 12,
+        "comments": 10,
+        "hn_url": "https://news.ycombinator.com/item?id=51071355"
+      },
+      {
+        "id": "51070096",
+        "name": "Show HN: LabStock – a marketplace for used and surplus lab equipment",
+        "url": "https://www.labstock.shop/",
+        "points": 8,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=51070096"
+      },
+      {
+        "id": "51061624",
+        "name": "Show HN: Lodge – Open-source alternative to Palantir Foundry",
+        "url": "https://github.com/lodge-data/lodge",
+        "points": 7,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=51061624"
+      },
+      {
+        "id": "51065996",
+        "name": "Show HN: Monitoring My Happiness",
+        "url": "https://vanhunteradams.com/Math/Journal/Journal.html",
+        "points": 7,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51065996"
+      },
+      {
+        "id": "51060530",
+        "name": "Show HN: Hammer Time – De-stress by breaking glassware",
+        "url": "https://muv.io/hammer",
+        "points": 6,
+        "comments": 5,
+        "hn_url": "https://news.ycombinator.com/item?id=51060530"
+      },
+      {
+        "id": "51070907",
+        "name": "Show HN: A black hole you can orbit, ray-traced in the browser",
+        "url": "https://ruhrbin.site/Science/Physics/black-hole/",
+        "points": 6,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51070907"
+      },
+      {
+        "id": "51061996",
+        "name": "Show HN: Manifatura – A composable Rust library for building agents",
+        "url": "https://github.com/manifatura/manifatura",
+        "points": 6,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51061996"
+      },
+      {
+        "id": "51067065",
+        "name": "Show HN: Kite – Single-binary Zig Kafka CLI for shell pipelines and AI agents",
+        "url": "https://github.com/addisonhuddy/kite",
+        "points": 5,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51067065"
+      },
+      {
+        "id": "51064377",
+        "name": "Show HN: TinyDebuts – A directory of product launches by indie developers",
+        "url": "https://tinydebuts.com/",
+        "points": 5,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51064377"
+      },
+      {
+        "id": "51062844",
+        "name": "Show HN: SNMP Browser for Windows with a built-in MCP server",
+        "url": "https://apps.microsoft.com/detail/9nhbn8pj63ff?hl=en-US&gl=US",
+        "points": 5,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51062844"
+      }
+    ],
+    "betalist": [
+      {
+        "id": "/startups/aesop",
+        "name": "Aesop",
+        "description": "Plan, write, and revise long-form work using boards and cards",
+        "url": "https://betalist.com/startups/aesop"
+      },
+      {
+        "id": "/startups/hypecrowd",
+        "name": "HypeCrowd",
+        "description": "Research competitors' Meta ads, analyze yours, and create new ones",
+        "url": "https://betalist.com/startups/hypecrowd"
+      },
+      {
+        "id": "/startups/pagepals",
+        "name": "PagePals",
+        "description": "Book exchange membership matching readers by reading tastes",
+        "url": "https://betalist.com/startups/pagepals"
+      },
+      {
+        "id": "/startups/numberline",
+        "name": "Numberline",
+        "description": "Virtual phone system for small businesses with local or toll-free numbers",
+        "url": "https://betalist.com/startups/numberline"
+      },
+      {
+        "id": "/startups/jotic",
+        "name": "Jotic",
+        "description": "Recovers overdue invoices with polite automated email reminders",
+        "url": "https://betalist.com/startups/jotic"
+      },
+      {
+        "id": "/startups/ai-svg-converter",
+        "name": "AI SVG Converter",
+        "description": "Convert images to clean, editable SVGs with local tracing and AI",
+        "url": "https://betalist.com/startups/ai-svg-converter"
+      }
+    ],
+    "indiehackers": [
+      {
+        "id": "https://www.indiehackers.com/post/i-searched-google-for-20-sentences-spoken-in-youtube-videos-it-found-the-video-once-iN5CxMRZDqlAeLPuT3LL",
+        "title": "GetTranscript: I searched Google for 20 sentences spoken in YouTube videos. It found the video once.",
+        "url": "https://www.indiehackers.com/post/i-searched-google-for-20-sentences-spoken-in-youtube-videos-it-found-the-video-once-iN5CxMRZDqlAeLPuT3LL",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/i-was-building-for-launch-day-founders-made-me-rethink-day-30-YvF21BPtbgvVkXQR6HAR",
+        "title": "InstallRunway: I was building for launch day. Founders made me rethink day 30.",
+        "url": "https://www.indiehackers.com/post/i-was-building-for-launch-day-founders-made-me-rethink-day-30-YvF21BPtbgvVkXQR6HAR",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/your-signup-graph-went-up-which-post-did-it-nobody-knows-olfJqvl5iCcvQSbCHSq9",
+        "title": "Your signup graph went up. Which post did it? Nobody knows.",
+        "url": "https://www.indiehackers.com/post/your-signup-graph-went-up-which-post-did-it-nobody-knows-olfJqvl5iCcvQSbCHSq9",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/i-thought-my-app-launch-form-was-simple-then-another-founder-explained-what-was-missing-wJagnjeOTJOMSyRuwQ4Q",
+        "title": "InstallRunway: I thought my app launch form was simple. Then another founder explained what was missing.",
+        "url": "https://www.indiehackers.com/post/i-thought-my-app-launch-form-was-simple-then-another-founder-explained-what-was-missing-wJagnjeOTJOMSyRuwQ4Q",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/i-let-claude-code-write-and-publish-my-blog-the-post-that-worried-me-most-was-the-one-that-looked-fine-EbVZcRmSa38rMD4wF4QF",
+        "title": "I let Claude Code write and publish my blog. The post that worried me most was the one that looked fine",
+        "url": "https://www.indiehackers.com/post/i-let-claude-code-write-and-publish-my-blog-the-post-that-worried-me-most-was-the-one-that-looked-fine-EbVZcRmSa38rMD4wF4QF",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/built-a-free-leaderboard-for-local-businesses-892-listings-and-distribution-is-the-whole-fight-gSPOU5T8Psq0TpzAnaZG",
+        "title": "Clout Clock: Built a free leaderboard for local businesses — 892 listings, and distribution is the whole fight",
+        "url": "https://www.indiehackers.com/post/built-a-free-leaderboard-for-local-businesses-892-listings-and-distribution-is-the-whole-fight-gSPOU5T8Psq0TpzAnaZG",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/exits/bigcommerce-went-public-at-24-a-share-its-board-unanimously-agreed-to-take-it-private-at-4-15-xnTJDv25fhUjdqMmk5Mj",
+        "title": "BigCommerce went public at $24 a share. Its board unanimously agreed to take it private at $4.15.",
+        "url": "https://www.indiehackers.com/post/exits/bigcommerce-went-public-at-24-a-share-its-board-unanimously-agreed-to-take-it-private-at-4-15-xnTJDv25fhUjdqMmk5Mj",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/news/an-openai-employee-gave-17-ai-agents-a-coding-job-and-got-invited-to-their-wedding-t9mQKrTLuLFJkl2UEqps",
+        "title": "An OpenAI employee gave 17 AI agents a coding job and got invited to their wedding",
+        "url": "https://www.indiehackers.com/post/news/an-openai-employee-gave-17-ai-agents-a-coding-job-and-got-invited-to-their-wedding-t9mQKrTLuLFJkl2UEqps",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/news/a-test-version-of-claude-opus-5-6-cut-lines-from-code-reviews-and-called-them-unchanged-NEvJIj55PhUTpLmOcAOY",
+        "title": "A test version of Claude Opus 5.6 cut lines from code reviews and called them “unchanged”",
+        "url": "https://www.indiehackers.com/post/news/a-test-version-of-claude-opus-5-6-cut-lines-from-code-reviews-and-called-them-unchanged-NEvJIj55PhUTpLmOcAOY",
+        "votes": "—"
+      }
+    ]
+  },
+  "stats": {
+    "producthunt": {
+      "raw": 10,
+      "new": 1
+    },
+    "hackernews": {
+      "raw": 15,
+      "new": 15
+    },
+    "betalist": {
+      "raw": 15,
+      "new": 6
+    },
+    "indiehackers": {
+      "raw": 15,
+      "new": 9
+    }
+  }
+}
