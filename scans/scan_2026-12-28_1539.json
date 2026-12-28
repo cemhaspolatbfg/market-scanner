@@ -1,0 +1,296 @@
+{
+  "scan_time": "2026-12-28T15:39:35.778969+00:00",
+  "sources": {
+    "producthunt": [
+      {
+        "id": "product-hunt-wrapped-2026",
+        "name": "Product Hunt Wrapped 2026",
+        "tagline": "Your year as a maker on Product Hunt, as a story",
+        "description": "A year-in-review story for makers: your launches, votes, ranks, and a Maker Persona at the end. The 2026 edition uses Sign in with Product Hunt instead of a pasted token, works on your phone, counts only the year you pick, and compares it with 2025. Also new: persona rarity, how your persona changed since last year, your niche and launch rhythm, compare with a friend, a 2026 maker leaderboard, and sharing to X, LinkedIn and Threads.",
+        "votes": 244,
+        "ph_url": "https://www.producthunt.com/posts/product-hunt-wrapped-2026",
+        "website": "https://www.producthunt.com/r/RBRLMPFY7NCUV7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Open Source",
+          "GitHub",
+          "Product Hunt",
+          "Data Visualization"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "second-brain-for-ai-4-2",
+        "name": "Second Brain for AI 4.2",
+        "tagline": "One open-source memory for Claude, ChatGPT and Cursor",
+        "description": "Second Brain gives Claude, ChatGPT, Cursor, and GitHub Copilot one shared memory. Free, open source, and it runs in your own Cloudflare account, not a third-party SaaS. New in 4.2: browse your memories inside the chat, plus undo for every change.",
+        "votes": 233,
+        "ph_url": "https://www.producthunt.com/posts/second-brain-for-ai-4-2",
+        "website": "https://www.producthunt.com/r/VWDY7NMFHU7SXK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Open Source",
+          "Developer Tools",
+          "Artificial Intelligence"
+        ],
+        "source": "Product Hunt"
+      }
+    ],
+    "hackernews": [
+      {
+        "id": "51081274",
+        "name": "Show HN: Multiplayer ADE for Teams Alignment",
+        "url": "https://chord.xerus.ai",
+        "points": 14,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=51081274"
+      },
+      {
+        "id": "51081184",
+        "name": "Show HN: Broland – Planetary simulation engine in the browser",
+        "url": "https://github.com/adamveld12/broland",
+        "points": 8,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=51081184"
+      },
+      {
+        "id": "51087979",
+        "name": "Show HN: Temp Transfer – Private File Sharing with AES-256-GCM Encryption",
+        "url": "https://temp-transfer.com/",
+        "points": 7,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51087979"
+      },
+      {
+        "id": "51086892",
+        "name": "Show HN: Vim.ttf, Vim in a font, because why not",
+        "url": "https://skorokithakis.github.io/vim.ttf/",
+        "points": 7,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51086892"
+      },
+      {
+        "id": "51080730",
+        "name": "Show HN: Obscreen, self-hosted digital signage in a single rust binary",
+        "url": "https://github.com/obscreen/obscreen",
+        "points": 6,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=51080730"
+      },
+      {
+        "id": "51077548",
+        "name": "Show HN:Turn your Claude Code and Codex logs into a 3D planet, in the browser",
+        "url": "https://onemilliontoken.com",
+        "points": 6,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51077548"
+      },
+      {
+        "id": "51077485",
+        "name": "Show HN: A font that styles Markdown as you type",
+        "url": "https://krzyzanowskim.com/notosans-markdown/",
+        "points": 6,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51077485"
+      },
+      {
+        "id": "51080338",
+        "name": "Show HN: Dory 2-4B 10k tok/s on RTX 5090",
+        "url": "https://ologan.com/blog/dory2-4b-blackwell-sleek/",
+        "points": 5,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51080338"
+      },
+      {
+        "id": "51079157",
+        "name": "Show HN: Console RDP Web – Your Linux desktop in a browser. Four words away",
+        "url": "https://alfanick.github.io/FreeRDP/Web/",
+        "points": 5,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51079157"
+      },
+      {
+        "id": "51076544",
+        "name": "Show HN: 2026 AI Wrapped – An interactive calendar of the year in AI",
+        "url": "https://wrapped2026.artfish.ai/",
+        "points": 5,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51076544"
+      },
+      {
+        "id": "51087381",
+        "name": "Show HN: A browser engine in JavaScript for Node.js, no Chromium, 41k WPT passes",
+        "url": "https://www.oasiswww.com",
+        "points": 4,
+        "comments": 5,
+        "hn_url": "https://news.ycombinator.com/item?id=51087381"
+      },
+      {
+        "id": "51079270",
+        "name": "Show HN: I made a tool to get better preview cards because I was sick of it",
+        "url": "https://shipcard.blendlines.com/",
+        "points": 4,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=51079270"
+      },
+      {
+        "id": "51078585",
+        "name": "Show HN: AgentRules and MCP Guard – Catch hidden Unicode and unpinned npx",
+        "url": "https://github.com/yannabadie/agentrules-mcp-guard",
+        "points": 4,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=51078585"
+      },
+      {
+        "id": "51076409",
+        "name": "Show HN: Rubiks cube on my portfolio site, synced between everyone with WebRTC",
+        "url": "https://a.rno.tt/",
+        "points": 4,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=51076409"
+      },
+      {
+        "id": "51085858",
+        "name": "Show HN: Compare countries' latitudes, longitudes, and sizes on many projections",
+        "url": "https://sameline.world/v/lat/italy,miami-us/globe.c-17487,38102,1428.a1",
+        "points": 4,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51085858"
+      }
+    ],
+    "betalist": [
+      {
+        "id": "/startups/dubmeet",
+        "name": "Dubmeet",
+        "description": "Speak your own language on video calls and hear others in yours",
+        "url": "https://betalist.com/startups/dubmeet"
+      },
+      {
+        "id": "/startups/cleverpage",
+        "name": "Cleverpage",
+        "description": "A CMS for web designers where AI builds the client websites",
+        "url": "https://betalist.com/startups/cleverpage"
+      },
+      {
+        "id": "/startups/latent",
+        "name": "Latent",
+        "description": "Search your Mac photo library with local AI",
+        "url": "https://betalist.com/startups/latent"
+      },
+      {
+        "id": "/startups/propxy",
+        "name": "Propxy",
+        "description": "Find and compare properties in Malaysia privately with AI",
+        "url": "https://betalist.com/startups/propxy"
+      },
+      {
+        "id": "/startups/karie-ai",
+        "name": "Karie AI",
+        "description": "AI agent for customer support that resolves tickets and recovers revenue",
+        "url": "https://betalist.com/startups/karie-ai"
+      },
+      {
+        "id": "/startups/anyrival",
+        "name": "AnyRival",
+        "description": "Analyze competitor traffic and growth with pay-as-you-go pricing",
+        "url": "https://betalist.com/startups/anyrival"
+      },
+      {
+        "id": "/startups/mysquad",
+        "name": "MySquad",
+        "description": "Run AI coding agents and local terminals in a private compute hub",
+        "url": "https://betalist.com/startups/mysquad"
+      },
+      {
+        "id": "/startups/gounhyped",
+        "name": "GoUnhyped",
+        "description": "Honest reviews of the courses and coaching influencers sell",
+        "url": "https://betalist.com/startups/gounhyped"
+      }
+    ],
+    "indiehackers": [
+      {
+        "id": "https://www.indiehackers.com/post/my-video-tool-signed-up-118-people-in-one-week-two-weeks-later-15-799Y15q5EBMeLRcFe75q",
+        "title": "My video tool signed up 118 people in one week. Two weeks later: 15.",
+        "url": "https://www.indiehackers.com/post/my-video-tool-signed-up-118-people-in-one-week-two-weeks-later-15-799Y15q5EBMeLRcFe75q",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/i-tried-to-launch-a-free-tool-everywhere-here-is-what-each-site-really-asks-DvjFzyj6YQiraDeNWS2V",
+        "title": "I tried to launch a free tool everywhere. Here is what each site really asks",
+        "url": "https://www.indiehackers.com/post/i-tried-to-launch-a-free-tool-everywhere-here-is-what-each-site-really-asks-DvjFzyj6YQiraDeNWS2V",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/4-500-video-views-56-page-visits-0-signups-where-is-my-funnel-broken-YGO6AUIWbneJEOrbNDC6",
+        "title": "4,500 video views, 56 page visits, 0 signups. Where is my funnel broken?",
+        "url": "https://www.indiehackers.com/post/4-500-video-views-56-page-visits-0-signups-where-is-my-funnel-broken-YGO6AUIWbneJEOrbNDC6",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/i-ran-my-ai-code-reviewer-on-8-more-real-prs-a-test-count-that-added-up-too-neatly-exposed-another-bug-8BfTGx53eIJsYD5QnUz7",
+        "title": "I ran my AI code reviewer on 8 more real PRs. A test count that added up too neatly exposed another bug.",
+        "url": "https://www.indiehackers.com/post/i-ran-my-ai-code-reviewer-on-8-more-real-prs-a-test-count-that-added-up-too-neatly-exposed-another-bug-8BfTGx53eIJsYD5QnUz7",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/which-part-of-supervising-your-coding-agents-would-you-hand-off-first-RNqcgvK3isQ1fW49Hvdm",
+        "title": "IssueFlow: Which part of supervising your coding agents would you hand off first?",
+        "url": "https://www.indiehackers.com/post/which-part-of-supervising-your-coding-agents-would-you-hand-off-first-RNqcgvK3isQ1fW49Hvdm",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/news/auditing-your-own-app-with-claude-can-now-take-a-face-scan-and-a-photo-id-Cc5EfOnM68jp6h0wT7Qi",
+        "title": "Auditing your own app with Claude can now take a face scan and a photo ID",
+        "url": "https://www.indiehackers.com/post/news/auditing-your-own-app-with-claude-can-now-take-a-face-scan-and-a-photo-id-Cc5EfOnM68jp6h0wT7Qi",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/408-a-month-is-enough-to-rank-in-the-top-25-of-earners-on-beehiiv-uTJYtKeoJtWNef0c0F9D",
+        "title": "$408 a month is enough to rank in the top 25% of earners on beehiiv",
+        "url": "https://www.indiehackers.com/post/numbers/408-a-month-is-enough-to-rank-in-the-top-25-of-earners-on-beehiiv-uTJYtKeoJtWNef0c0F9D",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/exits/a-bidder-got-kicked-out-of-character-ai-s-auction-then-it-offered-40-million-AWTdDyln6pwji9DV6FkC",
+        "title": "A bidder got kicked out of Character.AI’s auction. Then it offered $40 million.",
+        "url": "https://www.indiehackers.com/post/exits/a-bidder-got-kicked-out-of-character-ai-s-auction-then-it-offered-40-million-AWTdDyln6pwji9DV6FkC",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/case-studies/a-founder-offered-296-monthly-subscribers-two-months-free-to-pay-yearly-nobody-switched-DUJ3xVIy4pj5AleHwGqz",
+        "title": "A founder offered 296 monthly subscribers two months free to pay yearly. Nobody switched.",
+        "url": "https://www.indiehackers.com/post/case-studies/a-founder-offered-296-monthly-subscribers-two-months-free-to-pay-yearly-nobody-switched-DUJ3xVIy4pj5AleHwGqz",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/takes/pieter-levels-sees-a-future-where-an-app-s-first-user-is-also-its-last-OFnHz2cHP98OmWhtHa0h",
+        "title": "Pieter Levels sees a future where an app’s first user is also its last",
+        "url": "https://www.indiehackers.com/post/takes/pieter-levels-sees-a-future-where-an-app-s-first-user-is-also-its-last-OFnHz2cHP98OmWhtHa0h",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/case-studies/sparktoro-s-monthly-subscribers-typically-stay-45-days-almost-everyone-who-quits-says-the-job-s-done-qWEalWToWnQBO2gYkzCz",
+        "title": "SparkToro’s monthly subscribers typically stay 45 days. Almost everyone who quits says the job’s done.",
+        "url": "https://www.indiehackers.com/post/case-studies/sparktoro-s-monthly-subscribers-typically-stay-45-days-almost-everyone-who-quits-says-the-job-s-done-qWEalWToWnQBO2gYkzCz",
+        "votes": "—"
+      }
+    ]
+  },
+  "stats": {
+    "producthunt": {
+      "raw": 10,
+      "new": 2
+    },
+    "hackernews": {
+      "raw": 15,
+      "new": 15
+    },
+    "betalist": {
+      "raw": 15,
+      "new": 8
+    },
+    "indiehackers": {
+      "raw": 15,
+      "new": 11
+    }
+  }
+}
