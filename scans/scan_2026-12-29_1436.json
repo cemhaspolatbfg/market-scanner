@@ -1,0 +1,312 @@
+{
+  "scan_time": "2026-12-29T14:36:08.997749+00:00",
+  "sources": {
+    "producthunt": [
+      {
+        "id": "ai-engineering-from-scratch",
+        "name": "AI Engineering from Scratch",
+        "tagline": "From neural nets to production AI in 542 free lessons",
+        "description": "Build a neural network in Python before you touch PyTorch. Then write a tokenizer, train a small GPT and build a coding agent that edits files and runs tests. The curriculum is free and open source, with 79 projects and six books. Run 452 lessons in your browser without signing up.",
+        "votes": 250,
+        "ph_url": "https://www.producthunt.com/posts/ai-engineering-from-scratch",
+        "website": "https://www.producthunt.com/r/5GQDS7FAUM3QKJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Open Source",
+          "Education",
+          "Artificial Intelligence",
+          "GitHub"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "t3-code-v0-1-18",
+        "name": "T3 Code v0.1.18",
+        "tagline": "Run all your coding agents from one open source app",
+        "description": "T3 Code runs Claude Code, Codex, OpenCode, Grok Build and more from one app, using the subscriptions you already have. Start a thread at your desk and approve the next step from your phone. New in v0.1.18: built-in GitHub Copilot, T3 Code Wrapped 2026, /secret for masked keys, and a tray mode for Windows and Linux (beta). Free and MIT licensed.",
+        "votes": 236,
+        "ph_url": "https://www.producthunt.com/posts/t3-code-v0-1-18",
+        "website": "https://www.producthunt.com/r/BW6VSP3I3T7YZP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Open Source",
+          "Developer Tools",
+          "Artificial Intelligence",
+          "GitHub"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "conjuro-3",
+        "name": "Conjuro",
+        "tagline": "Client calls to tasks to invoices, nothing goes unbilled",
+        "description": "Conjuro records client calls, turns each promise into a task with an owner, tracks the time and adds approved hours to the invoice. Bring your own AI: Claude or Codex can work inside through MCP, and you approve every change.",
+        "votes": 225,
+        "ph_url": "https://www.producthunt.com/posts/conjuro-3",
+        "website": "https://www.producthunt.com/r/YGVPGCM4JXWMCF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Task Management",
+          "Freelance",
+          "Artificial Intelligence"
+        ],
+        "source": "Product Hunt"
+      }
+    ],
+    "hackernews": [
+      {
+        "id": "51094636",
+        "name": "Show HN: Stem Fission, a new music source separation model",
+        "url": "https://github.com/facebookresearch/stem-fission",
+        "points": 135,
+        "comments": 36,
+        "hn_url": "https://news.ycombinator.com/item?id=51094636"
+      },
+      {
+        "id": "51093827",
+        "name": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
+        "url": "https://yacht-simulator.up.railway.app",
+        "points": 75,
+        "comments": 17,
+        "hn_url": "https://news.ycombinator.com/item?id=51093827"
+      },
+      {
+        "id": "51093831",
+        "name": "Show HN: Kalino – A 10 MB open-source alternative to OpenAI Skydive",
+        "url": "https://github.com/anycua/kalino",
+        "points": 22,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=51093831"
+      },
+      {
+        "id": "51102981",
+        "name": "Show HN: CeDesk– MIT-licensed, self-hosted alternative to Freshdesk and Intercom",
+        "url": "https://github.com/Cevanos/CeDesk",
+        "points": 12,
+        "comments": 25,
+        "hn_url": "https://news.ycombinator.com/item?id=51102981"
+      },
+      {
+        "id": "51095001",
+        "name": "Show HN: Domegle – A decentralized, open-source Omegle alternative",
+        "url": "",
+        "points": 12,
+        "comments": 11,
+        "hn_url": "https://news.ycombinator.com/item?id=51095001"
+      },
+      {
+        "id": "51096951",
+        "name": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+        "url": "https://omalled.com/projects/apps/uncraq/",
+        "points": 12,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=51096951"
+      },
+      {
+        "id": "51099219",
+        "name": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+        "url": "https://melb.now/",
+        "points": 11,
+        "comments": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=51099219"
+      },
+      {
+        "id": "51098368",
+        "name": "Show HN: Chorus Review – multimodal review to solve the code review bottleneck",
+        "url": "https://buildwithchorus.com/review",
+        "points": 10,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51098368"
+      },
+      {
+        "id": "51094059",
+        "name": "Show HN: Conway's Game of Life as a small village",
+        "url": "https://maratmingazov.github.io/conway-village/",
+        "points": 9,
+        "comments": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=51094059"
+      },
+      {
+        "id": "51099731",
+        "name": "Show HN: Open Marketing Agency – Autonomous SEO, Social, UGC, Launches on Hermes",
+        "url": "https://github.com/useoma/openmarketing.agency",
+        "points": 8,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51099731"
+      },
+      {
+        "id": "51102408",
+        "name": "Show HN: Running Qwen4-35B-A3B without quantization on a 4GB laptop GPU",
+        "url": "https://github.com/AmaLS367/AmaFloat",
+        "points": 5,
+        "comments": 5,
+        "hn_url": "https://news.ycombinator.com/item?id=51102408"
+      },
+      {
+        "id": "51103590",
+        "name": "Show HN: The BeanDex – Pour-over brew log with anonymized grind size recs",
+        "url": "https://beandex.net/",
+        "points": 5,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=51103590"
+      },
+      {
+        "id": "51102057",
+        "name": "Show HN: Night Photography Planner",
+        "url": "https://starposure.com/",
+        "points": 5,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51102057"
+      },
+      {
+        "id": "51099929",
+        "name": "Show HN: Job-outreach: agent skill that checks if a remote job is open to you",
+        "url": "https://github.com/Sanoy24/job-outreach-skill",
+        "points": 5,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51099929"
+      },
+      {
+        "id": "51095463",
+        "name": "Show HN: Callgeist – move your Artifacts out of Claude",
+        "url": "https://www.callgeist.com/",
+        "points": 5,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51095463"
+      }
+    ],
+    "betalist": [
+      {
+        "id": "/startups/holdsync",
+        "name": "HoldSync",
+        "description": "Prevent double-booking across work and family calendars, privately",
+        "url": "https://betalist.com/startups/holdsync"
+      },
+      {
+        "id": "/startups/filesokay",
+        "name": "FilesOkay",
+        "description": "Free online file tools and a cloud workspace for large files",
+        "url": "https://betalist.com/startups/filesokay"
+      },
+      {
+        "id": "/startups/handshakr",
+        "name": "Handshakr",
+        "description": "Your business's facts and evidence in a form AI buying agents can check",
+        "url": "https://betalist.com/startups/handshakr"
+      },
+      {
+        "id": "/startups/superfunnel",
+        "name": "SuperFunnel",
+        "description": "AI agent that builds, personalizes, and A/B tests pages behind your ads",
+        "url": "https://betalist.com/startups/superfunnel"
+      },
+      {
+        "id": "/startups/speakup",
+        "name": "SpeakUp",
+        "description": "Find and book speakers, podcast guests, and experts with AI",
+        "url": "https://betalist.com/startups/speakup"
+      },
+      {
+        "id": "/startups/pickleball-aces",
+        "name": "Pickleball Aces",
+        "description": "Learn pickleball, play singles or doubles, and climb weekly leaderboards",
+        "url": "https://betalist.com/startups/pickleball-aces"
+      },
+      {
+        "id": "/startups/7daystyle",
+        "name": "7DayStyle",
+        "description": "Generate complete outfit looks from your photo with AI",
+        "url": "https://betalist.com/startups/7daystyle"
+      },
+      {
+        "id": "/startups/attrikit",
+        "name": "AttriKit",
+        "description": "Track which mobile campaigns generate subscription revenue",
+        "url": "https://betalist.com/startups/attrikit"
+      }
+    ],
+    "indiehackers": [
+      {
+        "id": "https://www.indiehackers.com/post/starting-my-first-business-at-41-i-have-no-clue-what-im-doing-1GHwvXhfjjLsplhDOshm",
+        "title": "Grain of Salt: Starting my first business at 41. I have no clue what I'm doing",
+        "url": "https://www.indiehackers.com/post/starting-my-first-business-at-41-i-have-no-clue-what-im-doing-1GHwvXhfjjLsplhDOshm",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/i-launched-a-mac-app-on-december-16-and-i-still-have-zero-sales-y3IgQlx0Zba0xHyvXogl",
+        "title": "I launched a Mac app on December 16 and I still have zero sales",
+        "url": "https://www.indiehackers.com/post/i-launched-a-mac-app-on-december-16-and-i-still-have-zero-sales-y3IgQlx0Zba0xHyvXogl",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/nobody-was-complaining-about-the-problem-so-i-searched-for-the-date-instead-Lhk3epP5n2Y6ecHiSaEx",
+        "title": "Nobody was complaining about the problem. So I searched for the date instead",
+        "url": "https://www.indiehackers.com/post/nobody-was-complaining-about-the-problem-so-i-searched-for-the-date-instead-Lhk3epP5n2Y6ecHiSaEx",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/im-not-a-developer-i-built-a-social-media-scheduler-with-ai-and-the-approvals-took-longer-than-the-code-U1jg0tIqDu4Hd77Ci3xM",
+        "title": "I'm not a developer. I built a social media scheduler with AI – and the approvals took longer than the code",
+        "url": "https://www.indiehackers.com/post/im-not-a-developer-i-built-a-social-media-scheduler-with-ai-and-the-approvals-took-longer-than-the-code-U1jg0tIqDu4Hd77Ci3xM",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/my-google-impressions-went-from-about-400-a-day-to-under-10-here-are-the-numbers-LEcm0wiU1FpeyBNwRh3H",
+        "title": "My Google impressions went from about 400 a day to under 10. Here are the numbers.",
+        "url": "https://www.indiehackers.com/post/my-google-impressions-went-from-about-400-a-day-to-under-10-here-are-the-numbers-LEcm0wiU1FpeyBNwRh3H",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/a-solo-agent-handled-58-1m-in-home-sales-this-year-he-says-he-markets-himself-only-on-x-otLqJoblcFG4CCfwcJzU",
+        "title": "A solo agent handled $58.1M in home sales this year. He says he markets himself only on X.",
+        "url": "https://www.indiehackers.com/post/numbers/a-solo-agent-handled-58-1m-in-home-sales-this-year-he-says-he-markets-himself-only-on-x-otLqJoblcFG4CCfwcJzU",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/takes/a-cancel-claude-site-hit-1-on-hacker-news-with-guides-to-export-your-chats-and-move-elsewhere-Mh17E4thVsMl3ygsrldj",
+        "title": "A “cancel Claude” site hit #1 on Hacker News with guides to export your chats and move elsewhere",
+        "url": "https://www.indiehackers.com/post/takes/a-cancel-claude-site-hit-1-on-hacker-news-with-guides-to-export-your-chats-and-move-elsewhere-Mh17E4thVsMl3ygsrldj",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/about-20-people-now-run-evernote-an-app-bringing-in-more-than-100-million-a-year-zrpwyPbXVfFvYUhOoeiY",
+        "title": "About 20 people now run Evernote, an app bringing in more than $100 million a year",
+        "url": "https://www.indiehackers.com/post/numbers/about-20-people-now-run-evernote-an-app-bringing-in-more-than-100-million-a-year-zrpwyPbXVfFvYUhOoeiY",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/news/apple-set-a-coding-app-a-december-30-deadline-the-fix-it-sent-in-45-minutes-still-isnt-reviewed-L9MFvAR66CyATamKrfX9",
+        "title": "Apple set a coding app a December 30 deadline. The fix it sent in 45 minutes still isn't reviewed.",
+        "url": "https://www.indiehackers.com/post/news/apple-set-a-coding-app-a-december-30-deadline-the-fix-it-sent-in-45-minutes-still-isnt-reviewed-L9MFvAR66CyATamKrfX9",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/news/claude-desktop-could-quietly-check-pcs-for-virtual-machines-and-open-ports-anthropic-says-it-was-a-test-zYC2zBndPOsufNLNJ6MT",
+        "title": "Claude Desktop could quietly check PCs for virtual machines and open ports. Anthropic says it was a test.",
+        "url": "https://www.indiehackers.com/post/news/claude-desktop-could-quietly-check-pcs-for-virtual-machines-and-open-ports-anthropic-says-it-was-a-test-zYC2zBndPOsufNLNJ6MT",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/news/andrew-wilkinson-heard-three-hundred-and-thought-he-could-borrow-millions-his-banker-meant-thousands-rQdstl8zAREVik7lubRj",
+        "title": "Andrew Wilkinson heard “three hundred” and thought he could borrow millions. His banker meant thousands.",
+        "url": "https://www.indiehackers.com/post/news/andrew-wilkinson-heard-three-hundred-and-thought-he-could-borrow-millions-his-banker-meant-thousands-rQdstl8zAREVik7lubRj",
+        "votes": "—"
+      }
+    ]
+  },
+  "stats": {
+    "producthunt": {
+      "raw": 10,
+      "new": 3
+    },
+    "hackernews": {
+      "raw": 15,
+      "new": 15
+    },
+    "betalist": {
+      "raw": 15,
+      "new": 8
+    },
+    "indiehackers": {
+      "raw": 15,
+      "new": 11
+    }
+  }
+}
