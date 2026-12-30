@@ -1,0 +1,270 @@
+{
+  "scan_time": "2026-12-30T13:42:57.803906+00:00",
+  "sources": {
+    "producthunt": [
+      {
+        "id": "claude-saved-logins-2",
+        "name": "Claude Saved Logins",
+        "tagline": "Let Claude sign in to websites and keep working for you",
+        "description": "Claude can use saved website logins to sign in and continue browser tasks, including scheduled ones. Approve sign-ins with a passkey or allow automatic access for selected sites. Rolling out in beta for US Pro, Max and Ultra users on web, Mac and iOS.",
+        "votes": 284,
+        "ph_url": "https://www.producthunt.com/posts/claude-saved-logins-2",
+        "website": "https://www.producthunt.com/r/IEGVHC2KGFNX4R?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Artificial Intelligence"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "bun-1-5",
+        "name": "Bun 1.5",
+        "tagline": "Compile TypeScript and JavaScript to native executables",
+        "description": "Bun 1.5 compiles TypeScript and JavaScript to machine code ahead of time, npm packages included. Bun reports that Claude Code uses 40% less memory and CPU since it switched to the new compiler. A type checker, a linter and a formatter are now built in, and bun test runs files written for Vitest. Free, open source and MIT licensed.",
+        "votes": 222,
+        "ph_url": "https://www.producthunt.com/posts/bun-1-5",
+        "website": "https://www.producthunt.com/r/Z4FEIDLOGHYLUO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Open Source",
+          "Software Engineering",
+          "Developer Tools",
+          "GitHub"
+        ],
+        "source": "Product Hunt"
+      }
+    ],
+    "hackernews": [
+      {
+        "id": "51104266",
+        "name": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+        "url": "https://kantiai.com/",
+        "points": 237,
+        "comments": 80,
+        "hn_url": "https://news.ycombinator.com/item?id=51104266"
+      },
+      {
+        "id": "51104864",
+        "name": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+        "url": "https://john-leitch.github.io/win31.html",
+        "points": 220,
+        "comments": 101,
+        "hn_url": "https://news.ycombinator.com/item?id=51104864"
+      },
+      {
+        "id": "51117176",
+        "name": "Show HN: Websites that closed for the holidays for security reasons",
+        "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+        "points": 111,
+        "comments": 73,
+        "hn_url": "https://news.ycombinator.com/item?id=51117176"
+      },
+      {
+        "id": "51103957",
+        "name": "Show HN: A word folding puzzle featuring a daily fox cartoon",
+        "url": "https://foxmot.com/",
+        "points": 17,
+        "comments": 7,
+        "hn_url": "https://news.ycombinator.com/item?id=51103957"
+      },
+      {
+        "id": "51113247",
+        "name": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
+        "url": "https://github.com/Kaiyao-Ge/vg-api",
+        "points": 15,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51113247"
+      },
+      {
+        "id": "51111203",
+        "name": "Show HN: Live California utility outage scoreboard and 24h storm replay",
+        "url": "https://utilityscoreboard.com/",
+        "points": 10,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=51111203"
+      },
+      {
+        "id": "51115721",
+        "name": "Show HN:Immortal Chess",
+        "url": "https://trexgamestudio.com/games/immortal-rex-chess",
+        "points": 10,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51115721"
+      },
+      {
+        "id": "51108021",
+        "name": "Show HN: 3D Ocean Atlas",
+        "url": "https://atlasoceani.com/",
+        "points": 9,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51108021"
+      },
+      {
+        "id": "51109091",
+        "name": "Show HN: Proofsheet – open-source agentic video editing",
+        "url": "https://proofsheet.cc/",
+        "points": 7,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51109091"
+      },
+      {
+        "id": "51108687",
+        "name": "Show HN: Map of the Observable Math Universe",
+        "url": "https://mathy.game/math-map",
+        "points": 6,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51108687"
+      },
+      {
+        "id": "51107279",
+        "name": "Show HN: Tilted Pint, a browser tribute to 1983's arcade game Ice Cold Beer",
+        "url": "https://tiltedpint.com/",
+        "points": 6,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51107279"
+      },
+      {
+        "id": "51104627",
+        "name": "Show HN: Browsernetes: k3s in WebAssembly, one Linux node per browser tab",
+        "url": "https://github.com/michidk/browsernetes",
+        "points": 6,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51104627"
+      },
+      {
+        "id": "51108949",
+        "name": "Show HN: Self-hosted archive for all your AI chats, instantly searchable",
+        "url": "https://github.com/ameesme/fiche",
+        "points": 5,
+        "comments": 5,
+        "hn_url": "https://news.ycombinator.com/item?id=51108949"
+      },
+      {
+        "id": "51111258",
+        "name": "Show HN: Dined – A restaurant journal built from your iPhone photos",
+        "url": "https://trydined.com/",
+        "points": 5,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=51111258"
+      },
+      {
+        "id": "51108537",
+        "name": "Show HN: A free evolution game in the browser, the game I loved and I wanted",
+        "url": "https://helike.io/",
+        "points": 5,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=51108537"
+      }
+    ],
+    "betalist": [
+      {
+        "id": "/startups/diamondoctopus",
+        "name": "Lava",
+        "description": "A calm writing app that keeps distractions away so you stay in flow",
+        "url": "https://betalist.com/startups/diamondoctopus"
+      },
+      {
+        "id": "/startups/billcue",
+        "name": "BillCue",
+        "description": "Finds recurring charges and flags those that quietly renewed higher",
+        "url": "https://betalist.com/startups/billcue"
+      },
+      {
+        "id": "/startups/nanobanana3-com",
+        "name": "NanoBanana3.com",
+        "description": "Generate and edit 1K images free in your browser",
+        "url": "https://betalist.com/startups/nanobanana3-com"
+      },
+      {
+        "id": "/startups/idiary",
+        "name": "iDiary",
+        "description": "A free, private AI diary for writing alone or with family and friends",
+        "url": "https://betalist.com/startups/idiary"
+      },
+      {
+        "id": "/startups/trita",
+        "name": "Trita",
+        "description": "Helps businesses understand their operations and decide next steps",
+        "url": "https://betalist.com/startups/trita"
+      },
+      {
+        "id": "/startups/suggestapi",
+        "name": "SuggestAPI",
+        "description": "Turn messy requests into structured queries your search understands",
+        "url": "https://betalist.com/startups/suggestapi"
+      },
+      {
+        "id": "/startups/college-essay-grader",
+        "name": "College Essay Grader",
+        "description": "AI college essay grader providing detailed feedback",
+        "url": "https://betalist.com/startups/college-essay-grader"
+      }
+    ],
+    "indiehackers": [
+      {
+        "id": "https://www.indiehackers.com/post/every-budgeting-app-i-tried-felt-like-a-second-job-so-i-built-my-own-yBarC8ltPYOW93OiOkN0",
+        "title": "Every budgeting app I tried felt like a second job. So I built my own.",
+        "url": "https://www.indiehackers.com/post/every-budgeting-app-i-tried-felt-like-a-second-job-so-i-built-my-own-yBarC8ltPYOW93OiOkN0",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/what-three-weeks-of-daily-posting-on-brand-new-social-accounts-got-our-app-x0iCdvREAoW6IgtHtoMz",
+        "title": "What three weeks of daily posting on brand new social accounts got our app",
+        "url": "https://www.indiehackers.com/post/what-three-weeks-of-daily-posting-on-brand-new-social-accounts-got-our-app-x0iCdvREAoW6IgtHtoMz",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/12-of-the-46-names-my-tool-suggested-got-registered-i-still-have-zero-paying-customers-LfjdhYZkq5KoY9W65Nho",
+        "title": "12 of the 46 names my tool suggested got registered. I still have zero paying customers.",
+        "url": "https://www.indiehackers.com/post/12-of-the-46-names-my-tool-suggested-got-registered-i-still-have-zero-paying-customers-LfjdhYZkq5KoY9W65Nho",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/my-google-traffic-dropped-59-and-sales-fell-from-100-monthly-to-almost-zero-EPIlqBYrIvKo0SamrpiL",
+        "title": "FinancialAha: My Google traffic dropped 59% and sales fell from 100 monthly to almost zero.",
+        "url": "https://www.indiehackers.com/post/my-google-traffic-dropped-59-and-sales-fell-from-100-monthly-to-almost-zero-EPIlqBYrIvKo0SamrpiL",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/john-rush-lost-money-on-devhunt-for-three-years-it-just-brought-in-13-711-in-30-days-6VYRzRHRU9434Pn5TAJp",
+        "title": "John Rush lost money on DevHunt for three years. It just brought in $13,711 in 30 days.",
+        "url": "https://www.indiehackers.com/post/numbers/john-rush-lost-money-on-devhunt-for-three-years-it-just-brought-in-13-711-in-30-days-6VYRzRHRU9434Pn5TAJp",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/takes/jon-yongfook-says-showing-off-your-app-before-its-ready-could-help-a-copycat-beat-you-to-market-hvuxxMqOpSEzCGPYCQnj",
+        "title": "Jon Yongfook says showing off your app before it's ready could help a copycat beat you to market",
+        "url": "https://www.indiehackers.com/post/takes/jon-yongfook-says-showing-off-your-app-before-its-ready-could-help-a-copycat-beat-you-to-market-hvuxxMqOpSEzCGPYCQnj",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/case-studies/sitegpt-made-nearly-60k-letting-agencies-sell-its-chatbots-as-their-own-7wSpb7GBELdNSGTLRPGw",
+        "title": "SiteGPT made nearly $60K letting agencies sell its chatbots as their own",
+        "url": "https://www.indiehackers.com/post/case-studies/sitegpt-made-nearly-60k-letting-agencies-sell-its-chatbots-as-their-own-7wSpb7GBELdNSGTLRPGw",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/indie-revenue-fell-2-this-week-five-big-products-lost-more-than-the-entire-drop-RDYn5AUkn6tKHL3oUHZN",
+        "title": "Indie revenue fell 2% this week. Five big products lost more than the entire drop.",
+        "url": "https://www.indiehackers.com/post/numbers/indie-revenue-fell-2-this-week-five-big-products-lost-more-than-the-entire-drop-RDYn5AUkn6tKHL3oUHZN",
+        "votes": "—"
+      }
+    ]
+  },
+  "stats": {
+    "producthunt": {
+      "raw": 10,
+      "new": 2
+    },
+    "hackernews": {
+      "raw": 15,
+      "new": 15
+    },
+    "betalist": {
+      "raw": 15,
+      "new": 7
+    },
+    "indiehackers": {
+      "raw": 15,
+      "new": 8
+    }
+  }
+}
