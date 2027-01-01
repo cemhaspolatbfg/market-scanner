@@ -1,0 +1,307 @@
+{
+  "scan_time": "2027-01-01T14:32:45.725345+00:00",
+  "sources": {
+    "producthunt": [
+      {
+        "id": "firecrawl-people-search",
+        "name": "Firecrawl People Search",
+        "tagline": "Search 250M+ people directly in ChatGPT and Claude",
+        "description": "Firecrawl People Search lets you search 250M+ professional profiles directly inside ChatGPT and Claude. Find founders, buyers and candidates by role, company and location. Get current job titles, work history and skills in a single prompt, with automatic fallback across 65+ data providers through one Firecrawl connection.",
+        "votes": 251,
+        "ph_url": "https://www.producthunt.com/posts/firecrawl-people-search",
+        "website": "https://www.producthunt.com/r/A3SJ6NNFWEPSSH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Productivity",
+          "Sales",
+          "Artificial Intelligence"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "blood-browser",
+        "name": "Blood Browser",
+        "tagline": "A 26 MB headless browser written from scratch in Blood",
+        "description": "We built Blood Browser at Context.dev to crawl more pages with less memory. One executable runs JavaScript and turns pages into Markdown, JSON, screenshots or PDFs, without Chromium. Use it from the CLI, connect Playwright, Puppeteer or Selenium, or give your agent a browser over MCP. Free and open source under MIT.",
+        "votes": 209,
+        "ph_url": "https://www.producthunt.com/posts/blood-browser",
+        "website": "https://www.producthunt.com/r/SORMKMIBLP37HL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Open Source",
+          "Developer Tools",
+          "GitHub"
+        ],
+        "source": "Product Hunt"
+      }
+    ],
+    "hackernews": [
+      {
+        "id": "51143447",
+        "name": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+        "url": "https://henrygetz.github.io/PhotoBomb3D/",
+        "points": 45,
+        "comments": 5,
+        "hn_url": "https://news.ycombinator.com/item?id=51143447"
+      },
+      {
+        "id": "51145206",
+        "name": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+        "url": "https://github.com/ianchitdas/Cadence",
+        "points": 30,
+        "comments": 13,
+        "hn_url": "https://news.ycombinator.com/item?id=51145206"
+      },
+      {
+        "id": "51145721",
+        "name": "Show HN: I built a local-first typesetting studio, Manicule",
+        "url": "https://vnymay.github.io/Manicule/",
+        "points": 30,
+        "comments": 9,
+        "hn_url": "https://news.ycombinator.com/item?id=51145721"
+      },
+      {
+        "id": "51141609",
+        "name": "Show HN: Convert raster images to editable SVGs in the browser – VectorRabbit",
+        "url": "https://off-by-some.github.io/VectorRabbit/",
+        "points": 18,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=51141609"
+      },
+      {
+        "id": "51141279",
+        "name": "Show HN: Voxel Viewer – Inspect 3D prints and sliced G-code as voxels in browser",
+        "url": "https://stephenwil.github.io/voxel-viewer/?demo=gcode",
+        "points": 7,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51141279"
+      },
+      {
+        "id": "51143334",
+        "name": "Show HN: A ~1400 ELO chess engine in pure CSS. No JavaScript/WASM",
+        "url": "https://github.com/mitchazj/pure-css-chess",
+        "points": 6,
+        "comments": 5,
+        "hn_url": "https://news.ycombinator.com/item?id=51143334"
+      },
+      {
+        "id": "51144177",
+        "name": "Show HN: Airmill – A game that you play with your heart",
+        "url": "https://airmill.fit/",
+        "points": 6,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=51144177"
+      },
+      {
+        "id": "51141439",
+        "name": "Show HN: Creating lean proofs for more minor theories with public agents",
+        "url": "https://github.com/rubberduckmaths/octonary-cubic",
+        "points": 6,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51141439"
+      },
+      {
+        "id": "51139658",
+        "name": "Show HN: Opus 5.6 My GitHub page is now an open-world game",
+        "url": "",
+        "points": 5,
+        "comments": 5,
+        "hn_url": "https://news.ycombinator.com/item?id=51139658"
+      },
+      {
+        "id": "51135653",
+        "name": "Show HN: Science Signals – AI finds the 5 most important science papers daily",
+        "url": "https://sciencesignals.com/",
+        "points": 5,
+        "comments": 5,
+        "hn_url": "https://news.ycombinator.com/item?id=51135653"
+      },
+      {
+        "id": "51139044",
+        "name": "Show HN: Have fun, cause trouble, be a duck",
+        "url": "https://richardberwick.com/fun/",
+        "points": 5,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51139044"
+      },
+      {
+        "id": "51137708",
+        "name": "Show HN: Pixelbear – mini apps on a Divoom MiniToo",
+        "url": "https://pixelbear-97350c.pages.nakarmamana.ch/",
+        "points": 5,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51137708"
+      },
+      {
+        "id": "51137172",
+        "name": "Show HN: 10k Montecarlo Simulations of the Future",
+        "url": "https://doomanalysis.com/",
+        "points": 4,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51137172"
+      },
+      {
+        "id": "51143135",
+        "name": "Show HN: Alaya.town: The Open World Project",
+        "url": "https://alaya.town/",
+        "points": 4,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51143135"
+      },
+      {
+        "id": "51142501",
+        "name": "Show HN: Real-time, photorealistic, paper burn simulation in the browser",
+        "url": "https://github.com/nk412/burn",
+        "points": 4,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51142501"
+      }
+    ],
+    "betalist": [
+      {
+        "id": "/startups/oddspull",
+        "name": "OddsPull",
+        "description": "One API for odds from 50+ sportsbooks, exchanges, and prediction markets",
+        "url": "https://betalist.com/startups/oddspull"
+      },
+      {
+        "id": "/startups/breez",
+        "name": "Breez",
+        "description": "One app for every Wi-Fi air conditioner in your home",
+        "url": "https://betalist.com/startups/breez"
+      },
+      {
+        "id": "/startups/zentor",
+        "name": "Zentor",
+        "description": "The AI assistant for a team of one",
+        "url": "https://betalist.com/startups/zentor"
+      },
+      {
+        "id": "/startups/sealbox",
+        "name": "Sealbox",
+        "description": "A privacy layer for text and messages on iPhone",
+        "url": "https://betalist.com/startups/sealbox"
+      },
+      {
+        "id": "/startups/vladz-ai",
+        "name": "VladZ.ai",
+        "description": "Catch website launch blockers in 30 seconds without signing up",
+        "url": "https://betalist.com/startups/vladz-ai"
+      },
+      {
+        "id": "/startups/lore-ledger",
+        "name": "Lore Ledger",
+        "description": "Run tabletop campaigns with linked notes, maps, and player permissions",
+        "url": "https://betalist.com/startups/lore-ledger"
+      },
+      {
+        "id": "/startups/wzdomos",
+        "name": "wzdomOS",
+        "description": "A private AI operating system for PCs that repairs itself",
+        "url": "https://betalist.com/startups/wzdomos"
+      },
+      {
+        "id": "/startups/uptimewire",
+        "name": "UptimeWire",
+        "description": "Monitor your websites and get alerts when outages are confirmed",
+        "url": "https://betalist.com/startups/uptimewire"
+      }
+    ],
+    "indiehackers": [
+      {
+        "id": "https://www.indiehackers.com/post/google-gives-you-your-seo-data-for-free-so-why-are-we-building-a-tool-on-top-of-it-QEfWuM9zPBnXo98mUrfC",
+        "title": "Google gives you your SEO data for free. So why are we building a tool on top of it?",
+        "url": "https://www.indiehackers.com/post/google-gives-you-your-seo-data-for-free-so-why-are-we-building-a-tool-on-top-of-it-QEfWuM9zPBnXo98mUrfC",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/i-put-a-sign-in-wall-on-my-free-tool-daily-users-went-from-about-12-to-3-IdXxt8KPFuHppEteOy8g",
+        "title": "I put a sign-in wall on my free tool. Daily users went from about 12 to 3.",
+        "url": "https://www.indiehackers.com/post/i-put-a-sign-in-wall-on-my-free-tool-daily-users-went-from-about-12-to-3-IdXxt8KPFuHppEteOy8g",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/i-m-27-and-built-my-first-app-with-ai-because-i-kept-forgetting-car-stuff-mmhdV6KURjpUjyMME3HE",
+        "title": "I’m 27 and built my first app with AI because I kept forgetting car stuff",
+        "url": "https://www.indiehackers.com/post/i-m-27-and-built-my-first-app-with-ai-because-i-kept-forgetting-car-stuff-mmhdV6KURjpUjyMME3HE",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/i-audited-my-own-apps-security-i-thought-the-code-was-finished-i-found-four-problems-FKk6RHeiOUChZo0Jcyxn",
+        "title": "Tasqs: I audited my own app's security. I thought the code was finished. I found four problems.",
+        "url": "https://www.indiehackers.com/post/i-audited-my-own-apps-security-i-thought-the-code-was-finished-i-found-four-problems-FKk6RHeiOUChZo0Jcyxn",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/we-launched-an-ai-shopping-assistant-for-shopify-stores-To17faqM95r9LBGE5hgP",
+        "title": "We launched an AI shopping assistant for Shopify stores",
+        "url": "https://www.indiehackers.com/post/we-launched-an-ai-shopping-assistant-for-shopify-stores-To17faqM95r9LBGE5hgP",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/what-454-no-decisions-taught-me-about-building-ai-agents-zcrK6oJA5qIBg7kZJp0A",
+        "title": "What 454 \"no\" decisions taught me about building AI agents",
+        "url": "https://www.indiehackers.com/post/what-454-no-decisions-taught-me-about-building-ai-agents-zcrK6oJA5qIBg7kZJp0A",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/would-you-spend-2-400-to-find-out-if-classmates-want-a-directory-pS7Xosq1X0PHyTNIHAzm",
+        "title": "Would you spend $2,400 to find out if classmates want a directory?",
+        "url": "https://www.indiehackers.com/post/would-you-spend-2-400-to-find-out-if-classmates-want-a-directory-pS7Xosq1X0PHyTNIHAzm",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/case-studies/alex-schinasi-says-her-bags-on-wheels-brought-in-50-million-in-a-year-BC7qVrhDIrZ6aVPQa3bd",
+        "title": "Alex Schinasi says her bags on wheels brought in $50 million in a year",
+        "url": "https://www.indiehackers.com/post/case-studies/alex-schinasi-says-her-bags-on-wheels-brought-in-50-million-in-a-year-BC7qVrhDIrZ6aVPQa3bd",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/news/an-app-sold-11-000-in-18-days-it-was-disqualified-over-a-prototype-begun-the-day-before-the-hackathon-L958oXTDFzvgpcq4AE5V",
+        "title": "An app sold $11,000 in 18 days. It was disqualified over a prototype begun the day before the hackathon.",
+        "url": "https://www.indiehackers.com/post/news/an-app-sold-11-000-in-18-days-it-was-disqualified-over-a-prototype-begun-the-day-before-the-hackathon-L958oXTDFzvgpcq4AE5V",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/launches/grok-bot-is-asking-online-stores-to-send-it-their-catalogs-JQYnjCM0MtJv102XUdjK",
+        "title": "Grok Bot is asking online stores to send it their catalogs",
+        "url": "https://www.indiehackers.com/post/launches/grok-bot-is-asking-online-stores-to-send-it-their-catalogs-JQYnjCM0MtJv102XUdjK",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/takes/jason-fried-says-your-app-should-be-so-good-customers-won-t-bother-building-their-own-YO6NnXrhkCRhUPddEFe2",
+        "title": "Jason Fried says your app should be so good customers won’t bother building their own",
+        "url": "https://www.indiehackers.com/post/takes/jason-fried-says-your-app-should-be-so-good-customers-won-t-bother-building-their-own-YO6NnXrhkCRhUPddEFe2",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/takes/marc-lou-says-only-one-digital-asset-he-owns-cant-be-prompted-into-existence-eJlDA4ZFiCs0P7aRI3Ks",
+        "title": "Marc Lou says only one digital asset he owns can't be prompted into existence",
+        "url": "https://www.indiehackers.com/post/takes/marc-lou-says-only-one-digital-asset-he-owns-cant-be-prompted-into-existence-eJlDA4ZFiCs0P7aRI3Ks",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/case-studies/eight-of-a-basketball-apps-last-10-team-plans-came-from-google-search-not-the-app-store-Gszgf0tQ02sFxwNAv4mp",
+        "title": "Eight of a basketball app's last 10 team plans came from Google search, not the App Store",
+        "url": "https://www.indiehackers.com/post/case-studies/eight-of-a-basketball-apps-last-10-team-plans-came-from-google-search-not-the-app-store-Gszgf0tQ02sFxwNAv4mp",
+        "votes": "—"
+      }
+    ]
+  },
+  "stats": {
+    "producthunt": {
+      "raw": 10,
+      "new": 2
+    },
+    "hackernews": {
+      "raw": 15,
+      "new": 15
+    },
+    "betalist": {
+      "raw": 15,
+      "new": 8
+    },
+    "indiehackers": {
+      "raw": 15,
+      "new": 13
+    }
+  }
+}
