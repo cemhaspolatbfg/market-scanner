@@ -1,0 +1,289 @@
+{
+  "scan_time": "2027-01-02T13:03:58.477422+00:00",
+  "sources": {
+    "producthunt": [
+      {
+        "id": "skope-4",
+        "name": "Skope",
+        "tagline": "Give your AI agent taste in design",
+        "description": "Skope is a library of design your AI agent can search before it builds. It covers most kinds of UI: websites, app screens, interactions, launch videos and more. A person approves every piece, and each one names its maker and links to the original. Connect Claude Code, Codex or Cursor over MCP, and your agent starts from real work instead of a vague \"make it look good\". Save designs you like and it can use those too. Free to browse without an account.",
+        "votes": 261,
+        "ph_url": "https://www.producthunt.com/posts/skope-4",
+        "website": "https://www.producthunt.com/r/O7KZVQNDHMDRW2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Design Tools",
+          "Developer Tools",
+          "Artificial Intelligence"
+        ],
+        "source": "Product Hunt"
+      },
+      {
+        "id": "claude-live-translation",
+        "name": "Claude Live Translation",
+        "tagline": "Turn one phone into a two-way voice translator",
+        "description": "Open Claude on iPhone or Android and ask it to help you talk with someone who speaks another language. Each person speaks in turn, and Claude translates aloud in both directions. Live Translation is in beta for Pro, Max and Ultra subscribers.",
+        "votes": 216,
+        "ph_url": "https://www.producthunt.com/posts/claude-live-translation",
+        "website": "https://www.producthunt.com/r/WMMF3HVD5FJTGU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+MarketSearch+%28ID%3A+283688%29",
+        "topics": [
+          "Productivity",
+          "Languages",
+          "Artificial Intelligence"
+        ],
+        "source": "Product Hunt"
+      }
+    ],
+    "hackernews": [
+      {
+        "id": "51146566",
+        "name": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+        "url": "https://ooopsie.dev/",
+        "points": 258,
+        "comments": 108,
+        "hn_url": "https://news.ycombinator.com/item?id=51146566"
+      },
+      {
+        "id": "51148106",
+        "name": "Show HN: Big Dill – Pickleball in the browser",
+        "url": "https://playbigdill.com/",
+        "points": 52,
+        "comments": 18,
+        "hn_url": "https://news.ycombinator.com/item?id=51148106"
+      },
+      {
+        "id": "51152027",
+        "name": "Show HN: Math Skill Trees",
+        "url": "https://mathy.game/skill-trees",
+        "points": 41,
+        "comments": 5,
+        "hn_url": "https://news.ycombinator.com/item?id=51152027"
+      },
+      {
+        "id": "51148930",
+        "name": "Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes",
+        "url": "https://github.com/calebj0seph/yonder",
+        "points": 29,
+        "comments": 5,
+        "hn_url": "https://news.ycombinator.com/item?id=51148930"
+      },
+      {
+        "id": "51148773",
+        "name": "Show HN: mi1gba – Run Monkey Island 1 on a GBA",
+        "url": "https://github.com/iamjackg/mi1gba",
+        "points": 27,
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=51148773"
+      },
+      {
+        "id": "51147606",
+        "name": "Show HN: I typeset 27,000 books to make a new literature archive",
+        "url": "https://whimsy.fm/archive",
+        "points": 22,
+        "comments": 21,
+        "hn_url": "https://news.ycombinator.com/item?id=51147606"
+      },
+      {
+        "id": "51151198",
+        "name": "Show HN: Explore New York City in Lego",
+        "url": "https://brandonbarker.me/brick-nyc/",
+        "points": 10,
+        "comments": 10,
+        "hn_url": "https://news.ycombinator.com/item?id=51151198"
+      },
+      {
+        "id": "51148835",
+        "name": "Show HN: Hydrogen – a C/C++ tool that repairs compile errors using your compiler",
+        "url": "https://github.com/Undefinden/Hydrogen",
+        "points": 6,
+        "comments": 5,
+        "hn_url": "https://news.ycombinator.com/item?id=51148835"
+      },
+      {
+        "id": "51155220",
+        "name": "Show HN: Mushroom Designer",
+        "url": "https://benwinding.com/mushroom-designer/?v=2&seed=ooBMWzPDwzPvdukJ1c1gZxb9e2ZSwDYSdKry9JYDaqWqt53GKo4&c=5QCmaZoAebb1iRl2FDN4SjBQbWJIXmBfUCXH4xX6AXXA&grow=1",
+        "points": 6,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=51155220"
+      },
+      {
+        "id": "51151994",
+        "name": "Show HN: Doomscrolling, but for essays",
+        "url": "https://readforever.sdan.io/",
+        "points": 6,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51151994"
+      },
+      {
+        "id": "51151528",
+        "name": "Show HN: Visualize how your vibe-coded app works",
+        "url": "https://workflou.com/",
+        "points": 5,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51151528"
+      },
+      {
+        "id": "51146337",
+        "name": "Show HN: Planiato – Plan whole year on one page",
+        "url": "https://planiato.app/",
+        "points": 4,
+        "comments": 5,
+        "hn_url": "https://news.ycombinator.com/item?id=51146337"
+      },
+      {
+        "id": "51156490",
+        "name": "Show HN: Nytimes.dog – The NYT homepage with every picture replaced by a dog",
+        "url": "https://nytimes.dog",
+        "points": 4,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51156490"
+      },
+      {
+        "id": "51152887",
+        "name": "Show HN: CBOMx – Find cryptography in compiled binaries",
+        "url": "https://github.com/AKG451/CBOMX",
+        "points": 4,
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51152887"
+      },
+      {
+        "id": "51156305",
+        "name": "Show HN: Checkvalve – Local-first Rust security proxy and MCP sandbox",
+        "url": "https://github.com/GautamSharma-coder/checkvalve",
+        "points": 4,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51156305"
+      }
+    ],
+    "betalist": [
+      {
+        "id": "/startups/beepo",
+        "name": "Beepo",
+        "description": "Turn webhooks into phone chats you can act on",
+        "url": "https://betalist.com/startups/beepo"
+      },
+      {
+        "id": "/startups/glowscript",
+        "name": "GlowScript",
+        "description": "Practice management software for med spas, built by med spa owners",
+        "url": "https://betalist.com/startups/glowscript"
+      },
+      {
+        "id": "/startups/how-safe-is-my-site",
+        "name": "How Safe Is My Site?",
+        "description": "Free website security check with plain-English fixes for small businesses",
+        "url": "https://betalist.com/startups/how-safe-is-my-site"
+      },
+      {
+        "id": "/startups/ravepeak",
+        "name": "RavePeak",
+        "description": "Automate Google review requests for service businesses and local shops",
+        "url": "https://betalist.com/startups/ravepeak"
+      },
+      {
+        "id": "/startups/opengreet-ai",
+        "name": "OpenGreet AI",
+        "description": "Automate customer calls with AI voice agents that sound local across APAC",
+        "url": "https://betalist.com/startups/opengreet-ai"
+      },
+      {
+        "id": "/startups/ai-voice-agent-malaysia",
+        "name": "AI Voice Agent Malaysia",
+        "description": "Automate business calls with AI that understands Malaysian accents",
+        "url": "https://betalist.com/startups/ai-voice-agent-malaysia"
+      },
+      {
+        "id": "/startups/kwizai",
+        "name": "KwizAI",
+        "description": "Turn a topic, PDF, or video into a live quiz game on phones",
+        "url": "https://betalist.com/startups/kwizai"
+      }
+    ],
+    "indiehackers": [
+      {
+        "id": "https://www.indiehackers.com/post/i-had-three-possible-buyers-for-my-product-i-couldnt-find-proof-for-any-of-them-7gSBSU3CRNevn5JEGCc5",
+        "title": "I had three possible buyers for my product. I couldn't find proof for any of them.",
+        "url": "https://www.indiehackers.com/post/i-had-three-possible-buyers-for-my-product-i-couldnt-find-proof-for-any-of-them-7gSBSU3CRNevn5JEGCc5",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/my-travel-app-is-up-for-pre-order-my-waitlist-has-23-people-and-most-of-them-dont-count-B4ceA278TkYmllgD6a9C",
+        "title": "My travel app is up for pre-order. My waitlist has 23 people and most of them don't count.",
+        "url": "https://www.indiehackers.com/post/my-travel-app-is-up-for-pre-order-my-waitlist-has-23-people-and-most-of-them-dont-count-B4ceA278TkYmllgD6a9C",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/notes-apps-got-too-complicated-so-one-of-us-built-a-simple-one-today-its-out-for-everyone-FH4vjrQO2LgFLDtrq4lV",
+        "title": "Notes apps got too complicated, so one of us built a simple one. Today it's out for everyone",
+        "url": "https://www.indiehackers.com/post/notes-apps-got-too-complicated-so-one-of-us-built-a-simple-one-today-its-out-for-everyone-FH4vjrQO2LgFLDtrq4lV",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/my-2027-distribution-plan-one-surface-a-day-judged-by-a-scoreboard-6YkcEEN3oC00OMIIOGCy",
+        "title": "My 2027 distribution plan: one surface a day, judged by a scoreboard",
+        "url": "https://www.indiehackers.com/post/my-2027-distribution-plan-one-surface-a-day-judged-by-a-scoreboard-6YkcEEN3oC00OMIIOGCy",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/my-ai-agent-vm-cost-38-on-a-saturday-and-83-on-monday-IQh6FEP4HD1RKTl3WG0s",
+        "title": "My AI agent VM cost $38 on a Saturday and $83 on Monday",
+        "url": "https://www.indiehackers.com/post/my-ai-agent-vm-cost-38-on-a-saturday-and-83-on-monday-IQh6FEP4HD1RKTl3WG0s",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/news/in-one-grok-5-test-going-from-high-to-max-cost-4-more-per-task-just-8-cents-went-to-extra-reasoning-8jQKyMve5Z3ftCnkjr2h",
+        "title": "In one Grok 5 test, going from high to max cost $4 more per task. Just 8 cents went to extra reasoning.",
+        "url": "https://www.indiehackers.com/post/news/in-one-grok-5-test-going-from-high-to-max-cost-4-more-per-task-just-8-cents-went-to-extra-reasoning-8jQKyMve5Z3ftCnkjr2h",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/a-tool-that-sells-reddit-comments-for-10-apiece-just-had-an-86-541-month-8rAgONFW1ikHSzWgFI4y",
+        "title": "A tool that sells Reddit comments for $10 apiece just had an $86,541 month",
+        "url": "https://www.indiehackers.com/post/numbers/a-tool-that-sells-reddit-comments-for-10-apiece-just-had-an-86-541-month-8rAgONFW1ikHSzWgFI4y",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/marc-lou-turned-down-2-5m-for-trustmrr-its-43k-in-december-beat-his-other-13-income-sources-combined-JI3aVl8JDbIQ3hAvx77k",
+        "title": "Marc Lou turned down $2.5M for TrustMRR. Its $43K in December beat his other 13 income sources combined.",
+        "url": "https://www.indiehackers.com/post/numbers/marc-lou-turned-down-2-5m-for-trustmrr-its-43k-in-december-beat-his-other-13-income-sources-combined-JI3aVl8JDbIQ3hAvx77k",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/news/a-fraud-checker-only-needs-to-know-who-you-are-claudes-apps-also-sent-it-your-chat-titles-UHHLXZlk3B7iNw9LWdR2",
+        "title": "A fraud checker only needs to know who you are. Claude's apps also sent it your chat titles.",
+        "url": "https://www.indiehackers.com/post/news/a-fraud-checker-only-needs-to-know-who-you-are-claudes-apps-also-sent-it-your-chat-titles-UHHLXZlk3B7iNw9LWdR2",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/numbers/would-you-sell-a-habit-tracker-that-made-636k-in-2026-if-your-other-three-apps-made-under-9k-combined-e47fLd02T0sboQwv9Ynk",
+        "title": "Would you sell a habit tracker that made $636K in 2026 if your other three apps made under $9K combined?",
+        "url": "https://www.indiehackers.com/post/numbers/would-you-sell-a-habit-tracker-that-made-636k-in-2026-if-your-other-three-apps-made-under-9k-combined-e47fLd02T0sboQwv9Ynk",
+        "votes": "—"
+      },
+      {
+        "id": "https://www.indiehackers.com/post/launches/grok-5-beat-all-but-two-of-34-ai-systems-on-a-coding-test-both-were-claude-d5rp9R9KhMky1ShwmmHz",
+        "title": "Grok 5 beat all but two of 34 AI systems on a coding test. Both were Claude.",
+        "url": "https://www.indiehackers.com/post/launches/grok-5-beat-all-but-two-of-34-ai-systems-on-a-coding-test-both-were-claude-d5rp9R9KhMky1ShwmmHz",
+        "votes": "—"
+      }
+    ]
+  },
+  "stats": {
+    "producthunt": {
+      "raw": 10,
+      "new": 2
+    },
+    "hackernews": {
+      "raw": 15,
+      "new": 15
+    },
+    "betalist": {
+      "raw": 15,
+      "new": 7
+    },
+    "indiehackers": {
+      "raw": 15,
+      "new": 11
+    }
+  }
+}
